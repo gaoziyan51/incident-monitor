@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:26:50.638Z",
+  "updated": "2026-11-28T23:49:30.692Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -15,16 +15,16 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-ca3d46924b10",
-      "date": "2026-11-26",
-      "dateISO": "Thu, 26 Nov 2026 22:00:00 GMT",
-      "ts": 1795730400000,
+      "id": "FL-bd4731ffeb7c",
+      "date": "2026-11-24",
+      "dateISO": "Tue, 24 Nov 2026 09:11:46 GMT",
+      "ts": 1795511506000,
       "scope": "intl",
       "type": "blast",
-      "title": "无人机追到波罗的海，俄货船芬兰湾爆炸起火，多国联手灭火 - 腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBScU44LTBrbmwwckJ1V1drM2xfS3c5RC1SRndxSENpRnU1SWVfaHF3Uklqd0J1LU9VUlNlME5CY3Y2LVZNYTljTlJsdlB6bWZ0NXQzbXJB?oc=5",
-      "site": "腾讯新闻",
-      "siteUrl": "https://news.qq.com"
+      "title": "越南首都一餐馆爆炸事故已造成6人死亡 - 新华网客户端",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOek96OFRzWUFhNXk4NUFJQ0RSOUgxRnRrV19YT3FLRGZCY3JUSzA1dTR1QkxIdElxYnFBT082cU5ZQ25XcS16ZmpLZTdpN2Q5UHhFUlVxUzREQ2pOZ21zbGcyUUdIUU9IRmxNb1VGeGp5eGJseVAxYWFNVWh1emIzQzFick5rTmR0TXdyQTdRUEdSc3k2SUE3QUpR?oc=5",
+      "site": "新华网客户端",
+      "siteUrl": "https://app.xinhuanet.com"
     },
     {
       "id": "FL-f175c35f9f6f",
@@ -75,18 +75,6 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-c959f28ce046",
-      "date": "2026-11-26",
-      "dateISO": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "ts": 1795680000000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "拆彈與爆炸物專家警探感恩節殉職 川普致哀 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aNjNaMFk5SEdpdmJsZ0xtTk01SGJIM040VHlIak5tX2hyMzc0TENmLVFsSjZVMjNpeEc4Sng3YjlyR0Jrdnd0MzRBRWpwNVZ6ejNMUko0UFBoMkRtMjRILUNn0gFnQVVfeXFMTmJick5Ua0JaX1MtUGNaR0xqdDJmUmlLbF9IdUY2bzBsTDJPdHF1Xy1VQjhoVDBsX09VcU9YUW5lQUlqZWtfUnpTWko0cGh4RUx0THMwQzVhYUs1Z0J2N292ZXpCQXhyOA?oc=5",
-      "site": "大紀元",
-      "siteUrl": "https://www.epochtimes.com"
-    },
-    {
       "id": "FL-f54dbc00b411",
       "date": "2026-11-26",
       "dateISO": "Thu, 26 Nov 2026 07:06:00 GMT",
@@ -123,6 +111,18 @@
       "siteUrl": "https://www.21jingji.com"
     },
     {
+      "id": "FL-288c428bc83e",
+      "date": "2026-11-28",
+      "dateISO": "Sat, 28 Nov 2026 22:42:04 GMT",
+      "ts": 1795905724000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "阿富汗学校附近发生爆炸 酿至少10学生死110伤 - 8world",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02aDBpSFRfMkVHNGZyY1l4bEg5Y2lLZ1BINFZuQkJQMUFqLWRKb2syeVJrMEdVejlDeFB0MGl5MjM2ZGp5dnU0VDE3dHRFdWJoLVcwYlJDWXdPVk8yVGJkY1VUZm1NYWRmVzZ1aFV5SnhGei1nbVM4X2JwN2E?oc=5",
+      "site": "8world",
+      "siteUrl": "https://www.8world.com"
+    },
+    {
       "id": "FL-bf61608959ed",
       "date": "2026-11-28",
       "dateISO": "Sat, 28 Nov 2026 16:42:00 GMT",
@@ -135,28 +135,16 @@
       "siteUrl": "https://www.theguardian.com"
     },
     {
-      "id": "FL-568f50cb3e35",
+      "id": "FL-c82e3f004794",
       "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 16:23:05 GMT",
-      "ts": 1795882985000,
-      "scope": "intl",
+      "dateISO": "Sat, 28 Nov 2026 15:25:00 GMT",
+      "ts": 1795879500000,
+      "scope": "dom",
       "type": "blast",
-      "title": "10 children killed, 110 wounded in school explosion in Afghanistan - upi",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWjE3MkZYR2xSUGhSNjRsVVluZk9UMVpWZ080ZWxhbDZpdlRSMTBMU2hla1NFMWt6eEVtRlpjMjh6VU0yQ3J3YUlSTjZMTFc0N182cG5FMXh1SHN4cmxIczVXUnM5LTltWDQ1S3oxTHlJUVZBYzRjbklrWDFBc01IdzJtVmVKTWZORDJsZ05yd1g3VE9ZenZzQW1UaF81d1VQazVqMdIBqgFBVV95cUxPMHk3dG5WbFY3aVhlZU45Rnlaa0V1RXY1RGxRN3JqS0g4OXZ0Uk9FSFhaek0yNkgwOENBTUtFUUx0Tl92NzlYcEV4YnFlS2c3SE16YmcyRVVfUk9XVzNfMGluVUpvTHAwX2lIdEcxd20wUFc1SVllaUxvbjRUcTFHdHZ5dnlRU0dXWDV6cWRjMlladF9XWW1CUVRUM3dQT2l1b1FJT05weGUyUQ?oc=5",
-      "site": "upi",
-      "siteUrl": "https://www.upi.com"
-    },
-    {
-      "id": "FL-fb121ae4439d",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 15:26:34 GMT",
-      "ts": 1795879594000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗一所学校附近发生爆炸，造成100多人伤亡。 - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY250ZkJucUpLMl9NZDBtekhxd0pTbms3dUFtRUwzOXAxdlJ4eVBGLTNDWHdVbHJvN010emhBcDItVkNkb3ZLcmVtbkw1LUxUZGhybjMxRHY1LTdzbGNvamk5SHZkN256emZRSjJBU1BfY2ZMMjVWQ1oxRVJYTm9XS29mZlp1QmE5NjVtVVM1QQ?oc=5",
-      "site": "Vietnam.vn",
-      "siteUrl": "https://www.vietnam.vn"
+      "title": "燃爆主场！琼超对决，儋州1:0 力克海口 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5laXl1WGk2d1YyeEs2akQ0WDhNMnJmRmtqRVgzX3VTYWZCTy1TT1NqdThUNmZlZEx6dW0yaXp4LXduSlozeTFGSlNDd20?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://feng.ifeng.com"
     },
     {
       "id": "FL-920ac0e87aa2",
@@ -171,16 +159,16 @@
       "siteUrl": "https://www.8world.com"
     },
     {
-      "id": "FL-9f2850d48c74",
+      "id": "FL-5ab863b0623e",
       "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 14:15:52 GMT",
-      "ts": 1795875352000,
+      "dateISO": "Sat, 28 Nov 2026 14:26:16 GMT",
+      "ts": 1795875976000,
       "scope": "intl",
       "type": "blast",
-      "title": "At least 10 students killed in blast beside school in Afghanistan’s Kunar - Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUlFZXdrQ045NjNWMjFEZnEzQTVmcjBfTHBkc1ZfX21JdE1EWmE2WXpGRFJ4c1l6TjFMakxmcFZMa3EwT3NONlZrWXhNLWRFcFFhUl9NY3Mtb1hsUTBRSjM1dFFPYmViSEIxbVNJdlUxeUdoWEhPUUh0SEh5MW1jTmVtNGtObW5FTk0ydE9NSTBFdTdEZm1xMkJreGlKMkRieVY3SmN5RWRYQU9xLTZrZkVRVkHSAboBQVVfeXFMT2xkaW9oSWY5NEpmRTU5NlBXem9RTUd1RTlURm9aVDNZQ2VCMnBzZ09vajd0cHB1YU5IalZ3SGpnWlp6LURkdWh1THBTUHNYZm5yNWdnMHJrc1NsYXlTck1lUmctUVBFa1BnTXU0dTd6dGg5cHFkRFF2aUZxWnRwWk16czFmT3NSa2ltVlc0RTYydENGNHVGWW9rTlZPRnU1NnRTX21sMUZBcGdvQmdnZEhlNUUtZnBfeWRB?oc=5",
-      "site": "Al Jazeera",
-      "siteUrl": "https://www.aljazeera.com"
+      "title": "阿富汗爆炸，死伤上百人 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xekMtb3FfTWJiVllUUFQ1c3RrYU82cEZUWTRKdlhHNUJJV0N1cDNzMDMxcXhEZVRYaVFaTmRJeGkyNkwxNDlfdG42TUM?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://feng.ifeng.com"
     },
     {
       "id": "FL-0303f1790946",
@@ -193,18 +181,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XMk50RGlkOXd3WG1YOW56UHBybHV5TkpQVkN0RjdUR1k1bEdfMUZUeDRPLXBQcVVrTkN6ZUxVQUlkYkJSV1RRVjh3Y01UbkdLVTc0RXJ3aThxV2M?oc=5",
       "site": "BBC",
       "siteUrl": "https://www.bbc.com"
-    },
-    {
-      "id": "FL-d28ae5701aa0",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 14:10:00 GMT",
-      "ts": 1795875000000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "本该读书的年纪，阿富汗库纳尔省中学附近发生爆炸|阿富汗内政部|新华社|爆炸_新浪新闻 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JZWZQRDVqWDktRXdRaDBHemRXY2l0ZFVaa2o4RkVkc2Y1bnZRQ2EwN0dYbDktX0Vqd1B1SHFXcmNKMGdCT0Y4N1RlclZkeXBJaXBybmVqM1dUeVJqd3JIdEY0cw?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://www.sina.cn"
     },
     {
       "id": "FL-9acafd16edb5",
@@ -231,6 +207,30 @@
       "siteUrl": "https://www.sohu.com"
     },
     {
+      "id": "FL-7c7a51a9be63",
+      "date": "2026-11-28",
+      "dateISO": "Sat, 28 Nov 2026 12:46:10 GMT",
+      "ts": 1795869970000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤 - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92cVB3Ri0zN2U3dHRjaFUtS0I3bTdrVC1TRm4ySVBrbmJZWUdPUTNRY1VBQktYaVdLbmY0WEFfTVJFR2x1NjRMYVNRYWZsQUlUN241RzMweUJhZFAtUTdCamFya3ZfODV1VFR2NkFvcFhhclFSbUJEQg?oc=5",
+      "site": "央视网",
+      "siteUrl": "https://news.cctv.com"
+    },
+    {
+      "id": "FL-e0a9a19c8ea1",
+      "date": "2026-11-28",
+      "dateISO": "Sat, 28 Nov 2026 12:39:30 GMT",
+      "ts": 1795869570000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "Iowa farmer Sue Dyer on life after a chemical explosion left safety in question - NPR",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMXdxekZSSG5uNmpIcVRKYnY3bHpTTW55clJwVGtEMmE4X1BCQTROZTJ1MEdiREg3enFueU5QSFpNSFJ4aWZCX2VBVGdMaGFyTjdjamZQOVVjYWo5WTRhRVh1TERtTFJrT3BRLUNsalZ5aTR4a2p2NXJJSXBLSldCOVhfczE0V3VOMkdCVDVzVlNOWURJdm5kV0lkUkRVdTBuNVRUWmJkd1ZNX3BCYks4RjF2Z05oNkNQc2YyQldOeElqdw?oc=5",
+      "site": "NPR",
+      "siteUrl": "https://www.npr.org"
+    },
+    {
       "id": "FL-8307e9fa1bed",
       "date": "2026-11-28",
       "dateISO": "Sat, 28 Nov 2026 12:32:34 GMT",
@@ -241,18 +241,6 @@
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9qbmlCelhqUHBxUk0yMkwtNkcxcHVCcFdoNXJKOEZQcE5NTFRXYlpLaFV2S01tTHdQSU5MOEFtbktoYjVmSHV6Tg?oc=5",
       "site": "凤凰网",
       "siteUrl": "https://i.ifeng.com"
-    },
-    {
-      "id": "FL-a851c1b9a2d1",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 12:10:00 GMT",
-      "ts": 1795867800000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "紧张到爆炸的瞬间，被台下这些注视温柔接住了|微博国际文化交流之夜|林孝埈_新浪新闻 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBLVEp0Tl9ZdGp1R25ySVU5bEM0VHVNQ1d4SlQydjlXckx2Zlh5Q1lzV3k4ZkYzVDJ5eld4aktBcERqclFudWJSazlILUpVbWVBZW5EQUdyMm9aQTVTMW9KTk5BQQ?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://www.sina.cn"
     },
     {
       "id": "FL-aca9010276e1",
@@ -301,18 +289,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQXVhQ3kwbDAzeS1Mck41bWN4WS1haUVwQ09hMkNSWWlhX1RYLUpSWXB3MzEzMEJHVzY0SE1KWjNkNTNXYXFScE5qSnIwQnlFZUtfNlJ4dFA1a2M5WlJpMUdZX29wWVpiNkg1OF9OY3pKUWpOQjVOQUw3LXhWbWRubURSZzE0UnljWGZSTk9MR2hjM09tbHZ4dXVCOUl5X1N3ekRyVVc0eTI5eDBibURmV1VOWUV6OFJRYXpB0gHAAUFVX3lxTFB2bVV0OU5zZXlGRUtMdDRMaGd1dHlRS1ExMmZ6ZUJlZnEtUjlzVEJQZ0tpS0g2b0JpaU4tY0pucEpJSVN2VkQwMlZrWnhzSFM5Ul90VmFjMm9ybUpraXpLdGJBbXdwallCLTI4YzFKNlktbFAyS2txNjBlSFAxcVVleGs5SVRzZEp2UWpyOEJKeFlKdmkzaUdSeXM4OHZ3T2NnWXM5OVBvaHJlb05tSVFzdjBJYjhBQ2V6MERYcjBvMA?oc=5",
       "site": "ABC News - Breaking News, Latest News and Videos",
       "siteUrl": "https://abcnews.com"
-    },
-    {
-      "id": "FL-c97c4e8e311c",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 11:16:00 GMT",
-      "ts": 1795864560000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "Fiery Thanksgiving home explosion caught on camera - WCVB",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUUxqVlg5VEt1Vnp0NGJOOVg2YzNYdkl5Vktjd1lCT3ZBVFB4RFpINFNJTFl0b3RSTm8ycXcyT05la3ZlaC1xMG1xWGxsLUpSRFB3RF9TLXBIYk9YaHoxWEV6M09oLWc0S2pBRzhpVU5QVExMc0RPSXo1ekUxdm1CTQ?oc=5",
-      "site": "WCVB",
-      "siteUrl": "https://www.wcvb.com"
     },
     {
       "id": "FL-e03c69ac5f98",
@@ -387,16 +363,16 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-035edc8594d2",
+      "id": "FL-5bfe97aa1236",
       "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 09:32:08 GMT",
-      "ts": 1795858328000,
+      "dateISO": "Sat, 28 Nov 2026 09:21:00 GMT",
+      "ts": 1795857660000,
       "scope": "intl",
       "type": "blast",
-      "title": "阿富汗库纳尔省一中学附近房屋发生炸弹爆炸事件 已致7死97伤 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpMVZwcFhwZDFhV0Y3QlpTMHFodnY3VmRaVzFiTklzRFYwU0pYZUhqdE5zN096eW1Va0kyVlVXZHhlcW0ydWw5dEJDODNLdFZjajkzZVIwelJqeGN4Yk9JRkloZkRQZXktSmpTZTY2Yk51azg1UzRQeQ?oc=5",
-      "site": "央视网",
-      "siteUrl": "https://news.cctv.com"
+      "title": "国际｜美国一住宅突然爆炸 碎片四散飞溅至邻居院中 - 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BSFNRX2l4cjdyMTRXQ1FWS1pkbEtYdDBTQnBqNzhJbENIc3lOMHllX3hLeF9fSDRSdllsUFV4OVlQZXV0VXNqSUFBWEpnNHEzSk1oeWpyeUZnUktTMW1NSDV1OVY?oc=5",
+      "site": "新京报",
+      "siteUrl": "https://www.bjnews.com.cn"
     },
     {
       "id": "FL-a2f6962c689d",
@@ -423,22 +399,22 @@
       "siteUrl": "https://m.sohu.com"
     },
     {
-      "id": "FL-aec199bbcd37",
+      "id": "FL-0f8aedc3e1dc",
       "date": "2026-11-28",
       "dateISO": "Sat, 28 Nov 2026 08:28:12 GMT",
       "ts": 1795854492000,
       "scope": "intl",
       "type": "blast",
-      "title": "阿富汗库纳尔省一中学发生爆炸致人员伤亡(1) - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ZcVB6NWxiSnpHcWV6THZrejhxOXFtV2NQbkg3QzNFZXJieXlPZzNqUzRNNDhzOGFIeTczdXJqendHSHRIenRxbQ?oc=5",
+      "title": "阿富汗库纳尔省一中学发生爆炸致人员伤亡(2) - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBuQnFUbGJfLWN4M1l1a0hRUDVXX2JmSmt0azFHUXl1SXRKX3llMkVqbk94LTFuaU11blAzZ2k5MGlzQkhRZjFVYlRQcS0?oc=5",
       "site": "凤凰网",
-      "siteUrl": "https://i.ifeng.com"
+      "siteUrl": "https://news.ifeng.com"
     },
     {
       "id": "FL-916a217b7f0d",
       "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 07:49:26 GMT",
-      "ts": 1795852166000,
+      "dateISO": "Sat, 28 Nov 2026 07:50:17 GMT",
+      "ts": 1795852217000,
       "scope": "dom",
       "type": "blast",
       "title": "【视频】蔚来ET9天行之舞燃爆广州车展全场 - 汽车之家",
@@ -481,6 +457,18 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aeGN5ajJyXzAzQU95T3hPSkRHOWdEcE9BRW9PWWphaE03UHNhSjNFallVTXRyOHdGRU9yajlxOXI1T0JVeG1mWG4weDdUSjBPd3l6T3lpSUVHOWpMREw0OHFuSVp4YnB5bFU2SkpnMDJfaTA?oc=5",
       "site": "观察者网",
       "siteUrl": "https://www.guancha.cn"
+    },
+    {
+      "id": "FL-5eae9069a207",
+      "date": "2026-11-28",
+      "dateISO": "Sat, 28 Nov 2026 03:43:30 GMT",
+      "ts": 1795837410000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "Car crash ignites fire, explosion at gas station in West Hollywood - KTLA",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3FCbV9HOEZDcllKZmd2NFV5M253aTU2Vnd5VmNnenRFNWcxRGE5RkZueGtOajI4Z3RnMlVLVkp6cWNKUXJsYXA3UUo3SV9uV3I2a25zT2xVckExdm9TMGc0aFFRNmtRN2RrRUM3OTdBZnFjN0hNeVd0Y0lvUkpKUNIBhgFBVV95cUxNcVBZTmZ5ODFoYUYxOGJUd1pvQVlsTVBXaUJxRE9TeFVEVUxnNGFkcjk1TG1lNlo2ZklLVUZXYWo2YUlnZWg0XzZBbU14eUlNSFZ4UGNSMUhVRXJLZmswZ0dxeFIwazhMcjBrcHBLWHgzUnRhczBOMTZqTTQwMmI1Yll0eDRhZw?oc=5",
+      "site": "KTLA",
+      "siteUrl": "https://ktla.com"
     },
     {
       "id": "FL-4499229563d0",
@@ -543,16 +531,16 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-22d66b0563cd",
-      "date": "2026-11-27",
-      "dateISO": "Fri, 27 Nov 2026 22:10:00 GMT",
-      "ts": 1795817400000,
+      "id": "FL-116c3c095e96",
+      "date": "2026-11-14",
+      "dateISO": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "ts": 1794643200000,
       "scope": "intl",
       "type": "blast",
-      "title": "The explosion of extreme wealth is the major problem of our time | Bernie Sanders - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbmtvOTRiMi1HXzMyWWhwRzExSlROT05QcUp4V1lFWXc1SVJmMDdhRnNsbUlBUnZCNHh4b3l6b0pWZlNLU1dtOEo0Njg2QmZpeDJuZGhJSTlVME94TlpMSnZnbVd5N3UyWVBLdDl5bmcyTGNvaFczU1JSb0VITVgtX1Vmbk1tdlpOMG1iMHllZ2h0NVFjTEdrRlZRSGJEVHg5dmhnNkUySGQtVjNQMXJvZTA1RGpvMHhYMGc?oc=5",
-      "site": "The Guardian",
-      "siteUrl": "https://www.theguardian.com"
+      "title": "阿根廷大首都区发生燃气爆炸致20余人受伤 - 新华网客户端",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM3F2WDMxTU9aSXc2TUVmWkdac1NvS2FOUzJNTjVfb2gxU0JyR1E0c3FIeXY2RFpUaGFVMWpPeFUwYkF5YkZ2YUFlcjJwZ19PRXQxZ1pBWWxVUTU5VThpdWRxWXdRTmlrd0tDY3NjeDU0dHVPQWxIVWc2YVJHb0pfNzQwNDBfRV9IWjdILUtEam9qN21KelZnbFJR?oc=5",
+      "site": "新华网客户端",
+      "siteUrl": "https://app.xinhuanet.com"
     },
     {
       "id": "FL-ff6fd3a0b446",
@@ -591,18 +579,6 @@
       "siteUrl": "https://news.mydrivers.com"
     },
     {
-      "id": "FL-d0efcb78a7ef",
-      "date": "2026-11-27",
-      "dateISO": "Fri, 27 Nov 2026 14:49:21 GMT",
-      "ts": 1795790961000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "【视频】燃爆了，别克至境E7悬崖翻滚 - 汽车之家",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HOTcyRlZsanlSWnB1U3AtNFp5d2hlXzUwSzl6YTlnY2VYbV9IanRTV0tjVzIyZHhKM2x4eVhVZVBjZE9mcmJPRkNlaUUwVURHcDZIajE2RTRJcnc?oc=5",
-      "site": "汽车之家",
-      "siteUrl": "https://chejiahao.autohome.com.cn"
-    },
-    {
       "id": "FL-b9955d170394",
       "date": "2026-11-27",
       "dateISO": "Fri, 27 Nov 2026 09:45:00 GMT",
@@ -615,18 +591,6 @@
       "siteUrl": "https://finance.sina.cn"
     },
     {
-      "id": "FL-8bd58565223c",
-      "date": "2026-11-27",
-      "dateISO": "Fri, 27 Nov 2026 09:31:06 GMT",
-      "ts": 1795771866000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "燃爆了！零下12℃，甘孜特警在雪地开展冬季大练兵丨C视频 - 四川新闻",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhLWF1OXJrd01EbV9rdzNtZEpwdkNYY004bzcxZHpVa3ZxaXBacXVJaG1kcmk4OHNYanViLVZvMWRKNnRSQlRuNjZaRXJTR2hyWEpUcGowOW1YT2pjdzBWZ0E4dw?oc=5",
-      "site": "四川新闻",
-      "siteUrl": "https://sichuan.scol.com.cn"
-    },
-    {
       "id": "FL-39a9cab92f8d",
       "date": "2026-11-27",
       "dateISO": "Fri, 27 Nov 2026 03:36:12 GMT",
@@ -637,18 +601,6 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iSFN5UlZlMlNnbG1PV2xYaWZCWXZndVhVeS1aMEY1THF1eWhTblFiTlNPaUE1dkVaSGxibXRFeWJuV1FwenlNNm10ZC1tUjVtSDRLQkhlNTRiRjlha3RJd002SVJudWlycUhnX21feVE?oc=5",
       "site": "中国新闻网",
       "siteUrl": "https://www.chinanews.com.cn"
-    },
-    {
-      "id": "FL-1cfdde614231",
-      "date": "2026-11-27",
-      "dateISO": "Fri, 27 Nov 2026 00:04:52 GMT",
-      "ts": 1795737892000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "纤维增强铝钢层压复合材料爆炸焊接界面演变与弹道性能提升研究 - 生物通",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3d2c0U01pVmtucFhaMGpTb0dfbjl0Ny1PTmlhWXQ4ZXpCeUlYLTlHc1l6ejdsTlRNT1dLZ0FOaWxQQkhaM19DMTVXM3NLaDRBTEVkNWJySzE4c2ZpbWYtRDYtd1JpbjBDTlVqSEVR?oc=5",
-      "site": "生物通",
-      "siteUrl": "https://www.ebiotrade.com"
     }
   ]
 }
