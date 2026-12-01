@@ -1,42 +1,30 @@
 {
-  "updated": "2026-11-30T12:14:03.177Z",
+  "updated": "2026-12-01T02:04:36.033Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
-      "id": "FL-7dec0f224e2a",
-      "date": "2026-11-29",
-      "dateISO": "Sun, 29 Nov 2026 18:42:58 GMT",
-      "ts": 1795977778000,
+      "id": "FL-710fe48d473f",
+      "date": "2026-06-03",
+      "dateISO": "Wed, 03 Jun 2026 07:00:00 GMT",
+      "ts": 1780470000000,
       "scope": "dom",
       "type": "blast",
-      "title": "萨那传出新爆炸声，消息称胡塞武装据点遭至少七次打击。 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YLTFnRS1kN2RZTzh4MmYzOTlnZ0RVeHFWcXFsQnNaaktPcG9FM2FSVWJqUEMtTDJyVU44dE9ybGNoNTBFVVNMZmN5QQ?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://wap.cj.sina.cn"
+      "title": "特别重大瓦斯爆炸事故后 山西煤矿迎来“最严整治” - 中国能源新闻网",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tM3B2anpUNmRxVVRfUk0yOVBuN2ZDNU9uQUJXWEljSEFEX3FXVU5QUWVXZEh0b3drdU5fNXlkXzRvdURYaDZJYXRkN0hUWXJoRXBPcXVud2NpLWRLQUxpMXZTYU5DNnRYbGQ5TVlR?oc=5",
+      "site": "中国能源新闻网",
+      "siteUrl": "https://www.cpnn.com.cn"
     },
     {
-      "id": "FL-14ca31041560",
-      "date": "2026-11-29",
-      "dateISO": "Sun, 29 Nov 2026 15:08:26 GMT",
-      "ts": 1795964906000,
-      "scope": "intl",
+      "id": "FL-385dd58b908a",
+      "date": "2026-08-11",
+      "dateISO": "Tue, 11 Aug 2026 07:00:00 GMT",
+      "ts": 1786431600000,
+      "scope": "dom",
       "type": "blast",
-      "title": "班加西港响起爆炸声！意大利外长喊话：不准把战火蔓延地中海 - 手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DYjFuMWZrOVhkOUgtWTVnR1NDOVZ1VmdFY01HWEx4VEx5SVc2bE03ZXZrRVFoWGt5dXB5S2tUY256WFZqQlNDTGNSYWxsel9DNE9HV0VtdVdaeWlkUFVmSThXdnRpT3B3LTJBaDZsZDJVUQ?oc=5",
-      "site": "手机新浪网",
-      "siteUrl": "https://k.sina.com.cn"
-    },
-    {
-      "id": "FL-ac8a49edfc1b",
-      "date": "2026-11-29",
-      "dateISO": "Sun, 29 Nov 2026 12:48:05 GMT",
-      "ts": 1795956485000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗库纳尔省一学校发生爆炸 有人员伤亡 - 手机网易网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85Vko3dmhGVGxvNFhTVE1sNnpMbC1ncU02TC1fSEthM3JkR20zelNZWWJxTk02OEtXZVkzNEl2Vm5nbmlyQWlrNzRzamJPOGswd3lNSnVZd1hIVEJOVDFMbmln?oc=5",
-      "site": "手机网易网",
-      "siteUrl": "https://www.163.com"
+      "title": "中星4B卫星发射失利 长征七号改火箭升空后爆炸解体(含视频) - 财新",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQcmdXTjEtaEEwQXAyc0dzZ29xdEtVZ3VnTzNSdEdIODhUbTkwVE1WYUJKZGlFN0N1TkdlQTNEZDA1SkNEejNqVS15STYwTURwckdUM0REQUMyTHdNQk5oSjlR?oc=5",
+      "site": "财新",
+      "siteUrl": "https://science.caixin.com"
     },
     {
       "id": "FL-f1797a0886ae",
@@ -51,64 +39,16 @@
       "siteUrl": "https://cs.rednet.cn"
     },
     {
-      "id": "FL-a28cc44ab6eb",
+      "id": "FL-7abd257bc66a",
       "date": "2026-11-29",
-      "dateISO": "Sun, 29 Nov 2026 11:34:21 GMT",
-      "ts": 1795952061000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗库纳尔省一中学发生爆炸致人员伤亡 - 紫荆网",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0ZIRndOU1J5UjZvckVXNnp3a0FfNzNDaVg4VVZzaUZZTUtLNzdxb2hlVTdCN3RLMjVCQTF2a1ZkN1N0OXRMU1JzZVlmcUJRNThIYlV6MnR6UmZRbGswNDVHTzVFTElvczZ1a1VMZ1JKeU9NMUVFWThUeUZaTnRwbk40N2RnNDhGZVI2Ujd4WXc3WXlU?oc=5",
-      "site": "紫荆网",
-      "siteUrl": "https://zijing.com.cn"
-    },
-    {
-      "id": "FL-509e96505d44",
-      "date": "2026-11-29",
-      "dateISO": "Sun, 29 Nov 2026 09:27:43 GMT",
-      "ts": 1795944463000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗爆炸物仓库发生爆炸 已致10死110伤 - 旅日侨网",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUDJGMGFzbEZjSDFPZU81TU16TzZ3SmlBRGxnbnNwUlo1Nk5FbEZFbldNUTZIcTA0eTM2ZWdXTmVsdXdKckNFY2Ytal8wa0xLdHJkd0xTU1NtbkhKS0NtUlh1dDBaLUpvdmcwVGFxU0pxUE54bmxKZ1FGcGpPNkF2b0h5MVdBN25TUXc?oc=5",
-      "site": "旅日侨网",
-      "siteUrl": "https://www.jpchinapress.com"
-    },
-    {
-      "id": "FL-59e219c94f75",
-      "date": "2026-11-29",
-      "dateISO": "Sun, 29 Nov 2026 08:08:00 GMT",
-      "ts": 1795939680000,
+      "dateISO": "Sun, 29 Nov 2026 03:56:15 GMT",
+      "ts": 1795924575000,
       "scope": "dom",
       "type": "blast",
-      "title": "赛事科普：图卢兹主场因爆炸停用，没修完就重新开门 - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4taUtROTFHeHFyc1ZPenk1ZUJOeHE2SEtKQjdwSEhJN3FYSElzUW9sXzZLWXQ3LWRMWFpGVkZ3SExNQklXbWdPX1NhSXJxdHVheTJmNmRLYw?oc=5",
-      "site": "懂球帝",
-      "siteUrl": "https://m.dongqiudi.com"
-    },
-    {
-      "id": "FL-dcc0126e6219",
-      "date": "2026-11-29",
-      "dateISO": "Sun, 29 Nov 2026 02:58:00 GMT",
-      "ts": 1795921080000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "美军引爆近5吨含铅爆炸物引担忧，美环保署公布初步检测结果 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzFLWG8yUlpNZTZOUmE5ZkFjWV92UE1Wei1uUXJwdVNaenNxemFLcWZOWE1vMksyYXZCY2x3cnUwU3pGVzJKZ09ReG9rMTRwY1hMaU92cElwY2FKZEg0RHdkRTE2Q3otS0Rab0FVNFVJNlgyMzBRR2J3endEazEzdXJ1U1RfaG9V?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-25d779e03c35",
-      "date": "2026-11-29",
-      "dateISO": "Sun, 29 Nov 2026 02:33:00 GMT",
-      "ts": 1795919580000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗库纳尔省一中学发生爆炸致人员伤亡--国际 - 人民网",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BWjJ5dGtkZDF4VW94VWt6ZlRQVkRsRE1OaTZiNDVKS2dPUnd0SXFUNWhMRE04MElCbzJHLWQwdVVHSkJpZ281TFdhSko5d2pjSHVRbk9maFpfZVZaMUlrQmFJekVMSjZUNklqeA?oc=5",
-      "site": "人民网",
-      "siteUrl": "https://world.people.com.cn"
+      "title": "美军引爆近5吨含铅爆炸物引担忧，美环保署公布初步检测结果 - 新浪新闻_手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcmlnQ0V0TGRDT2xwY0J1UmRuWjEyTE41RzBDdk95eVMyVUZUMEYza2dGSTFGU1NXV2JGX05WV1drX0dpS3RCS0F6Q1p6UzZ2ajdrdWhSZGplNFE2amkwdHdYQnYxUFNmSlNhd0ZJdHVKSkNKS2lhcnR4OXFraXhSanJtQUdHdExZM2txTmlnM09QY0EyXy1ReA?oc=5",
+      "site": "新浪新闻_手机新浪网",
+      "siteUrl": "https://news.sina.cn"
     },
     {
       "id": "FL-f42f02ef7bb3",
@@ -123,6 +63,30 @@
       "siteUrl": "https://news.bjd.com.cn"
     },
     {
+      "id": "FL-340d5e981918",
+      "date": "2026-08-23",
+      "dateISO": "Sun, 23 Aug 2026 07:00:00 GMT",
+      "ts": 1787468400000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "泰南三府发生爆炸纵火事件 那拉提瓦府实施宵禁 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nWmpsQnBDYVJ3bWE0VGZmbzNmZGhfMzUxaUxvdWZRVGJVYVpQbm9XTDIzQ3BNcHRpTU54OU4tWWFTbXRhbjhKMW9MaTNOQlFBVEVURmJmOXpyeW04ZGVjOGVsakd3ZGVsOG8ybE9DZEtJemJrd2dTTjNyYUdIbWc?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
+    },
+    {
+      "id": "FL-0615dd398028",
+      "date": "2026-08-02",
+      "dateISO": "Sun, 02 Aug 2026 07:00:00 GMT",
+      "ts": 1785654000000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "莫斯科一咖啡馆发生爆炸 3死15伤 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xWVJLNXJOblU1LUFjWHk0eTZLbGRlb1BNb0tiU205SVVXRlZpdEVUaUQzWW9KTTJvU3B1ejQ1TjFGTlplcUhwOWdIeUFlN0pPTlJCSDZtWHc3YTVDRkNmazA5SE1IbGhCOGFUZ0JRMFVqMDlBOHhCX2ZFZE1VQ28?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
+    },
+    {
       "id": "FL-0e55598fd50b",
       "date": "2026-11-28",
       "dateISO": "Sat, 28 Nov 2026 23:47:42 GMT",
@@ -135,28 +99,16 @@
       "siteUrl": "https://wap.cj.sina.cn"
     },
     {
-      "id": "FL-358e900683ac",
+      "id": "FL-9059ca6c6c90",
       "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 22:26:00 GMT",
-      "ts": 1795904760000,
+      "dateISO": "Sat, 28 Nov 2026 13:02:51 GMT",
+      "ts": 1795870971000,
       "scope": "intl",
       "type": "blast",
-      "title": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤 - 中国青年网",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55VTZmck5IV3VaSGFTaUNKRkFMeUxRTFhPNEdzbUMzZXdmWnM4YWRvdmkwX0JnNVlxN190TEtlTFlrblNpb0V5d0hKQWlTRkp2Z2N5ckgzUVh0OUJMOVZtcEtzc3ZYZEtQekow?oc=5",
-      "site": "中国青年网",
-      "siteUrl": "https://picture.youth.cn"
-    },
-    {
-      "id": "FL-9acafd16edb5",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 13:41:52 GMT",
-      "ts": 1795873312000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗：学校附近矿用炸药仓库爆炸，造成多名学生死伤 - AsiaNews",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPZ3I0UkRidVRfN0puT0hqVlp2M0VjSlNHQzRlbVVxSmlreXFLemRUeU1PODhkVUd2eExnb0VOMHhvRVlZZ04zb0UybEFqSTJfQ1gwekE3Y3ZoV2ZNLVpLZ1lnNG9nNERqUVJEc0xhekNJcnh3ODJMOUd2cmluNy02ekFXUUNNeHRyVmlDMVN3ZFl3WGZrSjRLRUticG9fVDZZSXdULWdzaWJQRnp3eXR0bUNmZWdWWHFIYlI2VVpqcWJ0RDFtYUNLV1g3a0xXcnBhaF80N3Jnai1WWVUwM2cyRl8zNlktS0pWdGlTaFVDZjZIZFpfT1ctdHl6N2hINjVOM0tFMV9USjBGSmg2UXFnNjZUTFRSdlR0U1ZrU3R5QXRZOEZqWjlQN1U3NEJrTENYNUFKTEJyajFJOW9SUkI4U0NPa2JRcUplU1dlNUVpWXVOSVRRN3ZqekZNa0Nycjg1?oc=5",
-      "site": "AsiaNews",
-      "siteUrl": "https://www.asianews.it"
+      "title": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤 - 新华网客户端",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObDZOSEZjSHNFSE5aeWNBdVRvNlVSVmJIaHgyUTZRUFpEa1NOYkRydFoyTk9WYVllMFY4MEc1bE1Peld0N3pSRUVlc3MzLUZyUHk0ZUQxLXpmNEoySmRCMTRnT2gwOTdkdndrcHlRTWtFM09sU3QtLWF5UTJGejhjMTNCaUNuN2d4NTJyRjRpaE5UMnBVVXVLZHN3?oc=5",
+      "site": "新华网客户端",
+      "siteUrl": "https://app.xinhuanet.com"
     },
     {
       "id": "FL-91212b0619e1",
@@ -171,18 +123,6 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
-      "id": "FL-7c7a51a9be63",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 12:46:10 GMT",
-      "ts": 1795869970000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92cVB3Ri0zN2U3dHRjaFUtS0I3bTdrVC1TRm4ySVBrbmJZWUdPUTNRY1VBQktYaVdLbmY0WEFfTVJFR2x1NjRMYVNRYWZsQUlUN241RzMweUJhZFAtUTdCamFya3ZfODV1VFR2NkFvcFhhclFSbUJEQg?oc=5",
-      "site": "央视网",
-      "siteUrl": "https://news.cctv.com"
-    },
-    {
       "id": "FL-16b4a3639f2d",
       "date": "2026-11-28",
       "dateISO": "Sat, 28 Nov 2026 11:57:21 GMT",
@@ -195,28 +135,16 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
-      "id": "FL-affddb006319",
+      "id": "FL-79a02091dd4b",
       "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 11:29:20 GMT",
-      "ts": 1795865360000,
+      "dateISO": "Sat, 28 Nov 2026 11:32:37 GMT",
+      "ts": 1795865557000,
       "scope": "intl",
       "type": "blast",
-      "title": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jM0VWNGZZTS1WdWEtTHlJb3lETVNwSExTZ1dnS2c4czNmU2pPX3JoQTIzbzlMNDgweVpPeDVZSFBfVlR3NWNOTDUzdUZ0R1JDYU9VUmJ6TWlmMWJRU3ZxQUpGa005SnkzMDRkRzIyR01Ub0NpUWZGQnZvVmR2cGs?oc=5",
-      "site": "新华网",
-      "siteUrl": "https://www.news.cn"
-    },
-    {
-      "id": "FL-e03c69ac5f98",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 11:10:41 GMT",
-      "ts": 1795864241000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗库纳尔省发生爆炸致7死97伤 - 中国日报网",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yVzJPQ3Z3V0ZnQi1xakVMdlNCa3VLanBTYU5USEdxZ1VjZldkVV9LVWdZR1g5R3R2eG9hTktfbU5zbVc2YlBZWk1TLTdfa3VxMEE2T3pHNXJaaWUyV2NRaUMwTFJkSFY5Z2hGQ3RRY0JDZ0FieUNEbURhYkU?oc=5",
-      "site": "中国日报网",
-      "siteUrl": "https://cn.chinadaily.com.cn"
+      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110 - NPR",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2lfOUpaaXlaa1NDcDdSaGNROEROVTFsMWU0Tmxhc3hReDBpR0xyRlJNa1RZTEFqcXYzQXZkaWxiVnNBSFlfMVBPVUs3SGdxNkt4M1BlVlhza294N2lvNzVfa0c3X1hpVjhPS240M2xqdk05b3ZsQ3RFOVQzdGY4TmhEZ0ZNejFa?oc=5",
+      "site": "NPR",
+      "siteUrl": "https://www.npr.org"
     },
     {
       "id": "FL-f7958617b702",
@@ -229,42 +157,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHc19CWEJ0WVdBSEhmaTA0NG9peHc0V1d1cTNUdnpxS0xJOE40cXowdmdidTZ0YXRtdDJtNlBYYUdVQVB3SE5OSm55UE9DaW5nbVRKT1pscEliT1pibDBIaURzcjV4OGtVd3ZiU2tTbDU3TEs1dGFVaw?oc=5",
       "site": "央视网",
       "siteUrl": "https://news.cctv.com"
-    },
-    {
-      "id": "FL-e6534bf51548",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 10:04:37 GMT",
-      "ts": 1795860277000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗中学附近矿企炸药库爆炸 造成七学生死近百人伤 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzd3dkR054dDNBaHhCTzhSZXpiMGJ2N2M1QXpCZW11dVV2TFhYcWl3SXVpQlduZmpNLW1fUTBQMzlNZE1ORWNhZ1o2VktOdWVoT0UwZ2VxTW8wOWdUREtNSG9IRE5hT1JmdWpv?oc=5",
-      "site": "联合早报",
-      "siteUrl": "https://www.zaobao.com.sg"
-    },
-    {
-      "id": "FL-dee1d386d004",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 09:49:22 GMT",
-      "ts": 1795859362000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗库纳尔省爆炸事件已致7死97伤 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81UTZ3T2w2aFBKRUhTSG5URndQbnVleG93OFRkd1l5Y0lPalFKZHpOUmJZaVhmYzZnc0VCb3ZoUVh1QU9Ca0hONkVtcUFtcFlRRUZuZ28xU3M5bzZweU1JelZKeU9jRHdxdzU3M29MMGFFZw?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://xinwen.bjd.com.cn"
-    },
-    {
-      "id": "FL-9a6e7e3ca246",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 09:43:20 GMT",
-      "ts": 1795859000000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗库纳尔省发生爆炸致7死97伤 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PZEU3eXkwQlJWWGt1QkYtOWtKTGN3VnBmZW5FNzBKUURWc3VWV0d6RXpETTVmY1F5VmtZb1JDa01VT25QcFFLRWJfNjVZUG01WGRtSXlCMkJBcXF2T1ZSZ0xmcUhwMHFrWFJXLU5BQjFsWEhTTlMw?oc=5",
-      "site": "新华网",
-      "siteUrl": "https://www.news.cn"
     },
     {
       "id": "FL-035edc8594d2",
@@ -291,30 +183,6 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-a2f6962c689d",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 08:37:42 GMT",
-      "ts": 1795855062000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗库纳尔省一中学发生爆炸致人员伤亡 - 新华网客户端",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR0l0VlJuSkJ2Y08xbEZLaElRYzVHc0swb0loVnNUWmx5NmdVRnF4Q3pnU1J5THQtaGpSYkFJWmJzV1Z1NG4zLU9pUGhkakk4XzZXbUhFRzhBUGg1YllCR0s3RzFHak1HUmlQcHFCZWRVQmdvM29ZdkdacDBsTXBDMmkxU3IwYWtsR1VQalI0dWZmTmNybDBsOFpR?oc=5",
-      "site": "新华网客户端",
-      "siteUrl": "https://app.xinhuanet.com"
-    },
-    {
-      "id": "FL-3d4e5cbab50f",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 08:32:00 GMT",
-      "ts": 1795854720000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "镜头直击丨阿富汗库纳尔省一中学发生爆炸致人员伤亡 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTjViRjBvZ3VnRlZMQmluaWxnN0VLdl9jT1VuLV9IamtGOEhXV2VWREM1dWdfRU5iNXN3V1VZU0QzRDcyVmJrQmlfUktUdGRBTmMwYXNrcWF5dkNWOGc5Vmh4aUprVGdCdHgxbDBtM295b09sYmVIcVRFQXBhUXVCSVp2VTdwb3ZW?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
       "id": "FL-c79e2a2db454",
       "date": "2026-11-28",
       "dateISO": "Sat, 28 Nov 2026 08:24:49 GMT",
@@ -325,18 +193,6 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wZ1VMOFAwd0xPWDBYVjFSb3pyN2NDNXR1R1I1OGhqMkZIX0JxeFdxMHdpWGxmOUEwOXY4ZVVqTXpZbVJLU2JjdzZCUENpWG5TTXJmbVg5Mm1MNk9Db21nRE1PdWFBSm1nX0laNUprMHNYN2NsNXFBeg?oc=5",
       "site": "央视网",
       "siteUrl": "https://news.cctv.com"
-    },
-    {
-      "id": "FL-3c27624c8f95",
-      "date": "2026-11-28",
-      "dateISO": "Sat, 28 Nov 2026 07:08:46 GMT",
-      "ts": 1795849726000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗库纳尔省一学校发生爆炸，有人员伤亡 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KcXNoamRiUnRnS09BWHpPN2Q1cDIzbjBEODEzd0VvYlNzbEtoX0FRM3g1SjRUcnFGZU1hOE5mVFV2WUxCMzlVSnFqY2Z6dkdjMmJFNTctMzBRZmlneUE?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://news.bjd.com.cn"
     },
     {
       "id": "FL-5e735aebc1c3",
@@ -351,28 +207,88 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-7379cfd4a2e2",
+      "id": "FL-ee9fd9da9e75",
       "date": "2026-11-30",
-      "dateISO": "Mon, 30 Nov 2026 09:32:28 GMT",
-      "ts": 1796031148000,
-      "scope": "dom",
+      "dateISO": "Mon, 30 Nov 2026 23:44:23 GMT",
+      "ts": 1796082263000,
+      "scope": "intl",
       "type": "blast",
-      "title": "启源芯动力三大能源方案燃爆深圳CPSE - 世纪新能源网",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpSHlWR3JKQTY3b1gyNGdkR2RFVDNpeEZkMF83blJ2bF9DMjVGUnVCQXNKdHFucVdXcW1mWEc5S1dRbHFQWWZUVlJjWE1nSWgta2pQYg?oc=5",
-      "site": "世纪新能源网",
-      "siteUrl": "https://www.ne21.com"
+      "title": "Explosion on Colombian cargo ship injures 15 people and leaves 6 unaccounted for - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUZpalo3OUt1Tl9CbVduZklBZFVGNU5EcUVyX1ZPTjdINHRkc1oyVGY3U1hxa19hLWp3V3NTMlo5c3RVSjdpbFMxT1NQZzNKY2dwbVQ4el9FaUV1anByeEZlcndETGFpUUpHdGFwbzZNM3FUUWJybEprVldCUk5xS1lCcDN2ZlhoWDVsVVJGbjZQRURYNEpveldzaGpkZEhVRVU1bzlnUTExcXdPQlHSAbMBQVVfeXFMTUQzcEE1TDhyUWl3U2tLUE1MRHc4bHdueF85TzA3RkwtQ1d5MUFPWVJzT2RlcDQxcUVRZHRIc2lfOTJrZm5PaTlpb1B3dnFuQVoxVzNYUXJlVzVvbFpWOWxycTBISU5zYzRPbWE5NkJqSEhadEF6YkZ6b3R3dHFjMm92MjJ1Z1FVTWxLdzBsT0dadi1QM2xURmw3RjhBT0pVdFlxMy1TbzdtU0kzeldjLUhhSFU?oc=5",
+      "site": "ABC News - Breaking News, Latest News and Videos",
+      "siteUrl": "https://abcnews.com"
     },
     {
-      "id": "FL-14cb1c5c5d93",
+      "id": "FL-836235ef8210",
       "date": "2026-11-30",
-      "dateISO": "Mon, 30 Nov 2026 09:21:30 GMT",
-      "ts": 1796030490000,
-      "scope": "dom",
+      "dateISO": "Mon, 30 Nov 2026 23:29:03 GMT",
+      "ts": 1796081343000,
+      "scope": "intl",
       "type": "blast",
-      "title": "图集｜珍珠球收官战！攻防对决燃爆中山赛场 - 手机搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRnpEWHRaUjBoZGpTME03dlpxOUNVNUltNVFMbW1oZkpIcDR5d2RVenRycHlaVkdZQUQxUlRiR0puT2xISWt4Q1E4cURFWmpHVlRRNzZkS1pPZzM5WmthdmNVdGN3eGZiM3dBT1JLc05JSXMwZHNpenMyUzBGWUtMWGloYmt0ZWJuZmJxSg?oc=5",
-      "site": "手机搜狐网",
+      "title": "伊朗恰巴哈尔发生炸弹爆炸事件 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWWdSTlhxb1JzUDBmc3dtalUwNWd6MnVnTXVaWS1WYk1WNWhKdVNZNTVfbHljdUZ1U044WDVNX05aRjhDSUlPZF9jeHhJN240dGU2dVFsdW9SQzZGQWFudC1oODF0WkRHeW5yck50dGZNYk5QeXhMRFV5VmlOekNGTEtsenhLR3FiaWpr?oc=5",
+      "site": "Sohu",
+      "siteUrl": "https://www.sohu.com"
+    },
+    {
+      "id": "FL-17551d944165",
+      "date": "2026-11-30",
+      "dateISO": "Mon, 30 Nov 2026 23:22:00 GMT",
+      "ts": 1796080920000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "哥伦比亚西南部一货船发生爆炸 致至少15伤 - 网易新闻客户端",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90UE1aY0RVN0ZsZ0lFak51ZjExM25wQUQwX0J0UkRCLXNSTDQ5akhJMXVmTmg3UVhFSk93R1JaUVEtMFplZ2lEVm84YTk2bmFNSFQxWWdQZjdWWEY2?oc=5",
+      "site": "网易新闻客户端",
+      "siteUrl": "https://c.m.163.com"
+    },
+    {
+      "id": "FL-c4571d6dfe5a",
+      "date": "2026-11-30",
+      "dateISO": "Mon, 30 Nov 2026 23:11:00 GMT",
+      "ts": 1796080260000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "以军开火；伊朗传出爆炸声；特朗普：以色列组建新政府前不应打伊朗；美股收涨，Anthropic涨近16%丨每经早参 - 每日经济新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YckZocDQ4Wm1TaHlJNlJXZFBjRnFORl81UHBZRkZRS0ZoNktkY0MwZkdKbmZSRFJZRlNwYVNPNnF3dlhiMHVvazdZS2lRaVUyLS1mWXpKNFV2R0lTMDRmVHRrVmx6Zw?oc=5",
+      "site": "每日经济新闻",
+      "siteUrl": "https://www.nbd.com.cn"
+    },
+    {
+      "id": "FL-cc1f8e9a3644",
+      "date": "2026-11-30",
+      "dateISO": "Mon, 30 Nov 2026 23:03:58 GMT",
+      "ts": 1796079838000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "哥伦比亚西南部一货船发生爆炸 致至少15伤 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWEN6MVo2V05EaGdBS0FuQjJjQ1hlOVNTbnpfaDBORVhULW1QRXB2LXVSU1UxSEk5eVljcU93NTE4UHpBWTNQY0FBcXctcmUxV0lrUE1LZE1zRG0xMDF0UVRoYUs4YmRFMTBRbERXRGxlVl9pa29uWFR2UUU0ZklNX3l2YVZBQzZt?oc=5",
+      "site": "Sohu",
       "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-93bab5bd9921",
+      "date": "2026-11-30",
+      "dateISO": "Mon, 30 Nov 2026 22:59:00 GMT",
+      "ts": 1796079540000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "伊朗恰巴哈尔和贾斯克据称传出爆炸声 Anthropic推迟下一代模型预训练至少六周 | 环球市场 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR2Q2c19BLWpDQWxDRUFucW1jQkRwcXMteUxUd25WZWFlY056T0hsMGxyTXVINFphdkpvVHVrSmlyNDRKTTZ2cDJ6aHJYLWluX1MxR3RRTUFaR0hEWUtSM0lObnBVU01qUHVBcXpUOFFyeTBXX080cUJjWkJUeUo3Q2xFVWhkdXlkOTVV?oc=5",
+      "site": "Sohu",
+      "siteUrl": "https://www.sohu.com"
+    },
+    {
+      "id": "FL-c861fb71f79e",
+      "date": "2026-11-30",
+      "dateISO": "Mon, 30 Nov 2026 22:11:00 GMT",
+      "ts": 1796076660000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "Explosion at Marblehead High School leads to arrest - WCVB",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb05EVmZTVW1KUmtpWUNjN0ktVlFkRWZlckU1X004aTdWRFloenBwY3dDUEJRR3RkSlV5RVU3YVBUaFVibHkwcVhZR0VWMDhyNm1zUXNOeDJnUjVhbFZnV2ZZSUgwQzBiRWZsSEVUMVVvaFBRemJzZHVrU2tOaUVyRmVkVDl0SjQtWEE?oc=5",
+      "site": "WCVB",
+      "siteUrl": "https://www.wcvb.com"
     },
     {
       "id": "FL-c679da16ad6a",
@@ -387,16 +303,16 @@
       "siteUrl": "https://sichuan.scol.com.cn"
     },
     {
-      "id": "FL-fc78dd45adcc",
+      "id": "FL-9072157d67fd",
       "date": "2026-11-30",
       "dateISO": "Mon, 30 Nov 2026 08:38:00 GMT",
       "ts": 1796027880000,
       "scope": "dom",
       "type": "blast",
-      "title": "扛住手榴弹爆炸，广汽弹匣电池3.0刷新“不起火”边界 - 手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yRkZrUVIxOXVJY0E3SGRzQWhwZExZbDVWNFVuZkNfYjM3SlZJNFRGU2s5OVBhV2QxMEIzWFdXWWt4Mjk2NVZ3bWt6RkRWcmNSclFSN1F6bXZycFN5ZnBLYmRiaUR5aGdNVkJoWUhMQUw?oc=5",
-      "site": "手机新浪网",
-      "siteUrl": "https://t.cj.sina.cn"
+      "title": "扛住手榴弹爆炸，广汽弹匣电池3.0刷新“不起火”边界 - 雷峰网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80bTRVQ0tyVHlZdWRNcS03SlhWalFQa05xc3JISU4tZlJVOG92TGNqTTJFaHRRTXdaeUpmRDZCS2VreU9nQkE2WjZmNGFGbDFHYkhPaDdQWktUc2dKYWlkMlBmR1FZVUp3S1I3dktVb2RYUFlfYUdN?oc=5",
+      "site": "雷峰网",
+      "siteUrl": "https://www.leiphone.com"
     },
     {
       "id": "FL-8b83f2286714",
@@ -411,30 +327,6 @@
       "siteUrl": "https://news.bjd.com.cn"
     },
     {
-      "id": "FL-40d357d6ddc9",
-      "date": "2026-11-30",
-      "dateISO": "Mon, 30 Nov 2026 06:06:09 GMT",
-      "ts": 1796018769000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "阿富汗库纳尔省发生爆炸已致7人死亡97人受伤 - 新湖南",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vQW5kS1htSjcxNnVWWEJDQ1dycDdqOHVNaVVJTVNhb0JwcC0wUVUtSFFjaGk0N19jRWJSRlhlZTNVQWRxcGlyZkhSVUNFZVBvcjROczZhR1lURHl1dW5KOElDemZ3NUZuUUE?oc=5",
-      "site": "新湖南",
-      "siteUrl": "https://m.voc.com.cn"
-    },
-    {
-      "id": "FL-4e3fc7515d59",
-      "date": "2026-11-30",
-      "dateISO": "Mon, 30 Nov 2026 05:53:39 GMT",
-      "ts": 1796018019000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "燃爆高交会！第二十八届高交会鸿蒙生态展区圆满收官 - 新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtM285UnJGeGhEUHhmbXhSM3F0aERaOVBjVEZYR09UeGJ3Q1NZOVVub2hDUmxyYkFLUGdIWVpoUHloMU1wcTBNbjhTamVaTlpjSEFRUUVHb0tEclRudU5LN0xiQ1VEN1gtYkdWTFdzWkNCQnlvZGdsUlJTTE5mUDQ?oc=5",
-      "site": "新浪财经",
-      "siteUrl": "https://finance.sina.com.cn"
-    },
-    {
       "id": "FL-5c009298b6c6",
       "date": "2026-11-30",
       "dateISO": "Mon, 30 Nov 2026 03:51:00 GMT",
@@ -445,42 +337,6 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94SFhvS3VMYjFsdnlfQ0lqeG1sb0ZPMTczQllJVkdqWG1vQXN2d2t0d1EzT1F4TWVTNWJlcW5DZDA1NkVjTkNwOGQ2TlBfdlpDTzZRUVU2QVVienloajZMaF9hdEo2UEdBcGNGdXNB?oc=5",
       "site": "新浪财经_金融信息服务商",
       "siteUrl": "https://cj.sina.cn"
-    },
-    {
-      "id": "FL-88ce7d066d79",
-      "date": "2026-11-30",
-      "dateISO": "Mon, 30 Nov 2026 02:36:46 GMT",
-      "ts": 1796006206000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "今年最燃爆的动作战争猛片 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBrOHBVM2t6cGlCTWpXM1JMZjM3Wk16Yzcza2QzVXNFUHIzaDZuVGIyXy1YY2hXSVpMaTZhQ0hXWnZySy16Z1BWcEVqUXZpVkxfTXBV?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-e3ed4cc763cd",
-      "date": "2026-11-30",
-      "dateISO": "Mon, 30 Nov 2026 02:24:00 GMT",
-      "ts": 1796005440000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "土耳其报告乌制无人机坠毁，爆炸损房屋玻璃无伤亡|土耳其当局|无人机|乌克兰_新浪新闻 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kM2JlZ1BlaURfSEptR2ZDMjE3U3JkemV6a05CbXBwRXhjY1d0ekpYc3BKcEx0Rm9FTGRIRFZ2RFVseTNrQ21hMVBOVlNqLTZ2LWlpR0JBVzlIbS0wWlVQNVJUMA?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://www.sina.cn"
-    },
-    {
-      "id": "FL-e1c26c99d477",
-      "date": "2026-11-30",
-      "dateISO": "Mon, 30 Nov 2026 01:16:38 GMT",
-      "ts": 1796001398000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "伊朗格什姆岛外海发生爆炸 霍尔木兹海峡管控持续升级 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkREhrdTd0UkZHelpYQ1R1THg3RTJEa3oxWFJORkx0X0U5YnVmUG9yb2E2VUUzQzVHdUdtWWc2bU85NTlPYWFzS01qbFZsN0ZwdWc?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://original.ifeng.com"
     },
     {
       "id": "FL-24c7c93e6b23",
@@ -495,28 +351,40 @@
       "siteUrl": "https://www.ebiotrade.com"
     },
     {
-      "id": "FL-47136da1524a",
-      "date": "2026-11-27",
-      "dateISO": "Fri, 27 Nov 2026 18:30:00 GMT",
-      "ts": 1795804200000,
-      "scope": "dom",
+      "id": "FL-160d55aeb47e",
+      "date": "2026-06-22",
+      "dateISO": "Mon, 22 Jun 2026 07:00:00 GMT",
+      "ts": 1782111600000,
+      "scope": "intl",
       "type": "blast",
-      "title": "长沙湾有地盘发现二战美制燃烧式子弹 爆炸品处理课人员到场检走 - 香港電台",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd3FyZFNiT1ZSMEg4WXJvd3hoUThwWFdHcjFEVnJaay1qdXNSTndJNGkxajl0SHVzTTVfQldKTWFPVk0wU0h1N3ZiOEpYRjdjdGhORU5sVFZnUTdTZ0VLUVdJeXg5cGVHTFBFRTZ2MEdpd1YwR3dFcVFsUklXbjhoTzMtdl91ME9xaVA0?oc=5",
-      "site": "香港電台",
-      "siteUrl": "https://gbcode.rthk.hk"
+      "title": "卡塔尔工厂爆炸已致13人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mR2pTX0YxWjBwQ2lLNC1XZjFhd3IwVEYtWkZFR3ZBU3B5RTFHR1BldmQ3OEkxN2NaWTMzYUkwWENDeEliY3dVNEloOExFS1B6SlZQTENHdWVmTWpUM042M2hRcmo4QS1qdl85cXlhZHJ3R3JGTEU4?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-25844dc207a3",
-      "date": "2026-11-27",
-      "dateISO": "Fri, 27 Nov 2026 16:30:10 GMT",
-      "ts": 1795797010000,
+      "id": "FL-6219c5a90f8f",
+      "date": "2026-10-19",
+      "dateISO": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "ts": 1792393200000,
       "scope": "dom",
       "type": "blast",
-      "title": "硬挨1枚手榴弹 广汽弹匣电池3.0不起火不爆炸 整车功能正常 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45R3lhVG1tRm9iZEx5QnFURmwydWtsSnNhSy1JNmJab2JYclJtcUpBNlRvMkpiR3JiR3JxMWlKZE43dW5kY2s5aEhCY1BtbUZ1eWhzZzlOSDdjT0hYRTU3aFZRdnRVRlRHS09iQWtnaXlXb0Z4?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://tech.sina.cn"
+      "title": "易燃易爆炸！四川曝光一批工贸领域重大事故隐患案例丨安全四川 共同行动 - 四川新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FZ3Fob0VMeUdKTnRXRjd0eG5YNGJXNVVjd1ktWkNHZk10ZGpFaWVYMGNZTFp4OGl6ZlY4b2RnSU5nVmltWjRLaGVnRFhxWkI1eTJyQ3ZCSW5LSjdxV2hDekVSaw?oc=5",
+      "site": "四川新闻",
+      "siteUrl": "https://sichuan.scol.com.cn"
+    },
+    {
+      "id": "FL-b042a088a326",
+      "date": "2026-08-03",
+      "dateISO": "Mon, 03 Aug 2026 07:00:00 GMT",
+      "ts": 1785740400000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "巴基斯坦西北部发生爆炸致14人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OX3RaV3N3UGtxM3h5MDJnaEVzMHR2WnVkNmp2SHJudTdPMUEzR3lSa0xaZlExRkU1SldaZjNpTXJjQ0tQSnE3NHQyU2R1T0x4dTBhRTJVb0FFYTk5T1BWNkVsSTkyNkkyM3VFWnBkZDVnMVJUOWlrUi1NWWhERlE?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
     }
   ]
 }
