@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:59:31.509Z",
+  "updated": "2026-12-06T12:52:58.462Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -51,6 +51,18 @@
       "siteUrl": "https://world.people.com.cn"
     },
     {
+      "id": "FL-dc6fb5b77254",
+      "date": "2026-12-06",
+      "dateISO": "Sun, 06 Dec 2026 03:16:56 GMT",
+      "ts": 1796527016000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "伊朗称5艘油轮在霍尔木兹海峡东部海域爆炸起火 - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQQzJORW9sUE5SMDlZcV9kUkhMXy04TUgtdzFrcjhySmFJTm5IQ0tsN25Ua19CX015ZkZZNEpiV1hJUnR6MDJmU1BLeC1GWHBac3h6NWhzeUpOMEdTVW9tT0pOdUw4V3VGeVZPaVhmbnNOSzc4Y0stQQ?oc=5",
+      "site": "央视网",
+      "siteUrl": "https://news.cctv.com"
+    },
+    {
       "id": "FL-5f6efb0e71f9",
       "date": "2026-12-06",
       "dateISO": "Sun, 06 Dec 2026 02:23:00 GMT",
@@ -63,16 +75,16 @@
       "siteUrl": "https://www.shobserver.cn"
     },
     {
-      "id": "FL-d6a707716e50",
+      "id": "FL-524615623477",
       "date": "2026-12-06",
-      "dateISO": "Sun, 06 Dec 2026 00:29:43 GMT",
-      "ts": 1796516983000,
+      "dateISO": "Sun, 06 Dec 2026 00:07:00 GMT",
+      "ts": 1796515620000,
       "scope": "dom",
       "type": "blast",
-      "title": "隧道大巴乘客：2次爆炸后烟跑了进来 事故致26人遇难 - 中华网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PY1pxUm9CbnJyS3lqcnRac2tVTTk0VGhVSGkxRXhfNmt6U3J4OGJKVUJHZWtLdW5XNjM4RFc4dU9BdlhVSElQaTdTc2Nrd29wN3NJTVp4elh4T3JGeE5RQUg5SHhLVHc0OG5qQ2Npa0c?oc=5",
-      "site": "中华网",
-      "siteUrl": "https://news.china.com"
+      "title": "泽连斯基：俄核科研机构弹药生产设施爆炸与乌无关，爆炸是俄方自己造成的；该事故造成5名员工死亡，事发地辐射情况正常 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORHd4MnNpTlMxNnBuZHIwRkdCNXl3c3NnbFNNaHJBVkV0OTQ2UnROaXJpWEdmSkJCUlVNYVk5ejEyOEF2emU2elRNQnhaS192dWdKTXYwc2hhYUt0NkZrV2VjdlJad2t3OElBNWlMbjlaY0RpRGczV1RmTzhWdERkWXZ2NUFjSEpXWHVKag?oc=5",
+      "site": "Sohu",
+      "siteUrl": "https://m.sohu.com"
     },
     {
       "id": "FL-5e735aebc1c3",
@@ -85,102 +97,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlemFCa3lteDlkZERLTXRLMHhpeTIzNmFqanFBczVPaFNjQjVxOHNJNm54Tkhua1FqOGtuaUhBLWdRSWxXaFRoZThQZXJqclRIV1pUaTNhcjhHU0dwRzA1WXNQc2ZOVEhXX0Z1NUVBcnBUalJRWkE3ZlE0S3NOaXM?oc=5",
       "site": "新华网",
       "siteUrl": "https://www.news.cn"
-    },
-    {
-      "id": "FL-3e151aa465f1",
-      "date": "2026-12-05",
-      "dateISO": "Sat, 05 Dec 2026 23:41:33 GMT",
-      "ts": 1796514093000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "秘密运油，昨晚5艘油轮爆炸！胡塞武装呼吁所有投资者和资本持有人离开沙特！油价多空拉锯 - 东方财富网",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbnBkSGZkV1phZ1Fyc1VOTF82Y3Y0NVVHZ0VOQzJXdURsbVNTUXFQOHFpbEE1NjhkWTRaZFVrZ1dBOU82QURWQWRISHZZVFRZaXFUeGg1Z0dnVm9lc05VQg?oc=5",
-      "site": "东方财富网",
-      "siteUrl": "https://wap.eastmoney.com"
-    },
-    {
-      "id": "FL-22383103cd36",
-      "date": "2026-12-05",
-      "dateISO": "Sat, 05 Dec 2026 22:52:00 GMT",
-      "ts": 1796511120000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "伊朗：五艘油轮在霍尔木兹海峡以东海域发生爆炸 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tZ0xnSjVuREpfT3RvUFg5MnVsRW5CMnEzNV8tZl9WVTdfbHFJRDVtOUtSSHN3a003b2c5NmhIZ1JUbWRxNW5Dc2ttOVFsMl9fdkxOZjE5WlQ4bS1udDZhNm9rSGVqVl81MVczZDROT3o2QQ?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://xinwen.bjd.com.cn"
-    },
-    {
-      "id": "FL-56ce255b53b6",
-      "date": "2026-12-05",
-      "dateISO": "Sat, 05 Dec 2026 22:39:12 GMT",
-      "ts": 1796510352000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "美国环保署：爆炸未导致空气、土壤和水中的铅含量升高。 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aVGpTb2QxdFlLcUJBOHhXd0VLQW1UdTg5TzREVk8zeU53cGcyeXF1cG1tTVFhWldrZnJFa3VNRjU0RWsta2wycTZWaw?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://wap.cj.sina.cn"
-    },
-    {
-      "id": "FL-d16fb5273323",
-      "date": "2026-12-05",
-      "dateISO": "Sat, 05 Dec 2026 15:59:00 GMT",
-      "ts": 1796486340000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "泽连斯基：俄核科研机构弹药生产设施爆炸与乌无关 - 每日经济新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51TjlPM1pucWhIWGNtRVBEekloMkNlN05pRGw4aV9LSUJ6T3MyVGlOSEFRT0phMTR5V0xVelJJU1lVQmdBZzZEdHQzRUducG9LUnhhX1pKODlpTWs2cDNHZGtTSTNwQQ?oc=5",
-      "site": "每日经济新闻",
-      "siteUrl": "https://www.nbd.com.cn"
-    },
-    {
-      "id": "FL-bcdbd0ac7544",
-      "date": "2026-12-05",
-      "dateISO": "Sat, 05 Dec 2026 13:36:47 GMT",
-      "ts": 1796477807000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "泽连斯基：俄罗斯核科研机构弹药生产设施爆炸与乌克兰无关，爆炸是俄方自己造成的 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zVnJqOFhiUkRZdGxibUtYdm9wRjlISW9rZGdjeGswdkdPWElObWdFbWVDYURoM1VQQ3gzMEp5d2lTQjUxbzhRekMtRDdrLXk3ZjVXZDFJbGVEemprNkIyTw?oc=5",
-      "site": "ThePaper.cn",
-      "siteUrl": "https://www.thepaper.cn"
-    },
-    {
-      "id": "FL-77c47db41c39",
-      "date": "2026-12-05",
-      "dateISO": "Sat, 05 Dec 2026 13:32:42 GMT",
-      "ts": 1796477562000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "詹姆斯喘粗气眼神坚毅状态爆炸，死亡之瞳42岁版本 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xdDBQZDJsQzdqd2tyOTRkYVFuVXk5WEhTd1V0TlJXaTVrSVZzcmhqUmtSS0hya2xwMU1hY0ZZWDhxMjIyQXo3V3hyMnk4RHBKMzVycnVnbjM2OEhRVFJPN21KZjNXSkRHMFRTR3JEMFA?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://k.sina.com.cn"
-    },
-    {
-      "id": "FL-d0f1d74daad3",
-      "date": "2026-12-05",
-      "dateISO": "Sat, 05 Dec 2026 09:37:06 GMT",
-      "ts": 1796463426000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "（外代一线）阿根廷南部一化工厂爆炸 - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2RsYjJtbGNlZGVJNmxHY18tLWNRR1JkTzFVVWhxeWU4Z18tVGlFb1Ywdi1yUHhRdmNHd1YtTEZYaFFIWklseWMxQ2Z3Z2pqQVdRQXM3cS1PT2ptWlZINmdTeTRKd3FUVTB4eWZJM1dyOVk1N3pEZ3k1bW5tcFhvc1hySjNfT1h3?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-b22e771ff0c5",
-      "date": "2026-12-05",
-      "dateISO": "Sat, 05 Dec 2026 08:22:14 GMT",
-      "ts": 1796458934000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "突发，霍尔木兹海峡，油轮爆炸；沙特首都传出爆炸声，居民收到警报；基辅遭袭致1死12伤；国际油价下跌；钟睒睒捐赠100亿元股份｜每经早参 - 东方财富网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04RU04clp6ekNQQXdiYk9NM05iQy14Wkp4RVp6cE1xdmltOWo1R3NiWTNaSWFFX1hNNEFoRGFhN251N0J1QTExXzlYNFRDSDRjWTBVOXRnNGJEZTRPWFpsT011TQ?oc=5",
-      "site": "东方财富网",
-      "siteUrl": "https://emwap.eastmoney.com"
     },
     {
       "id": "FL-6219c5a90f8f",
@@ -207,14 +123,26 @@
       "siteUrl": "https://www.voachinese.com"
     },
     {
+      "id": "FL-45e1b04f4f04",
+      "date": "2026-12-04",
+      "dateISO": "Fri, 04 Dec 2026 18:19:52 GMT",
+      "ts": 1796408392000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tbUlROWhhVDBPNHBacmtrWTJ2ZE9wRGd2dmwydkdiUHJmbXd3S1NQWUJDWFNuN25tQnRMVHdtQ0d6dGdaajZTMld4bzBCVll6MWJzWWtPYzBpbHc?oc=5",
+      "site": "BBC",
+      "siteUrl": "https://www.bbc.com"
+    },
+    {
       "id": "FL-122bda4c1062",
       "date": "2026-12-04",
-      "dateISO": "Fri, 04 Dec 2026 14:04:15 GMT",
-      "ts": 1796393055000,
+      "dateISO": "Fri, 04 Dec 2026 14:04:16 GMT",
+      "ts": 1796393056000,
       "scope": "dom",
       "type": "blast",
       "title": "俄核科研机构弹药生产设施发生爆炸 5名员工死亡 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5rOXRGdC0xM3FoT1pzUXVSdnprQ2Zkb2o4ZjVGSlNiQUlabWZaakRnWnRmWDJzYTVzMFNsLUR2c3B5bXV4YndqM2hJT3RNS3JSSzJ4clk1UmpNU2N1dEVfLW1lLTBHOVB0bC1EczdUekV5Qkh2aW9N?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SV1E1cGxNNWVSWnMyaWdHVDgwX0h5ZWlJSjJJQnZSUUNZaDdjdHNRZHZ0Mk0zYUpScHJ2Zzl1V0QyUGVnUEdSUU81NmJReGtvQ3Y1cFFZSjRqRUlvN2ZrVTlOOXRQTHNtUmNEazdBSUVCTnVib0tpRk1OcFMyLW8?oc=5",
       "site": "新华网",
       "siteUrl": "https://www.news.cn"
     }
