@@ -1,19 +1,7 @@
 {
-  "updated": "2026-12-17T22:30:46.721Z",
+  "updated": "2026-12-18T01:42:31.327Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
-    {
-      "id": "FL-368cf739b67d",
-      "date": "2026-12-16",
-      "dateISO": "Wed, 16 Dec 2026 23:02:05 GMT",
-      "ts": 1797462125000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "伊朗称四艘油轮在霍尔木兹海峡附近海域爆炸起火 | 环球市场 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91WUFqczVMUlhCNzVuZkxxWWxLSC1xQnJ4cXhZU2Y3dXdfYzIxM0d1MWhZUWhaT1VlUktDQ0ZrcV84TlNsRkhmUg?oc=5",
-      "site": "财联社",
-      "siteUrl": "https://www.cls.cn"
-    },
     {
       "id": "FL-fe11062f6eda",
       "date": "2026-12-16",
@@ -99,18 +87,6 @@
       "siteUrl": "https://songkhla.china-consulate.gov.cn"
     },
     {
-      "id": "FL-8df1fc39eb0a",
-      "date": "2026-12-16",
-      "dateISO": "Wed, 16 Dec 2026 10:01:57 GMT",
-      "ts": 1797415317000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uaEdFZVpoSmlmY2g3cjVuaURJdlE2M2oyT2s3MWRyYXBCRDNNYk4xNU0tV1BJTWN4MHN6R1NYRTk3VW5ydExOcUFmTDJyUUJDTkRnd0VrQ3p6NTZiSXVJaFgxam1lV3dw?oc=5",
-      "site": "中国新闻网",
-      "siteUrl": "https://www.chinanews.com.cn"
-    },
-    {
       "id": "FL-8d150788d8ea",
       "date": "2026-12-16",
       "dateISO": "Wed, 16 Dec 2026 09:32:00 GMT",
@@ -121,6 +97,30 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xdFYtTDFPcGNSdjN6UkVtMVlITGFlUGJIQUlZSnIzM0FUN05YeUtEMDYzeWI3aUdPNExJdXJGNlBwZkRWb2tIWkZCQndzLVFoVmNGdE9VcmxxUTNCUnBvdlFDd05Qa1l4Z0l2cC0wbnAwWS1KTkJwSA?oc=5",
       "site": "央视网",
       "siteUrl": "https://news.cctv.com"
+    },
+    {
+      "id": "FL-715a072c315d",
+      "date": "2026-12-16",
+      "dateISO": "Wed, 16 Dec 2026 08:24:00 GMT",
+      "ts": 1797409440000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚爆炸军工厂明火已被扑灭 - https://www.hkong.cn/",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3cFk2TVZVei1wYzdZYUxTRklnZEw3eVBJWmJVRnFlM3hESmtSTnh4RzVLYmdKVXlBeE02RGZMS3h6alNJak1ta1Q2NDRDS2h4cUJ6Mw?oc=5",
+      "site": "https://www.hkong.cn/",
+      "siteUrl": "https://www.hkong.cn"
+    },
+    {
+      "id": "FL-01aa87e35fc3",
+      "date": "2026-12-02",
+      "dateISO": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "ts": 1796198400000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "巴基斯坦西北部爆炸事件已致3人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOaVg1OTBEMVRZQ0IyaVRLRlpUUC1XMXQxcHlwem9CYnJWcEN3UXF6dndhZE85N2FMdUFrOXlxOG90UDctYWp1czBnUjA3cVJSbmt0cVBqZTVmRkwzSW1idGgycDRxRl9MRUlFWjl1NGZYYkRQTmFFdDRNaEFoX28?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.xinhuanet.com"
     },
     {
       "id": "FL-bd4731ffeb7c",
@@ -147,18 +147,6 @@
       "siteUrl": "https://news.cctv.cn"
     },
     {
-      "id": "FL-89c4cb8c547b",
-      "date": "2026-12-15",
-      "dateISO": "Tue, 15 Dec 2026 12:17:00 GMT",
-      "ts": 1797337020000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "塞军工厂厂长否认曾向俄乌出售：除非遭雷击或破坏，否则不可能爆炸 - 观察者网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2ald1dW9IbmR3NGt2NDdwWm9PNDI5N1Q2YUFIcHZfLWhvUFV3TGNraEFNNmczSmRROVlScGlheGV5VmJRc0l4ak1TaElPR0xZTXFtanNWTHNFMU8xUS1iUFhWZVppZmp5Sm1HRXpkWGNSQzA?oc=5",
-      "site": "观察者网",
-      "siteUrl": "https://www.guancha.cn"
-    },
-    {
       "id": "FL-d6a7ff54b61e",
       "date": "2026-12-15",
       "dateISO": "Tue, 15 Dec 2026 02:40:57 GMT",
@@ -169,6 +157,18 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqZkdDaVB5b3JXVktZazNDVjZUUTdwcGRoSlViMUMyS0MzNjBGeUQzVl9ocUJ4bXBnR3ZEZTQ3TFMtRGl6R3dQdGl5b2dXVVcxZU5qSm81QWIzMGlRZk1xTjlBczg5SVp4U0w3dTJtYlVsS2E0S0xxaFpRQ0tLZw?oc=5",
       "site": "新华网",
       "siteUrl": "http://www.xinhuanet.com"
+    },
+    {
+      "id": "FL-7282ae31ac6e",
+      "date": "2026-12-08",
+      "dateISO": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "ts": 1796716800000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "土耳其北部一煤矿发生爆炸 已致14人受伤 - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14ZHNXeFkxTWpzU1hfd3JucFNBREg4RmxyX1RpY251TVVkQll0NmlfQmp4S3BiYTRPVVZock1HX0FsZlh5TDlBSWE2RklpUzkwTi15RVd2TVJhbVNBc3pmckp5ZHFxT2d5WDVrc0RxWDdlYWgybXFuUw?oc=5",
+      "site": "央视网",
+      "siteUrl": "https://news.cctv.com"
     },
     {
       "id": "FL-c6461128ad2c",
@@ -183,16 +183,52 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-23243ad27d64",
+      "id": "FL-59dac56d36ea",
       "date": "2026-12-17",
-      "dateISO": "Thu, 17 Dec 2026 19:36:01 GMT",
-      "ts": 1797536161000,
+      "dateISO": "Thu, 17 Dec 2026 23:48:05 GMT",
+      "ts": 1797551285000,
       "scope": "intl",
       "type": "blast",
-      "title": "Officials: 36 dead, 26 still trapped in Indian coal mine explosion - upi",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZy1hV2hTMnNWMEJiNnltM1VfZ1NYUDJQYm1MTV9aSVlfMnFjZzNJZFZ5NlU2bU16anA1bHIxS2lSOTRtYW11c2ZNVWIwNU14OFhhLUwtV2JEMVh0Y2pHWGFtdmpncW5zR2FyVFZCVExqWkEyYWpMa3F5WGRXdk5sVzB4NENRekc5T1QwODNIdE1acVBpd3k3VFVEV01iS241ZEFUUF91cG9HVU5XeVpZ0gG0AUFVX3lxTE9rQXMtT2xVTWhCNVVaS21TU29XbjdCTlktaDI0Y3Zsc3JhTjFSRTV2MEFUR1BiZ0ltUkJNN1oya0F1WS1YM3RydVYwN1FNejZfUGRJeFZvclJqclVlcmV1WlY5NGdfcjh3dFVwWDltaWVmSkctZDVWMTJNaklUcmpNM2x5eW5RRnNsVGE0bmQ0MHVsN0w3SGtxMUNvbkw2RjkxaFZZQm1vTVE5aU5sS0xybVJ5Rg?oc=5",
-      "site": "upi",
-      "siteUrl": "https://www.upi.com"
+      "title": "国际油价涨超3%，美油涨破80美元，黄金白银拉升，加密货币大涨，伊朗：2艘油轮在霍尔木兹海峡附近海域发生爆炸 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdS12UWRyaVFpdlNzcExTbkc1MXpxUnF1aXFDZDA3RGpKc2dTeGZPdjFMS3RJT05zYmpVWENPQ0x6bGxQcmNONXk5X2E3eHVGaExhc2l4Tkk1Wng5el91M1ZyZ0pvQ0pzYTUzRUxVcWJ6UkZGYWRKbGw3ZGZ3QXd0MXZvMkNCbWo0d21LVQ?oc=5",
+      "site": "Sohu",
+      "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-5c6e42e279ca",
+      "date": "2026-12-17",
+      "dateISO": "Thu, 17 Dec 2026 23:14:00 GMT",
+      "ts": 1797549240000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "霍尔木兹海峡油轮爆炸；爱泼斯坦案大消息；伊朗：不会屈服，只有当美国承认其失败时，战事才会结束；国际油价、美股大涨丨每经早参 - 每日经济新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kMXlnYS1HY0FsRVd5YlNNVHZHUkZwZ21HcUFKYWl3V25hRklScWo2NlZmMnRVTmpkT3NORTlrbE0xOUtLRGU4aUJIZURaYlRmWkZTcTNVSXVKQ2dSRXEyY0VBdmh0dw?oc=5",
+      "site": "每日经济新闻",
+      "siteUrl": "https://www.nbd.com.cn"
+    },
+    {
+      "id": "FL-8b39424c15ac",
+      "date": "2026-12-17",
+      "dateISO": "Thu, 17 Dec 2026 23:03:46 GMT",
+      "ts": 1797548626000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "世界总览｜蓝星俯瞰｜印度煤矿爆炸已致33死 29人被困井下：《每一次爆炸，都不是突然发生的》 - 潮新闻客户端",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwMmlaSzA3X0wweFVZajhfd1k4a0d2OXg4VHpCR3FVQzVHN2JnN2hhSEs2TThtbkZMbXhwRVhidHJiVEdXQ09wNWtqSU80RDRtM0dqLVpZbDlTVXA3QlBmbXA3c1RiS082OWNtY3dnOWhGWm8?oc=5",
+      "site": "潮新闻客户端",
+      "siteUrl": "https://tidenews.com.cn"
+    },
+    {
+      "id": "FL-8c9ecb885a2d",
+      "date": "2026-12-17",
+      "dateISO": "Thu, 17 Dec 2026 22:28:00 GMT",
+      "ts": 1797546480000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "伊朗称两艘油轮在霍尔木兹海峡附近海域发生爆炸 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oVzE5dlRFNUtWdmZwYXRYMVhTMlFKLXhqLWlTemhBbFFEZnpzSzkyWV91NjQxc0tPbXN5UWlQTXN0QUEyZEtrWUVtLTdkY0pscDlqX3JHa2MtYU5zdk9lYXpGTXJWdHBheXpZRThIN1BMdw?oc=5",
+      "site": "京报网",
+      "siteUrl": "https://xinwen.bjd.com.cn"
     },
     {
       "id": "FL-9c7ac4ad5ca5",
@@ -231,18 +267,6 @@
       "siteUrl": "https://www.swissinfo.ch"
     },
     {
-      "id": "FL-ee48ab1d5b66",
-      "date": "2026-12-17",
-      "dateISO": "Thu, 17 Dec 2026 12:23:15 GMT",
-      "ts": 1797510195000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "2 艘油轮海峡爆炸起火！关闭识别系统还遭战机掩护，霍尔木兹风险会再升级吗？ - Sohu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMEg5WHFna1dZSDJFQVA1VEZIZDBrbWstSy1fcHJIVjRXQ1kybzhmRlFnblp1UlF0SGJ3QTZUZmJYT2lhc3N0Vkl6bHk0NTNaQ0ZiYlhWSFU1UVBnQXRPNFdNOTExUVB5UnUtVUdyRVpuTlVFLWVfUHEwWkdhbTJXZk51NDBEYlRk?oc=5",
-      "site": "Sohu",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
       "id": "FL-015f04091bf8",
       "date": "2026-12-17",
       "dateISO": "Thu, 17 Dec 2026 11:35:47 GMT",
@@ -253,6 +277,18 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91ZDBCeUpfZ0prVVM3ZlJvWFZQN0dIczd3QjZQSERiRnJkdjhVNFZUZTdxeVBjeVJXNVFwVGVEVVIxcTBxX3FFOFVNNk53NzlyUVhPSWM5QXpWa09iUTduazRPMlA4Y09SNkY1VnhCNkUzUTU0Q212LQ?oc=5",
       "site": "8world",
       "siteUrl": "https://www.8world.com"
+    },
+    {
+      "id": "FL-1efab260c067",
+      "date": "2026-12-17",
+      "dateISO": "Thu, 17 Dec 2026 11:28:00 GMT",
+      "ts": 1797506880000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "油价拉升！霍尔木兹两艘油轮爆炸，以军证实空袭打死哈马斯高级官员之子及海军指挥官 - Sohu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1NueE5Cdk9SdmVvbk5jVzRZRHpQN2UtS1I4QjU5amRwcktiOUVvS2FTMU5wRFJ5UVh5Q19venFIT1ZyaXFlZzd2UWUycmRHd2hhU09ST1FUM2F2QVBLdEc4UmN0RTlCNHFFaFRIaTV0UHhXNHJNczBwekN2UGtialRzR3BvaVBpc3NFaQ?oc=5",
+      "site": "Sohu",
+      "siteUrl": "https://m.sohu.com"
     },
     {
       "id": "FL-7699cc1d561c",
@@ -267,18 +303,6 @@
       "siteUrl": "https://m.voc.com.cn"
     },
     {
-      "id": "FL-b991de14c221",
-      "date": "2026-12-17",
-      "dateISO": "Thu, 17 Dec 2026 07:59:17 GMT",
-      "ts": 1797494357000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "乌克兰敖德萨一汽车爆炸，司机幸存 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCcXpobXJRUXl0aUNGUHRnN0lxdGtnUXJIMERxRzlJd2NsMFRCX3pDU3E1TGtHYkxmblpyeWxHUDNlT1dHSGRmVGRjMEpnN0FKM1dXMTdNTGNKZi1CaDFzV2o3akN5VVcycjBNMmNTYTZERWs?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://k.sina.com.cn"
-    },
-    {
       "id": "FL-452886ac2493",
       "date": "2026-12-17",
       "dateISO": "Thu, 17 Dec 2026 07:37:48 GMT",
@@ -291,30 +315,6 @@
       "siteUrl": "https://www.aljazeera.com"
     },
     {
-      "id": "FL-c8f96a292fc1",
-      "date": "2026-12-17",
-      "dateISO": "Thu, 17 Dec 2026 06:34:36 GMT",
-      "ts": 1797489276000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "塞尔维亚爆炸军工厂明火已被扑灭 - 旅日侨网",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUWs2bC1MbE9PRldBa0puOTNEbk5qbDhyRWFVajFjeTJ3RUdCbUluTnlMU1JZTXRTUF92RWdIRFRsdkt2Mk95YTRNTHpTNW9Qc3BqUENlTVd4WWpqRENtYXNyWjFIWlBoRjBKOWxNNTdxOHJ0QUszV1F6Z3FHamFWNXY0UzNuOWcySVE?oc=5",
-      "site": "旅日侨网",
-      "siteUrl": "https://www.jpchinapress.com"
-    },
-    {
-      "id": "FL-191caf1e4288",
-      "date": "2026-12-17",
-      "dateISO": "Thu, 17 Dec 2026 05:08:00 GMT",
-      "ts": 1797484080000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "[中国新闻]塞尔维亚爆炸军工厂明火已被扑灭 - CCTV节目官网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4TWJXSU1fc2pGR0kzTnh2UVNMd2lwN1FJUGNyT2pqWTVlVktJd0VaNzNucnZUajZvNDBINmZ2Q2JQZ29YTW80SnRnVmlPMXI5WWdtZGppWEdBenpEaUdvWkxONllJSGYtaVl1Z3dSY2V4Vm5ETXc?oc=5",
-      "site": "CCTV节目官网",
-      "siteUrl": "https://tv.cctv.com"
-    },
-    {
       "id": "FL-6f4d1d17c504",
       "date": "2026-12-17",
       "dateISO": "Thu, 17 Dec 2026 03:43:08 GMT",
@@ -325,18 +325,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03TFNwdHpncHdqdXI5aWJCbGoxN0lFcjlVZ1BLNzIxMFowWUo1dDltUWhLWDlNUU0wR0xqWkxVSTE2cml4amx6c0loWmtjMlM4blE?oc=5",
       "site": "凤凰网",
       "siteUrl": "https://original.ifeng.com"
-    },
-    {
-      "id": "FL-be68ad492531",
-      "date": "2026-12-17",
-      "dateISO": "Thu, 17 Dec 2026 01:26:00 GMT",
-      "ts": 1797470760000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "印度西孟加拉邦煤矿爆炸遇难人数升至18人 - www.hkcna.hk",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZemRMZjgyUkFIcTRhanFkeS1ubUdmMFRVWWxzaXpvdnJ5c3k0OEQ4YV9zX2NvLWNrdUxaQ1J2eFNGVXo4Wk16WmdDQ29xdUZDU0o5VVp3SVBtY1lmaXp2aEFjc3IyRVA3cFR3N0JHaw?oc=5",
-      "site": "www.hkcna.hk",
-      "siteUrl": "https://www.hkcna.hk"
     },
     {
       "id": "FL-f75069511604",
@@ -625,18 +613,6 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FZ3Fob0VMeUdKTnRXRjd0eG5YNGJXNVVjd1ktWkNHZk10ZGpFaWVYMGNZTFp4OGl6ZlY4b2RnSU5nVmltWjRLaGVnRFhxWkI1eTJyQ3ZCSW5LSjdxV2hDekVSaw?oc=5",
       "site": "四川新闻",
       "siteUrl": "https://sichuan.scol.com.cn"
-    },
-    {
-      "id": "FL-19a8110b3000",
-      "date": "2026-12-14",
-      "dateISO": "Mon, 14 Dec 2026 16:06:16 GMT",
-      "ts": 1797264376000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "沙特首都利雅得传出爆炸声 费萨利亚塔遭袭 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mREpGbUh6TkhMMkFDTEZPcWVJY1l1RTZQdUpMMEw1bUhIcWh6djlBM1RZRUFxejVBSVRkUW5UMVdRbGRNQnU0OE5vRE9oVjVFeGM4cDZYVVhFQ25mYjdSZnd4dmVIYTdvY1dQTllWb3NVdzlmMkxN?oc=5",
-      "site": "央视网",
-      "siteUrl": "https://news.cctv.cn"
     },
     {
       "id": "FL-0a950437e0b6",
