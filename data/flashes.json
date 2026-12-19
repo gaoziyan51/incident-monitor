@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:15:34.647Z",
+  "updated": "2026-12-19T20:16:02.922Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -61,18 +61,6 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VRHR4eFpYdjF0X09BZTRYNTRlY1ctc0ZEOVBVVDFweWFXSVM5aHhVY21UbU11cTN5NmV6X3JxQVlhVUJkT3BKMTd3OVhYdkdxZGpCa3hNVjJjRFlYakdoODlQMHlJMWtwc0xSakF3?oc=5",
       "site": "中华人民共和国国务院新闻办公室",
       "siteUrl": "http://www.scio.gov.cn"
-    },
-    {
-      "id": "FL-1696cb638541",
-      "date": "2026-12-16",
-      "dateISO": "Wed, 16 Dec 2026 10:39:42 GMT",
-      "ts": 1797417582000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "新华社消息丨习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUXJnbnhlWk1ja3pRc2otdG1qeVpBS083X01PREVTVDFHbGxleEd3TFUwZHB1WE9zNk9QX0k1N0FqSG43QTdXcGRTVWM0THNRdjRjblNzUGRES1J0RGhVYWJfNG5DUDY2NFVCcFRmdVFwbDQ3b2xDSUV1ZFgtLTk2LWRDbUpMRHoxZ2RyMVlDWGxVT1VXX2VJOGln?oc=5",
-      "site": "新华网",
-      "siteUrl": "https://app.xinhuanet.com"
     },
     {
       "id": "FL-5b015e3dbe0e",
@@ -267,28 +255,40 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-fa4c9413befc",
-      "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 14:13:10 GMT",
-      "ts": 1797689590000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "FIREFIGHTER HISTORY – FOUR FIREFIGHTERS KILLED IN WALL COLLAPSE FOLLOWING GRAIN ELEVATOR EXPLOSION AND FIRE – FORT ORANGE MILLING COMPANY – ALBANY, NEW YORK – DECEMBER 19, 1892 - Firefighter Close Calls",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNaW11dHllLWN2c1Z4VzhoX1g4RmstdGFUQ3FyOEh3MHQweUNXekgyRjBKandVbFVDRkJjLWdsdEw0WEoyWXNFZ3piaEs0UU5mQ08wcFhjenhwSmE3TmVKM2wwaHVrM0cxTUFyT1FNbkE0UjN1d1BrZDh0Ti1UV0c4QkhjVjZpRmZWNkRzVkhIN1IzZVhTaHZzRlVUbUdCSk52VUhlTHpQT3pFVjJPOFRlTVZoalBXVUxGQlBuRHh1aWVwazc4aHN1RVl2UWdXUkRvb204dnBMSE1RaEVsM2JXZ0JKbkhqLU5DTVNWdTBIV25XQk1VaF9vSnQ1R2RnZW9tb1l1UmZKZ1VONll3Wm9SZHJrMkphOHpIV0dRdDJmc2NjQTNuelBNY3ZHay1Qdw?oc=5",
-      "site": "Firefighter Close Calls",
-      "siteUrl": "https://www.firefighterclosecalls.com"
-    },
-    {
       "id": "FL-74a73083cd63",
       "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 13:46:33 GMT",
-      "ts": 1797687993000,
+      "dateISO": "Sat, 19 Dec 2026 18:50:02 GMT",
+      "ts": 1797706202000,
       "scope": "intl",
       "type": "blast",
       "title": "$10k reward offered in Detroit liquor store explosion - WXYZ Channel 7",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSENSSFdmSXROMlNBNlBnRTRHelVXRE5CUXVCeGZ6dmZsLTVmdUFJc3Y2SmtVY2F6Q1J2QmhoS3lGQXkwdXg3VkF2ckp5WHV3Y3lLNVY0clFqb2poVUZTYlhwUTUxbExiZExGSUpXOU4wOW9wOU9mNEdwN0dSYnRMRzg2MHg?oc=5",
       "site": "WXYZ Channel 7",
       "siteUrl": "https://www.wxyz.com"
+    },
+    {
+      "id": "FL-795c02617372",
+      "date": "2026-12-19",
+      "dateISO": "Sat, 19 Dec 2026 18:44:00 GMT",
+      "ts": 1797705840000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "美国情报机构将塞尔维亚致命工厂爆炸事件与俄罗斯军事情报局相关联 提供者 Investing.com - 英为财情 Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12TkZaSEZwRUJEWFRqZFZyWHhLb3ppWVJqcEN4aXQ3THNpUXMxUUd3ZERYX1hZX2tXU2d0RVFtcFplUDJYMG5ScDh4V2tJUy1POTdENWV1WVkyb25fOXNKVFJMUVp0VnVzdmc?oc=5",
+      "site": "英为财情 Investing.com",
+      "siteUrl": "https://cn.investing.com"
+    },
+    {
+      "id": "FL-e0a13a8aa678",
+      "date": "2026-12-19",
+      "dateISO": "Sat, 19 Dec 2026 17:12:11 GMT",
+      "ts": 1797700331000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+      "site": "The New York Times",
+      "siteUrl": "https://www.nytimes.com"
     },
     {
       "id": "FL-c073c1243b13",
@@ -387,16 +387,16 @@
       "siteUrl": "https://mobile.bjd.com.cn"
     },
     {
-      "id": "FL-5f0f41fead15",
+      "id": "FL-60ed76bea8cd",
       "date": "2026-12-12",
-      "dateISO": "Sat, 12 Dec 2026 14:41:13 GMT",
-      "ts": 1797086473000,
+      "dateISO": "Sat, 12 Dec 2026 13:29:10 GMT",
+      "ts": 1797082150000,
       "scope": "dom",
       "type": "blast",
-      "title": "塞军工厂爆炸事故致11人死亡 1600多人就医 - 新华网客户端",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaldyZzVGNXdiTEcxN19yY3VEVGdGMGw1ZkVmVWtvc0xkQk5VaExpeXlCOU9kNTdhOEpzMEtLbUJ4ZHAxYUxaQ3dHRHRoUThrRi1ZaWtPdmlzYzdHNjZoYUgxLVM1NldvWTkxQmFiVDYycGtFeUk5Q0Uwb0JCS3VZeHNtTkVVS2hUQkVGYllUanhyR3UtQnFTT0FB?oc=5",
-      "site": "新华网客户端",
-      "siteUrl": "https://app.xinhuanet.com"
+      "title": "塞军工厂爆炸事故致11人死亡 1600多人就医 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrTFpqbTJ6UlRTSWROTmJQanNBMFYtQzdiaTRYbFo4cUFPajlmNjIwclBINE1GMWt5ZWlvcWVVNDhpNmFwQXNVR01VUFFUaWdtQVhDRkFGQzZsMTBpWTA5N0xNeWotbGU4TmV5a1JNTklQUU9sc3FHaV93NDBMc00?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
     },
     {
       "id": "FL-a2a35e2a3e72",
@@ -457,18 +457,6 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHY0c0FDSVlOSVZyR29UQ3RoM1QzMkJDdnNpRUpxaVZfN0J0WkVha3ViUFVwZ3llb2lnbUdScDVwclFmd205QXVnUFpyalg3dFU3eThxWHBfUHQxX3FBT0ROYmI3SVkweFVCNjZVV0N2eHNvRXNhTXVHT1BSTlp3WGxJU09pa0NqcUNJUkstX1ZQcjFZaWxaSmF3?oc=5",
       "site": "新华网客户端",
       "siteUrl": "https://app.xinhuanet.com"
-    },
-    {
-      "id": "FL-9e7352d77e26",
-      "date": "2026-12-12",
-      "dateISO": "Sat, 12 Dec 2026 09:38:15 GMT",
-      "ts": 1797068295000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "贝尔格莱德军工厂爆炸致700多人受伤，大选将至会否冲击塞尔维亚政局 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iQjB0bVBGalJxRTRVTExxMUFHN3JkUTBSQnMzQW5JMG9xdFlsa2k4NWRMOHAzb2V2a1lIOUIwMVFTWXVYYUpIS2FzZGZrcnMxZ2c?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://original.ifeng.com"
     },
     {
       "id": "FL-086c9704b1eb",
