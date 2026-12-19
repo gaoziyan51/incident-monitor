@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:27:26.100Z",
+  "updated": "2026-12-19T12:37:28.256Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -49,18 +49,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mNVAtVWxWNDNLUkZjWjVfRzczM0h4WF80TEttbXY0bi05allkeU1ESUF6c3Fscmx6YWM0dTdQVElyQlZfODc3SGhBRG1POHAtY1c0ZHpmMzdpMDZhUXMtd1FZYXdFLTZINHRJT21LaVJJUTkwVGc?oc=5",
       "site": "CCTV节目官网",
       "siteUrl": "https://tv.cctv.com"
-    },
-    {
-      "id": "FL-c13803f0a222",
-      "date": "2026-12-16",
-      "dateISO": "Wed, 16 Dec 2026 10:43:42 GMT",
-      "ts": 1797417822000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 中华人民共和国国务院新闻办公室",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VRHR4eFpYdjF0X09BZTRYNTRlY1ctc0ZEOVBVVDFweWFXSVM5aHhVY21UbU11cTN5NmV6X3JxQVlhVUJkT3BKMTd3OVhYdkdxZGpCa3hNVjJjRFlYakdoODlQMHlJMWtwc0xSakF3?oc=5",
-      "site": "中华人民共和国国务院新闻办公室",
-      "siteUrl": "http://www.scio.gov.cn"
     },
     {
       "id": "FL-1696cb638541",
@@ -147,18 +135,6 @@
       "siteUrl": "https://tidenews.com.cn"
     },
     {
-      "id": "FL-8c9ecb885a2d",
-      "date": "2026-12-17",
-      "dateISO": "Thu, 17 Dec 2026 22:28:00 GMT",
-      "ts": 1797546480000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "伊朗称两艘油轮在霍尔木兹海峡附近海域发生爆炸 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oVzE5dlRFNUtWdmZwYXRYMVhTMlFKLXhqLWlTemhBbFFEZnpzSzkyWV91NjQxc0tPbXN5UWlQTXN0QUEyZEtrWUVtLTdkY0pscDlqX3JHa2MtYU5zdk9lYXpGTXJWdHBheXpZRThIN1BMdw?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://xinwen.bjd.com.cn"
-    },
-    {
       "id": "FL-be68ad492531",
       "date": "2026-12-17",
       "dateISO": "Thu, 17 Dec 2026 01:26:00 GMT",
@@ -219,15 +195,15 @@
       "siteUrl": "https://news.un.org"
     },
     {
-      "id": "FL-e52c887b2a2a",
+      "id": "FL-608d5e0e708f",
       "date": "2026-12-13",
       "dateISO": "Sun, 13 Dec 2026 21:52:40 GMT",
       "ts": 1797198760000,
       "scope": "intl",
       "type": "blast",
-      "title": "塞尔维亚华侨华人支援军工厂爆炸事故受灾民众 - 新华网",
+      "title": "塞尔维亚华侨华人支援军工厂爆炸事故受灾民众 - 新华网客户端",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnNleTY2VklVQmJKM2tUZmY1cVNZUTRyZ0Z2bzZ3NFZ6VUY4c0FrdHlfSDg4RldHUmp0N1RXMG5wLWc2bG5qUDZHNW43My1EZnotYXN3ZGhmMWVTNzRNbS1XT3NiS1RMb1NDQUsxdFFEY3gtLWxTSkZjNTFvTzNTdG5kNGJjSllRVnJ4Sjc3eTVGbFBvOHJFamRB?oc=5",
-      "site": "新华网",
+      "site": "新华网客户端",
       "siteUrl": "https://app.xinhuanet.com"
     },
     {
@@ -291,28 +267,40 @@
       "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-74a73083cd63",
+      "id": "FL-d46827063c01",
       "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 05:16:32 GMT",
-      "ts": 1797657392000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "$10k reward offered in Detroit liquor store explosion - WXYZ Channel 7",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSENSSFdmSXROMlNBNlBnRTRHelVXRE5CUXVCeGZ6dmZsLTVmdUFJc3Y2SmtVY2F6Q1J2QmhoS3lGQXkwdXg3VkF2ckp5WHV3Y3lLNVY0clFqb2poVUZTYlhwUTUxbExiZExGSUpXOU4wOW9wOU9mNEdwN0dSYnRMRzg2MHg?oc=5",
-      "site": "WXYZ Channel 7",
-      "siteUrl": "https://www.wxyz.com"
-    },
-    {
-      "id": "FL-36d09f57f4bf",
-      "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 04:33:15 GMT",
-      "ts": 1797654795000,
+      "dateISO": "Sat, 19 Dec 2026 07:19:55 GMT",
+      "ts": 1797664795000,
       "scope": "dom",
       "type": "blast",
-      "title": "华贵邨单位怀疑抽湿机起火冒烟一度传爆炸声响｜即时新闻｜中港台｜on.cc东网 - on.cc東網",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN3NoT19ZT0hlQmNnWjhEb2o0NnRmTy0tS0xPakQxZnl4NnhDaTZDX1hjZnlXM1FLME9HQUZDNFRhQjdzd3VEQnEyRTZFcGZFS0p4LXNUVDlnRURwbUU3UEZVY1A0cGFGLTBqTzRPT04xdGNqYWpTS1NvVDU5dEhRZVh4VFJUVXdxMmRub2FxQQ?oc=5",
-      "site": "on.cc東網",
-      "siteUrl": "https://hk.on.cc"
+      "title": "车载香水有害吗？高温爆炸临界点49℃+3大健康隐患说清+FAQ - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5RWtGMmRIdERtdWI4M01VMGZrc2g0Nk4wLW5yeGlWQzMzUC1fbmtrX2owd1ctMUpLaVdWS2M0elJWUWdaWWFTb3JvYXFzTTR1dFlhYnZZRmF4Ujh0bmRB?oc=5",
+      "site": "手机新浪网",
+      "siteUrl": "https://www.sina.cn"
+    },
+    {
+      "id": "FL-8304bdbdcf84",
+      "date": "2026-12-19",
+      "dateISO": "Sat, 19 Dec 2026 06:41:17 GMT",
+      "ts": 1797662477000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "#玉簟秋##丞磊##徐若晗# 叶平君遭遇爆炸去世，虞仲权给她跟孩子安排墓地，心像被挖走一块 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lYndVX09pcTNocDVHOWVkZkNLRXM0V0oxMTYtQW80ZGdYWFU0cEhuWUZOVjNnZXF1dDN1VUhsVHVTbnNZWjcxcXkxeDA1VFBWd0NZT1ZlR21DNmpJOXpjZTVOek02V3hTNFVweV9wZzZFR1U?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://k.sina.com.cn"
+    },
+    {
+      "id": "FL-5a75601142a7",
+      "date": "2026-12-19",
+      "dateISO": "Sat, 19 Dec 2026 05:53:00 GMT",
+      "ts": 1797659580000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "涉塞尔维亚军工厂爆炸案，俄方怒斥：恶意诽谤！ - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yWXdLREtKdnJSSEk1bmwyZk1uVlNCX2htNy10Q2ZlamFQeGJUM0lFZzZjRlZ4T3BTQkJNeUtCZzJiaURJOUV5VWhjMExSVER3THBRTlBidGpYMUJNeEdyajVQdEF0VHJybHgxWDdLRHJfU1k?oc=5",
+      "site": "观察者网",
+      "siteUrl": "https://www.guancha.cn"
     },
     {
       "id": "FL-895e591df95a",
@@ -339,16 +327,16 @@
       "siteUrl": "https://kutv.com"
     },
     {
-      "id": "FL-5708f241c407",
+      "id": "FL-74a73083cd63",
       "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 00:32:51 GMT",
-      "ts": 1797640371000,
+      "dateISO": "Sat, 19 Dec 2026 02:29:00 GMT",
+      "ts": 1797647340000,
       "scope": "intl",
       "type": "blast",
-      "title": "2 new indictments filed in deadly Esparto fireworks explosion - FOX40",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXprUUVKM1BMN0N1RG5EaFh1S1dXX0k0Xzl4c25kRUw2TXAyU0dycnQ2VVNLMzhlMjJTR1BJbkRoakFJMmx0M0NzTWZKZmRmSjNLNGZKUTZ4aWpLMnhidzdTU3drYkZIVWJnbTlHWTBOdmhYV180MncyYkxfYkRBVWxTS3pUV2Zsd3BfMnlBVXYwdFhZM1d0TnZUSlJlYy1pU0p5bHFNOTBLMHN60gGyAUFVX3lxTE8yZDFGZHlxbW40UE1VSFhXSERLakRGLXh6VzFRNl9nQlF4ZHUzc01lb0tRUnlzaDJ5QUFkWjdUREMtQ3lTcFh6RUZBR05XbVFPRmFlcDltcThOOTZuZDgzVG55dlduS0pJUFdwZ05DbTJhQjF6bDBkMENiTk5hXzJWcmFZVWVtMWJHak0yWWkwTUdLTUhYNFNJUndHanRvVGE0YWNJb3Z2QXdPNXpDQld0WlE?oc=5",
-      "site": "FOX40",
-      "siteUrl": "https://fox40.com"
+      "title": "$10k reward offered in Detroit liquor store explosion - WXYZ Channel 7",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSENSSFdmSXROMlNBNlBnRTRHelVXRE5CUXVCeGZ6dmZsLTVmdUFJc3Y2SmtVY2F6Q1J2QmhoS3lGQXkwdXg3VkF2ckp5WHV3Y3lLNVY0clFqb2poVUZTYlhwUTUxbExiZExGSUpXOU4wOW9wOU9mNEdwN0dSYnRMRzg2MHg?oc=5",
+      "site": "WXYZ Channel 7",
+      "siteUrl": "https://www.wxyz.com"
     },
     {
       "id": "FL-51e4cc1c0f7e",
@@ -361,30 +349,6 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRmF2ekRJT0EwX0NhbXkyME15SWFPYkJ5TFFVTjNZU2puVm5KeEhNVmF2d05PcXBRSUVrT0ZKLW8zTzdNb3dIeDBPaU90U2RpQmpoSE5RRUR0V0hpd2Vqb2RDY0F1c3ZBSHpLQ2oyWTJMVUxnMno0WmJUampZaExJN3NmeGFRaEdCQ1k2OHZ4QzBHRllZLTJhUFdleG1taFdfNFhTUlZlMlNlYnRyN2t1Vw?oc=5",
       "site": "KCRA",
       "siteUrl": "https://www.kcra.com"
-    },
-    {
-      "id": "FL-3800d0555f45",
-      "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 00:01:00 GMT",
-      "ts": 1797638460000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "Husband, first responders honored 22 years after explosion left woman severely burned - WECT",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnV6bVUwN2VoeHRjSjhrVG1oV2wyYlMxbElGVk5oMXNyb1VYZW9oLUYyaG9XRGZNc2pGbWl6ODMtRUU5ajNBY3NmZ0c2YW9zVXFabnJIbmY1RThTaVlsaXlDWV8wc2dRdS1jRmhza3hmVERYNzluUXNLcVVNWFo4bktsOENwa044Vi1FbS1VYm5LLUd0SzFQczV0b09Ga0ZSaTExNlp5cWVNNHh4amhfNXBodjFCdUFj0gHMAUFVX3lxTFA4VFo0ZWRGTVdOR2JpbUJ3NnBuZU1VS05mTUk2bG05bC1CdnJwY2ZuZHMwc05oRndtZWRFTTlmUTRoSmUtTER1UWdDYlFWdmdjNEppOXNYNjV1c1lVaS15Vk1OZlVnWWVJbV8zWjRhR1BWS211WDhRRkUwRFlsOGFsX0NrWkpCT0FJaS1kcjZmN0txcnc3bDBJcXVWVVBLREFsQmNISnR3UFl0NHdYSndEcUFJeHRKdUlldTZDOHhFOGRCMnowb1A2ZHp2MA?oc=5",
-      "site": "WECT",
-      "siteUrl": "https://www.wect.com"
-    },
-    {
-      "id": "FL-9f40e6671cee",
-      "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 00:00:31 GMT",
-      "ts": 1797638431000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "象山夏立芳律师解析爆炸案中的介入因素与过失认定 - 手机网易网",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lemFsNzFLX3hhdWFWcy1ISExRamZFelZDWmkyZlZDTHJtdF9HNV81X2tRQ3BjcXFmbk1CeGRKa3JyMHhKZTd5T1V4aXAxcm95V1dQLWt4ODFiWWNVZG5xTU13?oc=5",
-      "site": "手机网易网",
-      "siteUrl": "https://www.163.com"
     },
     {
       "id": "FL-f0976c660ba4",
@@ -409,6 +373,18 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRE95VlQtNzFPSTRMQV9hS0ZKV3VxdndsS3U2ZVhERWpad01zUkpYU29tZ0w1eTFzdjJZZk1IQUN2T3F6Uk94Z2w0dnBuUWxWUFluU0ZFekFsY0M2aWZuWXdqUHBRN0FHdVdzMnc1OTNYcnpweWg5aDVpYzVDWWpXV3hIbzlOV3RfMzk4WHJGUW9kTFdYclNpN2Vtc1NrOXpzLURjZ1ZNd2tDU21aYWc?oc=5",
       "site": "北京日报",
       "siteUrl": "https://mobile.bjd.com.cn"
+    },
+    {
+      "id": "FL-e66ae09725f7",
+      "date": "2026-12-12",
+      "dateISO": "Sat, 12 Dec 2026 13:38:56 GMT",
+      "ts": 1797082736000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "现场直击丨塞尔维亚军工厂爆炸事故救援进行中 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xVDRZNFMtcVpfTkpBdzYxZkNWcE1GeVEwb1djMnhyMG53STlFR08zdTBrMzVVRkl1Z0NPZnRXS3VzOGRrOWVLMjhQOWItSVN6QkdrcG9ERlItLVJ5OVRjZ2xRWnZGNkNVSEFfcEJkdUhEb2VNcUxEVVVSQTE2dw?oc=5",
+      "site": "新华网",
+      "siteUrl": "http://www.xinhuanet.com"
     },
     {
       "id": "FL-60ed76bea8cd",
@@ -459,16 +435,28 @@
       "siteUrl": "https://mobile.bjd.com.cn"
     },
     {
-      "id": "FL-2b05d79992da",
+      "id": "FL-9fec9d873ba7",
       "date": "2026-12-12",
       "dateISO": "Sat, 12 Dec 2026 10:15:48 GMT",
       "ts": 1797070548000,
       "scope": "intl",
       "type": "blast",
-      "title": "塞尔维亚一军工厂爆炸致人员死亡 约700人受伤 - 新华网",
+      "title": "塞尔维亚一军工厂爆炸致人员死亡 约700人受伤 - 新华网客户端",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHY0c0FDSVlOSVZyR29UQ3RoM1QzMkJDdnNpRUpxaVZfN0J0WkVha3ViUFVwZ3llb2lnbUdScDVwclFmd205QXVnUFpyalg3dFU3eThxWHBfUHQxX3FBT0ROYmI3SVkweFVCNjZVV0N2eHNvRXNhTXVHT1BSTlp3WGxJU09pa0NqcUNJUkstX1ZQcjFZaWxaSmF3?oc=5",
-      "site": "新华网",
+      "site": "新华网客户端",
       "siteUrl": "https://app.xinhuanet.com"
+    },
+    {
+      "id": "FL-9e7352d77e26",
+      "date": "2026-12-12",
+      "dateISO": "Sat, 12 Dec 2026 09:38:15 GMT",
+      "ts": 1797068295000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "贝尔格莱德军工厂爆炸致700多人受伤，大选将至会否冲击塞尔维亚政局 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iQjB0bVBGalJxRTRVTExxMUFHN3JkUTBSQnMzQW5JMG9xdFlsa2k4NWRMOHAzb2V2a1lIOUIwMVFTWXVYYUpIS2FzZGZrcnMxZ2c?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://original.ifeng.com"
     },
     {
       "id": "FL-086c9704b1eb",
@@ -579,16 +567,16 @@
       "siteUrl": "https://news.cctv.com"
     },
     {
-      "id": "FL-22d2a21a4ebc",
+      "id": "FL-98644ee82fa3",
       "date": "2026-12-18",
-      "dateISO": "Fri, 18 Dec 2026 23:55:58 GMT",
-      "ts": 1797638158000,
+      "dateISO": "Fri, 18 Dec 2026 23:23:00 GMT",
+      "ts": 1797636180000,
       "scope": "intl",
       "type": "blast",
-      "title": "Three more people indicted in deadly Esparto fireworks explosion case - capradio.org",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmNLejdURzk2WmVZSnoxM20xRS12b0hqd1NGbmtDQi1JNzdCRlltR2hyYUxkUUpka2dyaG5EMzViQ0paSi14TnFqV3U5UVJ1aDhSZ2x2RlBsODkyWXhSbXlReHdDejc2OGVUZmxvMmNrazZfbHIwVjhFSEdUVjRXWk5tQ2djbGlMZDJBYWM4VTlkRUYwRG1YZGtUeHY1RFktVEJqaG9aMmk4QVlobXhKQlBOWU5OZw?oc=5",
-      "site": "capradio.org",
-      "siteUrl": "https://www.capradio.org"
+      "title": "'Falling boulders,' 'hissing sound': Documents reveal new details about Nashua explosion - WMUR",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qNkNoYWxDWW1VTGprSEg0NXF2VU9vZDNieGVfN25CMjQwMF9FVHR3dnlxUVdKNTZic3d5Z240Ny1vTmxVLVgzbFJlU2ZkMWZvd0o2VmtVLV8xbnFRc3JLdnJKR3JITU5LZk5XUElVajBoWHA2Zjc1NA?oc=5",
+      "site": "WMUR",
+      "siteUrl": "https://www.wmur.com"
     },
     {
       "id": "FL-d569bcb2fd20",
@@ -613,18 +601,6 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVF9Jc0c3X2gzS2QyVWZpb0VZVko4cFhxeUxqNTlSQ2JqYUN5SThuNE9NT1hVUHVvRzhHVGp3dDV4NHY5cnZ1LU9UQ1RYaE9qTzVabEdVeU9icTNWSlQ0Vk02RmxMX0dndUx4WmFob0V5alAzWkk3UXktd1dHaGxfYy1JYnpxOERpU2NJaUxlaFlGdmFFZ1g3S1FOdW45bDQxX09R?oc=5",
       "site": "香港電台",
       "siteUrl": "https://gbcode.rthk.hk"
-    },
-    {
-      "id": "FL-cb1ca737db24",
-      "date": "2026-12-18",
-      "dateISO": "Fri, 18 Dec 2026 16:04:00 GMT",
-      "ts": 1797609840000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人，其中包括一名消防员和一名宪兵队员，另有48人从废墟中被救出 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YMU93NW9UOUpBWmZXUTRDUkk3bkFVMnFLdkp3UldYcnl0dGdKNkc0TUtRU0E4Z3VDc2FKZWRIUHVkYmJlWTBZUW56WFlIZjFjdHFPVkFXbUZlU0JDeHlScA?oc=5",
-      "site": "ThePaper.cn",
-      "siteUrl": "https://www.thepaper.cn"
     },
     {
       "id": "FL-3147786b3101",
@@ -661,18 +637,6 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJQUkxT3RjYUhZLTlDU3VhSkZzSm9qZHd1RUVfVTNJeV9QT280X01PbHFWdV9RR1RTd1FpazRSTDVfTTc2WXZfRVMzbw?oc=5",
       "site": "手机新浪网",
       "siteUrl": "https://wap.cj.sina.cn"
-    },
-    {
-      "id": "FL-ef743643cda2",
-      "date": "2026-12-18",
-      "dateISO": "Fri, 18 Dec 2026 14:38:32 GMT",
-      "ts": 1797604712000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "丁俊晖上演世纪薄球绝杀，顶级破百燃爆全场，不讲理准度横扫对手 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5PcjlFd0lYeENVN25QcUFFbE9ISEo2RHdnUFBMUlJGb04tRjFfR0M1SzhBZjNxcjVnWUJfS2dKWkF1QU5SeHpOMHZvM2VYbjFhRTNubXA5dUZoczFkcS1KN3p1S0V2ajZoQ1dfUXIwT3VQaW8?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://k.sina.com.cn"
     },
     {
       "id": "FL-a52c388d946c",
