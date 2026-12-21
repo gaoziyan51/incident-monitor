@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:50:07.710Z",
+  "updated": "2026-12-21T19:31:10.445Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -25,18 +25,6 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX3djdVB5WFYtclZNNnFRbzYxaXhsU2xaQjhqNjlKWEFmQzQwRWRLeGU5Z1VfcElYVTJYbjhsTUJIWjFXMkNOVEwwWjV6WTZhN05RS1ZvUnhrejVHcnZjcWZtMmdQeHFDakhlZ0NYT2hXLUtKYzBTbTBFaktWOG1sZW8xZWlJQQ?oc=5",
       "site": "Shangbao Indonesia",
       "siteUrl": "https://www.shangbaoindonesia.com"
-    },
-    {
-      "id": "FL-33e44a2a734e",
-      "date": "2026-12-16",
-      "dateISO": "Wed, 16 Dec 2026 11:20:00 GMT",
-      "ts": 1797420000000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "[视频]习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统致慰问电 - CCTV节目官网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mNVAtVWxWNDNLUkZjWjVfRzczM0h4WF80TEttbXY0bi05allkeU1ESUF6c3Fscmx6YWM0dTdQVElyQlZfODc3SGhBRG1POHAtY1c0ZHpmMzdpMDZhUXMtd1FZYXdFLTZINHRJT21LaVJJUTkwVGc?oc=5",
-      "site": "CCTV节目官网",
-      "siteUrl": "https://tv.cctv.com"
     },
     {
       "id": "FL-c13803f0a222",
@@ -75,6 +63,18 @@
       "siteUrl": "https://www.news.cn"
     },
     {
+      "id": "FL-39b02fcf4e79",
+      "date": "2026-12-15",
+      "dateISO": "Tue, 15 Dec 2026 05:23:00 GMT",
+      "ts": 1797312180000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚爆炸引警觉波兰加强军工厂安保--国际 - 人民网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Od1ZlWnhXeXdBV0N6YlJmeUFjZ1o0RWFxd1JvR2tJRHQ1eXZHb25ma21vXzFLV0ZTNXotdW5nLTJid29INi04U1kxZ0NLZ09ES3dNZmlrdXJxMWxsRTdWbHZzRlZGeXRHRTV3ZQ?oc=5",
+      "site": "人民网",
+      "siteUrl": "https://world.people.com.cn"
+    },
+    {
       "id": "FL-c6461128ad2c",
       "date": "2026-11-26",
       "dateISO": "Thu, 26 Nov 2026 08:00:00 GMT",
@@ -99,30 +99,6 @@
       "siteUrl": "https://world.people.com.cn"
     },
     {
-      "id": "FL-1b106ca14b50",
-      "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 23:37:46 GMT",
-      "ts": 1797809866000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "伊朗首都突发爆炸，造成2人死亡，疑似“定点暗杀” - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ18wVnRyWkE2cUdHUHRHRGlvSWF4ZGNSNHdvZ1ZYaGVnblotaVY1MTg2Q25TVEk0bkxmMWNKeWhqVjUtRGdOYm81U1MyV0llYW9EV19DODI5dHU0TkVMWXoyWkdWV21wRnpPN1hMWWNtcmNWSF9DWUM3QWlvNWQ5Zk9IT25EYWZPSmx1eQ?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-88e59a2ec670",
-      "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 23:16:00 GMT",
-      "ts": 1797808560000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "伊朗称多艘油轮在霍尔木兹海峡爆炸起火 - 每日经济新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PSmU4UmMzOUtpRlJYRVVhM3gwSXFEMHFIVlU4WUo0ZHlYVDFKWGk5ZVpxM2FFTXJ4cnc1MTQ4X0s5dl94QktlVDBuRGFxSWlabzNmcHplLTNyaDk4NVd3eGZuWEhyZw?oc=5",
-      "site": "每日经济新闻",
-      "siteUrl": "https://www.nbd.com.cn"
-    },
-    {
       "id": "FL-d9297253bde7",
       "date": "2026-12-20",
       "dateISO": "Sun, 20 Dec 2026 23:03:00 GMT",
@@ -133,6 +109,18 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XcFBsb0dGa3h0OW8tMWkzUlU4QjB5bnFXNWFnVG9mMllSXzlkbmpJYTMyaWlJMzRON1RuX1pwQWdQNnh5cUVodGp6QmhYeUFrSndoNUdaN0xFODhwdWRiaQ?oc=5",
       "site": "ThePaper.cn",
       "siteUrl": "https://www.thepaper.cn"
+    },
+    {
+      "id": "FL-bbd68e4a527b",
+      "date": "2026-12-20",
+      "dateISO": "Sun, 20 Dec 2026 23:03:00 GMT",
+      "ts": 1797807780000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "李公明︱一周画记：塞尔维亚军工厂爆炸的背后 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vZ3NFdkVNX1ZzM2NNVDhwRTZvRVdpS0xpY1Q4RHJic0hPWjdHWW9jUTR5WTNkeVE1ZC1Pc1VsZXFJVEJGOE5nUm5GMEtrSEtHallaS2VvNVBVWlM2THNGa1VHTXV2MF9TUm9jZEttZ1hOdDVhcXZ2dlhqWHh6QQ?oc=5",
+      "site": "新浪财经",
+      "siteUrl": "https://cj.sina.cn"
     },
     {
       "id": "FL-dcd52eecaa50",
@@ -147,28 +135,16 @@
       "siteUrl": "https://mil.ifeng.com"
     },
     {
-      "id": "FL-4e4ae3e66d61",
+      "id": "FL-13f46d2b5aa1",
       "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 15:38:23 GMT",
-      "ts": 1797781103000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "卧草，极氪牛逼，这样都没起火爆炸 大货车大概率是为了躲避，急打方向侧翻的 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3VHo0V3Y5NzBfeVhRUjlGRUFpSWtuc2RCbXZsVHc3Skg0dTBaUVEzYWVrUGZlOU0tOFlfMXFRbWhtaTQtc3pIRkh3a1pZQUxVQ3JacmpVRWZSZl9sWmxoX2wtVTBXQ3o1Sy1qUTR2WkRSTEE?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://k.sina.com.cn"
-    },
-    {
-      "id": "FL-613db1f84844",
-      "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 13:24:47 GMT",
-      "ts": 1797773087000,
+      "dateISO": "Sun, 20 Dec 2026 16:17:44 GMT",
+      "ts": 1797783464000,
       "scope": "intl",
       "type": "blast",
-      "title": "美国情报机构分析认为塞尔维亚工厂爆炸系俄方破坏行动 - 旅日侨网",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeVl1X3JXMXFQdVhGeXd3RUFUQm9YaWhZLWFPSUpiRlN3UVpNT1VtU1g5czdEM2U3NnBoSTMxRHFOcy03bzJtM1pxNzlJcjVnRUJKSmhPbWNSZlhhUG1DMTB0Vk5PQ0t5bmhZcmxEWU9pZ2VRYWxVeWdzOEwwZDUwNWEzRy12U1I4bVE?oc=5",
-      "site": "旅日侨网",
-      "siteUrl": "https://www.jpchinapress.com"
+      "title": "伊朗汽车爆炸致2人死亡，疑为暗杀事件 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FVURpLWFCVzc5UlVVbTFOQlZ1NWpNLWdEbVhUOXB4VlNMLXJvMlRtai13c05TejhNcjVHeUNjcmdack1JV1l4TEJFT3A3TUVnZk0xMnFZdjIwS3M4cHc?oc=5",
+      "site": "京报网",
+      "siteUrl": "https://news.bjd.com.cn"
     },
     {
       "id": "FL-dc7edcfdf70f",
@@ -181,18 +157,6 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tZ3pvYVF0V1B6SXZyOTI3Z3YteGxXZjktRDFHY2JZLWJjT3A2OFVpS01yS2NhVy1IRElMVUpoejJYOVdQVmJ0QklHN1JCZDZndXY0SG5zRV9JWUZWbVVReHZDNA?oc=5",
       "site": "四川新闻",
       "siteUrl": "https://sichuan.scol.com.cn"
-    },
-    {
-      "id": "FL-bb81d965e55b",
-      "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 13:15:00 GMT",
-      "ts": 1797772500000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "伊朗两辆汽车爆炸造成人员死亡 - 泉州网",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tZUdRVk84N0FUQ3VnR1I5UktnRFFpRThjTUdHM3Bubk11VmVyYmt2a3c5TGRXdjRZcWdOa2pZVDJ6TzlBbkNwWDh5S0ZKczU3ajNTazNYdnhLQXAwTzVOVlBWV0tZRnRIVXp5anVkNA?oc=5",
-      "site": "泉州网",
-      "siteUrl": "https://www.qzwb.com"
     },
     {
       "id": "FL-8c884089b362",
@@ -219,18 +183,6 @@
       "siteUrl": "https://m.sohu.com"
     },
     {
-      "id": "FL-49beee2eac26",
-      "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 12:37:58 GMT",
-      "ts": 1797770278000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "海关查获“爆炸式铆钉”100万个，系1.4S类危险货物 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Hclh4X3VGcHVteTVpZ1NOTWl5TzdDS2QydmJNbG13VGVIM0ZCME1FM1JteXpFVDZ4a2pRLXFjSkVDeGF3RXZicjFIdjNaZUY5R1VCQjBnUUFneUpsckE?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://news.bjd.com.cn"
-    },
-    {
       "id": "FL-6545f5b2001f",
       "date": "2026-12-20",
       "dateISO": "Sun, 20 Dec 2026 12:04:44 GMT",
@@ -255,18 +207,6 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
-      "id": "FL-3269b8564434",
-      "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 11:42:22 GMT",
-      "ts": 1797766942000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "伊朗德黑兰省发生两辆汽车爆炸事件 有人员伤亡 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWVhsSk9Eb2hpZG05TkJpY0tPX1dUbGh4X1RFa3BwU0FzRG9EbEhJWkhnN3IwSGZFOXl6WG5HUGctU0pBRmZHanFibFFiSmx1dkxRY2poRUk0SVR6RFdnYXdhZ0tSdHNYeU5hakMya19uLWZkdGk5UkM1WGoxLVpmTkJiSklrWVZy?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
       "id": "FL-a1c8d79e0f38",
       "date": "2026-12-20",
       "dateISO": "Sun, 20 Dec 2026 11:40:52 GMT",
@@ -277,6 +217,18 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjl3dVYxVGlWZ2laandHVjhaVmhYNW5mdDhtZE1qemNDR1FfNXh5dWhhMHFFczJrbDRpVXp6MDZHa19qZEsyMllLQXRMVEJzQ2VmdzEwRkEtVzhIdWFEV0JOMlBaaU54Y1R5a3Y1TDlxLXRrSEN6OEJKbFVJUTI2b3MtZ3h3MTFaQV9HUA?oc=5",
       "site": "搜狐网",
       "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-50f63295fa13",
+      "date": "2026-12-20",
+      "dateISO": "Sun, 20 Dec 2026 11:22:24 GMT",
+      "ts": 1797765744000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "伊朗德黑兰省发生两辆汽车爆炸事件 有人员伤亡 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FRkxoUFpTTHJoQlBHSnJ2NHhmcnl3a3psSzlhWjhsTG5RRlpoVUZXTzBfeEVwcFY4QzY5OHcyUnZJVlhGNzJuWWEzakQ?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://news.ifeng.com"
     },
     {
       "id": "FL-93eca5334ae7",
@@ -303,6 +255,18 @@
       "siteUrl": "https://xinwen.bjd.com.cn"
     },
     {
+      "id": "FL-df96d93a48ad",
+      "date": "2026-12-20",
+      "dateISO": "Sun, 20 Dec 2026 02:30:00 GMT",
+      "ts": 1797733800000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚寻求国际专家协助调查军工厂爆炸事故 - 上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54aWRNbV9reXk0ZV9hWEU4RlJrNnc2blBVY2tQYjB5Q3NnWUo3T2ZlQ0t4LURBdENSa2ZhR3A4UTYzYjJWOXF1QVdjV3ZNVXNlTlhsbm1icUhPUQ?oc=5",
+      "site": "上观新闻",
+      "siteUrl": "https://www.jfdaily.com"
+    },
+    {
       "id": "FL-ffc85213250c",
       "date": "2026-12-20",
       "dateISO": "Sun, 20 Dec 2026 00:47:42 GMT",
@@ -315,16 +279,52 @@
       "siteUrl": "https://www.thepaper.cn"
     },
     {
+      "id": "FL-e52c887b2a2a",
+      "date": "2026-12-13",
+      "dateISO": "Sun, 13 Dec 2026 21:52:40 GMT",
+      "ts": 1797198760000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚华侨华人支援军工厂爆炸事故受灾民众 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnNleTY2VklVQmJKM2tUZmY1cVNZUTRyZ0Z2bzZ3NFZ6VUY4c0FrdHlfSDg4RldHUmp0N1RXMG5wLWc2bG5qUDZHNW43My1EZnotYXN3ZGhmMWVTNzRNbS1XT3NiS1RMb1NDQUsxdFFEY3gtLWxTSkZjNTFvTzNTdG5kNGJjSllRVnJ4Sjc3eTVGbFBvOHJFamRB?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://app.xinhuanet.com"
+    },
+    {
+      "id": "FL-bbb937869100",
+      "date": "2026-12-13",
+      "dateISO": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "ts": 1797148800000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "要闻解说 - 塞尔维亚特大爆炸事故：全国哀悼三天 - RFI",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOWHN4WVI1YUVHN1g4WGdhekg2YVlzSktfZVBuWXlDVndSTjBaQ0RLM2ZPZ2xVOVhCUGRHOFd3V0JWTmU0UklCU0Q0aDJjWU5qS0lDV1AyUWRIbkRBUTV6aEswM1JQTW15SldSMDhxcmtDemJUWEJLU2VzZVVWaHNFaXBHN2ZoT0g4Y2U1clZIVXA3Tklkb1NHOHJqTDVWSWx3RXI5SmZMUnIwOWhxcms5VHZxVDBCVVh1S1ZPa3BZbU1rSWNhUGhBTEhCWlM1T1hIRE50c0NvOEJKcnRxeEdLbXgzZDM3WjJpeUliQlpVZlRPSnBGMWpLZDkwc1pJNjdqZmZhcnZaSXBkOU5fUWtTaXZCbXE4OTljSzlLX1hFUFJxQ05rMWtEbDF5ZHVYRnQzdC0ybktCYmdIQS1jYW8tTkZwZERySDlQdkhRcDdrUXo0MHVHYkFkal9la09HdWxDRV9QSTBUd1dZZw?oc=5",
+      "site": "RFI",
+      "siteUrl": "https://www.rfi.fr"
+    },
+    {
       "id": "FL-9fb949dcf5ad",
       "date": "2026-12-13",
-      "dateISO": "Sun, 13 Dec 2026 22:11:14 GMT",
-      "ts": 1797199874000,
+      "dateISO": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "ts": 1797148800000,
       "scope": "intl",
       "type": "blast",
       "title": "古特雷斯对塞尔维亚军工厂爆炸事故造成人员伤亡表示哀悼 - UN News",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVaUU5UktkaXNxck5RUUp6OEZOeHdTdGxMbzl4bEl4SkhMVlIxaC1kTTB6VEdlWGxRTjhsWHNKdzZKMjNTU0piOVVCNHZmQXFEZE11RVlIVQ?oc=5",
       "site": "UN News",
       "siteUrl": "https://news.un.org"
+    },
+    {
+      "id": "FL-affddb006319",
+      "date": "2026-11-28",
+      "dateISO": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "ts": 1795852800000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "阿富汗一中学附近爆炸致10人死亡、逾110人受伤 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JTDBuWjAtYVVoSGRnZktFUEhUaFFBUjhNNHl5eXN5cEpSMTVXNjBOSHczakloY2t3M1NwM3NJc2FHR1ktcEY2cWJrSWlMcG9VM2dkaG53cElON0hJYzViUENVa1dubmdlMGJSaDZiMEZQV3pCRXYw?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
     },
     {
       "id": "FL-a2f6962c689d",
@@ -349,30 +349,6 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlemFCa3lteDlkZERLTXRLMHhpeTIzNmFqanFBczVPaFNjQjVxOHNJNm54Tkhua1FqOGtuaUhBLWdRSWxXaFRoZThQZXJqclRIV1pUaTNhcjhHU0dwRzA1WXNQc2ZOVEhXX0Z1NUVBcnBUalJRWkE3ZlE0S3NOaXM?oc=5",
       "site": "新华网",
       "siteUrl": "https://www.news.cn"
-    },
-    {
-      "id": "FL-df26bfb47a12",
-      "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 23:41:41 GMT",
-      "ts": 1797723701000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "塞尔维亚工厂爆炸近2000伤亡 俄军情局主使 - 万维读者网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wNUpNNlBfM3kyYVo1Vy1kQWxVR2U5UnhnQWNPQlM0aUtyUnB4dE9WOFNPZjY2UzloN0g0REtzRFdmaV9tM0JoMlJyMnh1X0FSRDlQUUNhNTEwdWRJV19Wc0FtbDRUdw?oc=5",
-      "site": "万维读者网",
-      "siteUrl": "https://news.creaders.net"
-    },
-    {
-      "id": "FL-707212461062",
-      "date": "2026-12-19",
-      "dateISO": "Sat, 19 Dec 2026 23:22:55 GMT",
-      "ts": 1797722575000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "塞尔维亚寻求国际专家协助调查军工厂爆炸事故 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTeWlxZmFOYkllaUJDSGhnNTJSVm8ybmlSV0l4OWE3ZTNVQzNHbHQ5N1p2ZDJIQl9wdmRxZzZvME9wMGtTTW14N211RmE?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://news.ifeng.com"
     },
     {
       "id": "FL-229f662cc914",
@@ -423,6 +399,42 @@
       "siteUrl": "https://mobile.bjd.com.cn"
     },
     {
+      "id": "FL-222790ea52cb",
+      "date": "2026-12-12",
+      "dateISO": "Sat, 12 Dec 2026 16:02:37 GMT",
+      "ts": 1797091357000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "军工厂爆炸事故已致上千人死伤 塞尔维亚宣布全国哀悼三天 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3cjN2RDdSdEpVam9fWEo0TnMxTXlkTGpZOWN1YTBrdkM5WDZsZkdjRzZEUmlOMi16bnRLaFluOXk0djRtOFZtdUI2ZHFwN2s3UGlrZnVrTTdPbmJYdXJvRUh4UFh2YktNazB0SjBUVQ?oc=5",
+      "site": "央广网",
+      "siteUrl": "https://news.cnr.cn"
+    },
+    {
+      "id": "FL-60ed76bea8cd",
+      "date": "2026-12-12",
+      "dateISO": "Sat, 12 Dec 2026 13:29:10 GMT",
+      "ts": 1797082150000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "塞军工厂爆炸事故致11人死亡 1600多人就医 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrTFpqbTJ6UlRTSWROTmJQanNBMFYtQzdiaTRYbFo4cUFPajlmNjIwclBINE1GMWt5ZWlvcWVVNDhpNmFwQXNVR01VUFFUaWdtQVhDRkFGQzZsMTBpWTA5N0xNeWotbGU4TmV5a1JNTklQUU9sc3FHaV93NDBMc00?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
+    },
+    {
+      "id": "FL-e71d236b9d0a",
+      "date": "2026-12-12",
+      "dateISO": "Sat, 12 Dec 2026 11:11:38 GMT",
+      "ts": 1797073898000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚爆炸已超1000人受伤 - 北京日报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZzNaNmgtTk9KX0pmM2pnOVczSjFmU2xpaExOOUxBSEpqLVlQMzJUNHdrc3RnaXR1X1pZWGU2QjF3VVBfem8ySmhsYmFDXzlNZlpwQjFnQVpHdTFaNWk1R2VELU4xR1JMMndDalVDSTFfMnZXRjhjUGZWTWxUYVFJWg?oc=5",
+      "site": "北京日报",
+      "siteUrl": "https://mobile.bjd.com.cn"
+    },
+    {
       "id": "FL-ad0f17c06431",
       "date": "2026-12-12",
       "dateISO": "Sat, 12 Dec 2026 09:07:03 GMT",
@@ -435,28 +447,40 @@
       "siteUrl": "https://mobile.bjd.com.cn"
     },
     {
-      "id": "FL-5f0f41fead15",
-      "date": "2026-12-12",
-      "dateISO": "Sat, 12 Dec 2026 08:00:00 GMT",
-      "ts": 1797062400000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "塞军工厂爆炸事故致11人死亡 1600多人就医 - 新华网客户端",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaldyZzVGNXdiTEcxN19yY3VEVGdGMGw1ZkVmVWtvc0xkQk5VaExpeXlCOU9kNTdhOEpzMEtLbUJ4ZHAxYUxaQ3dHRHRoUThrRi1ZaWtPdmlzYzdHNjZoYUgxLVM1NldvWTkxQmFiVDYycGtFeUk5Q0Uwb0JCS3VZeHNtTkVVS2hUQkVGYllUanhyR3UtQnFTT0FB?oc=5",
-      "site": "新华网客户端",
-      "siteUrl": "https://app.xinhuanet.com"
-    },
-    {
-      "id": "FL-9fec9d873ba7",
+      "id": "FL-2b05d79992da",
       "date": "2026-12-12",
       "dateISO": "Sat, 12 Dec 2026 08:00:00 GMT",
       "ts": 1797062400000,
       "scope": "intl",
       "type": "blast",
-      "title": "塞尔维亚一军工厂爆炸致人员死亡 约700人受伤 - 新华网客户端",
+      "title": "塞尔维亚一军工厂爆炸致人员死亡 约700人受伤 - 新华网",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHY0c0FDSVlOSVZyR29UQ3RoM1QzMkJDdnNpRUpxaVZfN0J0WkVha3ViUFVwZ3llb2lnbUdScDVwclFmd205QXVnUFpyalg3dFU3eThxWHBfUHQxX3FBT0ROYmI3SVkweFVCNjZVV0N2eHNvRXNhTXVHT1BSTlp3WGxJU09pa0NqcUNJUkstX1ZQcjFZaWxaSmF3?oc=5",
-      "site": "新华网客户端",
+      "site": "新华网",
       "siteUrl": "https://app.xinhuanet.com"
+    },
+    {
+      "id": "FL-a2a35e2a3e72",
+      "date": "2026-12-12",
+      "dateISO": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "ts": 1797062400000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚爆炸已致11死超1600伤 - 北京日报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRDNKOVYwdy1IdThkbUVyblR1Mm9kanhfLV9TZmhkZmRrTElQNUxhMlJxaDhiOUt5eV9ETVhHcVpELW5kWENtWVdjUHRCak4wQU1GZEw0MEdSb1NJdU9HQklkSjlfRXBBVnRVUkJMSHh5ODU3eVFUTU1mREdWdkNfRQ?oc=5",
+      "site": "北京日报",
+      "siteUrl": "https://mobile.bjd.com.cn"
+    },
+    {
+      "id": "FL-f31c3cbdb8f0",
+      "date": "2026-12-12",
+      "dateISO": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "ts": 1797062400000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "14名中国公民受塞尔维亚军工厂爆炸波及留院治疗 - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6T3J6UUVkQVJrZXB2clRDVWszNFNRUmNfcmR4ODlLcHNGWVlJVTBpU3B2OEI5WWpqVGh4eGlHUmRQRVZFX091M0dfX1ZqSGNWdG9jN2s2VFBtdDc5bEtRNzE1MXlKbUc3a0N6d1JkdUFTeDRNZFh6RQ?oc=5",
+      "site": "央视网",
+      "siteUrl": "https://news.cctv.com"
     },
     {
       "id": "FL-54048484a268",
@@ -483,52 +507,88 @@
       "siteUrl": "https://cn.chinadaily.com.cn"
     },
     {
-      "id": "FL-3cc8bfd9ecaf",
+      "id": "FL-f01187849bd8",
       "date": "2026-12-21",
-      "dateISO": "Mon, 21 Dec 2026 05:47:03 GMT",
-      "ts": 1797832023000,
+      "dateISO": "Mon, 21 Dec 2026 17:37:00 GMT",
+      "ts": 1797874620000,
       "scope": "intl",
       "type": "blast",
-      "title": "塞尔维亚军工厂大爆炸，真是蓄意破坏？ 外媒：和莫斯科关系裂了，16死1700伤，美方抢着甩锅俄罗斯，真相没那么简单 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNlFUcDBLd3JadUlMSEIwTkJ2ZU94WTA3WmJjZkxGSVg1Z09qb09uVUpZWTFQdDU1TU9qWWJUSzlBVjNyN0dwSHZfUWtsVmJzWWFyYVdLMHlsbUFzcnMxYm4wTHJOYV9lX3RyVC1HNVI1X1Z1a3BJSktoZUxLU2twclh0QS1sVE5Ic0V0MA?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
+      "title": "黎巴嫩法官就贝鲁特港口爆炸案对前总理等人签发逮捕令 - 香港電台",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXZpOV94SDA4czBhNnVGZ1ZyWnlVRDN6Zy1FVXJEYjRUMEpjbkhrNnZoQVFKci1CRmNrM2t3dWpkR1RCeG54MnhOU1B0aHNPMjZxVXU0aEhRRzRNdXFQYmRDNmFRTkx5cC1zejBvZGdUMmxvcEFET3dhRzcwR0hSNzJNdkNDRkxCS295YmFPWld3OGx5RE9GbXBvOHpkZ2s4U1JN?oc=5",
+      "site": "香港電台",
+      "siteUrl": "https://gbcode.rthk.hk"
     },
     {
-      "id": "FL-10acb3abb9d7",
+      "id": "FL-811a60567467",
       "date": "2026-12-21",
-      "dateISO": "Mon, 21 Dec 2026 05:37:08 GMT",
-      "ts": 1797831428000,
-      "scope": "dom",
+      "dateISO": "Mon, 21 Dec 2026 15:49:01 GMT",
+      "ts": 1797868141000,
+      "scope": "intl",
       "type": "blast",
-      "title": "“今年很燃，燃爆了”！张雪的2026：六冠收官，9.5亿元研发生产基地已开工 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmsyX05ZcTk0RnJqVDBFUlhETTV6cEhNZE95Y1VLVzk3T0RuX05Rb0RxTkRwdTFIRUR5bmdqWWVRNDgwWjJOUEQ0WXdVRzExOHNaQXotbFRNUF9rR3JVb3g1Q2dQUHZ4NDlvMl9nVW1tckN4SlB4amNsbFZ3T2gycDZYeEdXaWs4eUlBNw?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-aa0ce66beecf",
-      "date": "2026-12-21",
-      "dateISO": "Mon, 21 Dec 2026 05:09:00 GMT",
-      "ts": 1797829740000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "复联5 爆炸真相：杜姆把2.0023 算成2.0024，背锅的却是史蒂夫|复仇者联盟5|史蒂夫|杜姆|里德|g 因子_新浪新闻 - 手机新浪网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vVEVHenprRFNkcko5SWpmMHlmcjl4VjZOTEc3SDdhTzgybVB6MExDRnk5bWVqdkdacjdhU3NfU0kyRWlkbGhKVm5hQ2xnSjRHODc0V2JINEJPWHo2bnVyZ3lJOA?oc=5",
+      "title": "黎法官就贝鲁特港口爆炸案对前总理等人签发逮捕令 - 手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01U3NWdE4tV25teGdkc0duUmpXN29tSVg5Smp6bl9lUGlRN1Z6N2NSbnFCR2RnTVVja25NZ3daN25DbUt2VjJzVWsyWQ?oc=5",
       "site": "手机新浪网",
-      "siteUrl": "https://www.sina.cn"
+      "siteUrl": "https://wap.cj.sina.cn"
     },
     {
-      "id": "FL-f1d645ddd31b",
+      "id": "FL-70326aa26245",
       "date": "2026-12-21",
-      "dateISO": "Mon, 21 Dec 2026 04:04:37 GMT",
-      "ts": 1797825877000,
+      "dateISO": "Mon, 21 Dec 2026 15:47:17 GMT",
+      "ts": 1797868037000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚军工厂爆炸事故遇难人数升至17人 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GVWs5b3RxeWRQTXh4Qi1QQWFHMmlYQ0ZWcC1FREhLSjd0UE5FQ0NMUGNXd1dGVUY4OG16NmVWeENOQU5tTDFRdDlTV1UxN0ZYcUJpR0lJS1VEMGlVMF8yLVJqTExMeGtkUjV5cVJaRE9DdnBURnc?oc=5",
+      "site": "央广网",
+      "siteUrl": "https://www.cnr.cn"
+    },
+    {
+      "id": "FL-2aaa9856f86d",
+      "date": "2026-12-21",
+      "dateISO": "Mon, 21 Dec 2026 14:12:38 GMT",
+      "ts": 1797862358000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚军用炸药厂爆炸后欧洲TNT产能缺口与弹药供应链风险凸显 - 虎嗅网",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JdWZEcGJrcVlLd3JuLWJENXplbl96R0tHZXVoOUszQlVJeldXX240TmZDQkZRTExQSU1mXzdwN25EWm1zSURpWlFBMnljSTN4MnRMUw?oc=5",
+      "site": "虎嗅网",
+      "siteUrl": "https://www.huxiu.com"
+    },
+    {
+      "id": "FL-7d8ddbd3934c",
+      "date": "2026-12-21",
+      "dateISO": "Mon, 21 Dec 2026 13:40:00 GMT",
+      "ts": 1797860400000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚军工厂爆炸事故遇难人数升至17人 - 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zdUpRT1BYdnp5c0F2VHhsZ1Y3Ulh5VkRjWHU3c1cyY3I2NVI3emxSZ29rU3hwakdheUFyNUJkVjAwTlo1aFA4V2dQTzVWMUFnZEN3QzlOQmhyeHFzSjVaRzJOb1g?oc=5",
+      "site": "新京报",
+      "siteUrl": "https://www.bjnews.com.cn"
+    },
+    {
+      "id": "FL-3edf2fab7f80",
+      "date": "2026-12-21",
+      "dateISO": "Mon, 21 Dec 2026 13:08:23 GMT",
+      "ts": 1797858503000,
       "scope": "dom",
       "type": "blast",
-      "title": "女子做饭时燃气爆炸离世后续 家属索赔被驳回 - 中华网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ET3NkR3NoNUVoYVpCYU02VVJmcGdmTWR4U0UyYjZLdUhnVHJGbDdnUlJpLVI3SGVTX0F3N1E0ZTlPYTNENUVxTl82M2ViOHJFZG1MR0dNMlBickw0NEZSY1lJTGdnSEtsd1dWUUZPWUo?oc=5",
-      "site": "中华网",
-      "siteUrl": "https://news.china.com"
+      "title": "【视频】能把原车主亏爆炸的冷门豪车？！ - 汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtNnppLXE4NElRV2wxdTJqVlRMVnlXbGJCMlROZXdaLUY2TE5VUVJqc2c5SnlYcDdMZ1NNY1NmUFNSanFrbzk2a09tQnhoWXRFeFBYajhtS1g4cU0?oc=5",
+      "site": "汽车之家",
+      "siteUrl": "https://chejiahao.autohome.com.cn"
+    },
+    {
+      "id": "FL-91a207f1c3fb",
+      "date": "2026-12-21",
+      "dateISO": "Mon, 21 Dec 2026 11:25:52 GMT",
+      "ts": 1797852352000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "贝鲁特大爆炸案调查再推进 黎巴嫩前军方高层遭逮捕 - RFI",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOaEdPLXg2RWJ1WWNCYTlNc3lhMUxKMldJSmVoZ3ZLYzRJbDEwZF9vMlZ3c1UtMFAtVFc2Mm9RNUFkd3Yxd3Btc1FJVlJHdFdDT3R2REE1Mks1b1ZIWlF5eFpOYVVuZTFpdDJMcDNITUhUVE9yZGVuWVdlYzVJUm5ta3FJX1gzZWp6Y1pwX0dhYmg2enlLRVdnZGx6VEVsS21uUFZQeFllVFpFYXhRbTgzdFFVU2l2ZVdDbTlYaTZac1l3UDRWSzM2ZlRiSV94YWFNTEVOY2ZSZEFhRzJIcjdUR2RTcnEtMnVUUm1jNV9EVW1HTUhfSFVXcnhTVEdHYk1DbjcwYXF0YWtkWGVXWkJEbDJ5SU1TQlJSRmFsZUlUd25NSUxiMHNEcFIwMzJweVY5MkFzSC11UG55TkN4T2JmclZYVFh5SG50cXNTVTMtZ0lwajNrVlVYUmxKSzc?oc=5",
+      "site": "RFI",
+      "siteUrl": "https://www.rfi.fr"
     },
     {
       "id": "FL-aeddba03f0fc",
@@ -541,54 +601,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMd0tYVzl1TlRsNjNLMG5zbzJtQUdMY2RwZGJzVjVCanZ6Mkk3eHh6UXpjTHRVdGxBcEZBN3FuYjNXMS1PWERqNkRpYUVFLXNJQ29QQlVCUG1ILXlIY1dYaVdsX1BXTlZu?oc=5",
       "site": "文学城",
       "siteUrl": "https://www.wenxuecity.com"
-    },
-    {
-      "id": "FL-2ec0f4f593db",
-      "date": "2026-12-21",
-      "dateISO": "Mon, 21 Dec 2026 03:35:36 GMT",
-      "ts": 1797824136000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "印度煤矿爆炸致50人遇难 - 中国煤炭资源网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02djRFcnpDdm1ON3VHaXFnRW1TWWVRcFNDb0tZckJJM1Zja3NQT2U3WmFtTjJ4VldzNm8zQ0IxSnhRN1NJSGFKZG1sZlRPOXg0TkFjckJ5NUFLUWR0RFV1TVhQNlM?oc=5",
-      "site": "中国煤炭资源网",
-      "siteUrl": "https://www.sxcoal.com"
-    },
-    {
-      "id": "FL-ff41b5127bc5",
-      "date": "2026-12-21",
-      "dateISO": "Mon, 21 Dec 2026 03:09:48 GMT",
-      "ts": 1797822588000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "伊朗汽车爆炸致2人死亡 疑为暗杀事件 - 旅日侨网",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR2ZkRjktZkhvR19KUDFUYnF3SUljV1RTNmYwVjR5b05JYV9sWm5QY29HMVYxY1dXMnFDc0dlNmVyVmNaSVRTblNuYUZtYXUwcjhPS2xlUi00MHFFVXVRWlJSUGxsM3UxRGUwQ1RqcEpiX2VKSzJwX1I5eEhoaGhrbTVJNzlZekt4RWc?oc=5",
-      "site": "旅日侨网",
-      "siteUrl": "https://www.jpchinapress.com"
-    },
-    {
-      "id": "FL-4d21e9b11a0f",
-      "date": "2026-12-21",
-      "dateISO": "Mon, 21 Dec 2026 02:38:59 GMT",
-      "ts": 1797820739000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "乌方公开基辅汽车爆炸案监控 火光瞬间吞没车身 - 中华军事",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzNDRjZmtxWjhpcU50YlMyRVVJekllay1xZ3RoajZTcmZLeXZXc1ljbGc0MWMwM0otZmwtMEpzdWFZTUpZdkZrazV1Z1pDaDRxSWpmSW1heE5pVW5ncDdfVTRmODVDVjVPdWVqQ1lTWm8?oc=5",
-      "site": "中华军事",
-      "siteUrl": "https://military.china.com"
-    },
-    {
-      "id": "FL-3410fba32217",
-      "date": "2026-12-21",
-      "dateISO": "Mon, 21 Dec 2026 00:54:07 GMT",
-      "ts": 1797814447000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "塞尔维亚军工厂爆炸的背后：巴尔干的军工强国、灰色通道与脆弱平衡 - 中华军事",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03THRSN2JJZUxyS1NhaHFzUGhodzljM3NON1dwa1AtSGRmNmptZUdSN3BpRTY3RDktV0hldTB3MERMQnZpMlRPWHBtWEJWNVFab2FJbFdrNDdESGlLWDVmeVFjajN3NkNiQjFZWmgyZw?oc=5",
-      "site": "中华军事",
-      "siteUrl": "https://military.china.com"
     },
     {
       "id": "FL-6219c5a90f8f",
@@ -627,6 +639,18 @@
       "siteUrl": "https://international.caixin.com"
     },
     {
+      "id": "FL-eec205211c1c",
+      "date": "2026-12-14",
+      "dateISO": "Mon, 14 Dec 2026 07:21:36 GMT",
+      "ts": 1797232896000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "外交部：有中国企业人员在塞尔维亚军工厂爆炸事故中受伤，目前正在医院医治 - 北京日报",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTmFqS0ZDS3Jtd2Vmd1B6WUFWSHZBTmliY2s2eUdEXzUwOE5wX1EtZ1FUU201QTNTcXo2VGM4RmtTeURfeEpTWnFRemFhSDJMa19NYllaa09Nd19pOGJSMzU0cWxoZVFISGFzWXpfN2tTUEFIX2gwdlJkNzNZMkdfZmMxUGVjaEFOZndGd2diNDF2NzR3QUZvcUk2RG1NWUc5bTk3anNrX1k0VmRYUUE?oc=5",
+      "site": "北京日报",
+      "siteUrl": "https://mobile.bjd.com.cn"
+    },
+    {
       "id": "FL-e1ae78d209b1",
       "date": "2026-12-14",
       "dateISO": "Mon, 14 Dec 2026 04:50:00 GMT",
@@ -637,30 +661,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EWTZIVEVEN1JtMU1JX3VpVHp3N0ctQWZaTXhkOEhGVFhLNWJJSHFuTXdzTVJ0UHl1MzE0WE80eTBjdzc3dFlobFktLTN5OFMzM2NpbkQxamRVUVdiUjVZU25tNTU2QTR1NHZ3Y0M0TlFudmtFc1E?oc=5",
       "site": "CCTV节目官网",
       "siteUrl": "https://tv.cctv.com"
-    },
-    {
-      "id": "FL-efc826df929c",
-      "date": "2026-12-14",
-      "dateISO": "Mon, 14 Dec 2026 04:38:45 GMT",
-      "ts": 1797223125000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "印度西孟加拉邦一煤矿发生爆炸 2人死亡50余人被困 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LTmNwLThwbWh0SVpnWnBoS3dWZlR6UmZSRWczZXJFb0tScy1LOVpOT184UmNwSlpBQ3JZbG1QaVFQUWg0TGZ4eHNiWnVpeFIwUDU4S0t6SHM4c3gyRk5mS2Z2MlZFMk5tUjBWcDN4QzNOWDVBWTY0Mw?oc=5",
-      "site": "央视网",
-      "siteUrl": "https://news.cctv.com"
-    },
-    {
-      "id": "FL-9bdff15034d5",
-      "date": "2026-10-05",
-      "dateISO": "Mon, 05 Oct 2026 07:00:00 GMT",
-      "ts": 1791183600000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "韩国公布非军事区地雷爆炸事件最终调查结果 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83YV9GeVR4blJQMDhnUG1PRVNtMjBYbzBXdUZ5Ry1RdXJuVDBSaWItSTE4SUt4Vi1QcXRwM2tFUEo4aHd1Um1rT0JHRHUyNkh6ZlNuX0NhMjE0OE5aRmFnMDcyRmR1cTV4WWQtaGxrRC1vVzJFazJFYXpVeG1vMVk?oc=5",
-      "site": "新华网",
-      "siteUrl": "https://www.news.cn"
     },
     {
       "id": "FL-d569bcb2fd20",
