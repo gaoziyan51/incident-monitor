@@ -1,30 +1,18 @@
 {
-  "updated": "2026-12-24T06:28:06.994Z",
+  "updated": "2026-12-24T14:12:42.146Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
       "id": "FL-9717847913a0",
       "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 23:57:10 GMT",
-      "ts": 1798070230000,
+      "dateISO": "Wed, 23 Dec 2026 23:57:00 GMT",
+      "ts": 1798070220000,
       "scope": "dom",
       "type": "blast",
       "title": "山西运城化工厂爆炸致两死 周围建筑窗户震碎转移上千人 - 联合早报",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yc3JrNkxjd0x1eldtQzV6SEpXckxEdjBTcEVjcEFnR2ZhdW16c0didjZ1ZVZod2FJcUhJbzN2anJkRktKSHhIU05BQnM2TmFRU2NUbjBCWTZNc0NlSlVZVUVtUUUzLVJyS1BB?oc=5",
       "site": "联合早报",
       "siteUrl": "https://www.zaobao.com.sg"
-    },
-    {
-      "id": "FL-87310addbd9f",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 23:49:59 GMT",
-      "ts": 1798069799000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛化工厂有二次爆炸风险 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4b2lOV0RjNnItNnd6cjNPS0lVTEt4RDgyYjJQNV8tam8wcUg2d1dCd2tZYUM3aTEwZC1LU3hFcGc4Sm44d05jMl9XeGw?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://news.ifeng.com"
     },
     {
       "id": "FL-4d318a7a6a45",
@@ -39,28 +27,16 @@
       "siteUrl": "https://cn.chinadaily.com.cn"
     },
     {
-      "id": "FL-3f60ad4be9ce",
+      "id": "FL-fac0b2442785",
       "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 23:26:25 GMT",
-      "ts": 1798068385000,
+      "dateISO": "Wed, 23 Dec 2026 23:23:10 GMT",
+      "ts": 1798068190000,
       "scope": "dom",
       "type": "blast",
-      "title": "中国山西化工厂爆炸起火 至少两人死亡 - 8world",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93ejZ0V3BzZHNVVm1sS1I3Q29mY0xmeUlhbldOTGdUY21vdzRQYVZFRXhySWpTRDF2OXkwNGJrZnlORXVySFdQWGdZOU9XVGpMTHVQN0RXTHFBOEFSNXlTTUFMQUl2VWgwbnU5VHZn?oc=5",
-      "site": "8world",
-      "siteUrl": "https://www.8world.com"
-    },
-    {
-      "id": "FL-02e9e891a34d",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 23:26:00 GMT",
-      "ts": 1798068360000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛一化工厂发生爆炸 造成5人失联、1人轻伤 - 中国青年网",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqM3RQRGRvSEZEaEdmcVE1Q09DbWRqN1N3T1dtZWhwbmpxSGh0cy1wM2lraVNQaGQ0VTh6OTI5ZmhlSGpVRmZaY1F6eU13Q1NEZDRBT3NENzdJZ3lBZ0NSdy1HbmI?oc=5",
-      "site": "中国青年网",
-      "siteUrl": "https://news.youth.cn"
+      "title": "山西新绛一化工厂爆炸造成5名工人失联、1名工人轻伤 - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nVWk5Y2xtZnFYdGU1VU5zVGcyV0RhQmoyODdDemVINzdWazJ5bEhHNnJtOUtqeFZZY2UxWWxRWWE5WnlUaE14ajlqenlVWHZxLWdlemtnanFhaXFQTS15QTJBSUlBUHFTeXFxcDNXV2VUZkROX0J1MA?oc=5",
+      "site": "央视网",
+      "siteUrl": "https://news.cctv.com"
     },
     {
       "id": "FL-857928cd5778",
@@ -118,7 +94,7 @@
       "scope": "dom",
       "type": "blast",
       "title": "视频丨山西新绛一化工厂发生爆炸，事故造成5人失联 - 北京日报",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYk5nbnNubzhLVFd4U3NXNkZNVnRyTEFhVktrY1o1ZERVeGNoR1FSSjRYdHlOZmM4ZmdZa3pyOEYyc3MyZ0pscE92d1ltdlRXalEtR0RmWVdvUlg4QnlXT3dXZDVialBWZ0ZITmZrMjRrU05jMEJERGZ1UXJlUHpQQy1DbHVWaVZnSEdzYlJobTBzdkdoWUh3V3BGcU1pTDE5NlphMkZpVjZoRV9uZ2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUprUjhaVGl6MVFqWlg5ZXVMSlJFdzJRYTNtdV9rcUhHc1lUM0N1eWFZYmxGU0Z2YmdoWU9uNHVLRkpOUnlSejk3aVYtUlFDbm1vOWtJLW03SFJXR0g1MFZoVWJrZDVTV1ZGdHlYVmVRRG1jVm5KZE5pcUlUX3dfdw?oc=5",
       "site": "北京日报",
       "siteUrl": "https://mobile.bjd.com.cn"
     },
@@ -147,30 +123,6 @@
       "siteUrl": "https://focus.scol.com.cn"
     },
     {
-      "id": "FL-aa52fe9a25e9",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 22:41:00 GMT",
-      "ts": 1798065660000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛一化工厂爆炸，至少2人遇难，已救出9人 - 观察者网",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkaTQ2eDNPb0RDRGdYRUEtTm9YaGdyQmR4ZDktSk9VZWpyb2FsZG1xWG1uVUp3TDlmUml1ajlDRlh6a3FJajZ3NXZzOFJiVVI4UWhmaV9ma0JfalFKR2RLTzc5UVZHUQ?oc=5",
-      "site": "观察者网",
-      "siteUrl": "https://www.guancha.cn"
-    },
-    {
-      "id": "FL-08dc18cf217d",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 22:39:31 GMT",
-      "ts": 1798065571000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西爆炸事故致5人失联，现场监控曝光 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjYzJ4aXE4d0IzZUhTZHVCS3JZczZUdkFiQUhTeDFfSXczbTFzdWJrWWhwQ0ZzdW1GYmpjNk1kdS00Z2FRN3luNkF0eXI?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://news.ifeng.com"
-    },
-    {
       "id": "FL-0401e330a367",
       "date": "2026-12-23",
       "dateISO": "Wed, 23 Dec 2026 21:51:47 GMT",
@@ -195,18 +147,6 @@
       "siteUrl": "https://www.thepaper.cn"
     },
     {
-      "id": "FL-8fa3f2c4e9ed",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 18:53:34 GMT",
-      "ts": 1798052014000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛一化工厂爆炸目前至少造成2人死亡 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQk10Rk9yeEhWOXdlazNLZG0zNDFTNUM1N1BPanNpdTNHb2NFVXRZVkN1VENoQVQyUldlWUJBWFV3WHZiUlZTbjg4XzBpNkxTNWVoREdWeE83dnZzWlhmQnNKUWUzczh3RGJiZndQOEtYZUtwbkF4NDlhQXQ0anUwRzNFRXdCdw?oc=5",
-      "site": "新华网",
-      "siteUrl": "http://www.xinhuanet.com"
-    },
-    {
       "id": "FL-78366d96b679",
       "date": "2026-12-23",
       "dateISO": "Wed, 23 Dec 2026 18:00:01 GMT",
@@ -219,88 +159,28 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
-      "id": "FL-c4b0028a594b",
+      "id": "FL-8fa3f2c4e9ed",
       "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 16:39:00 GMT",
-      "ts": 1798043940000,
+      "dateISO": "Wed, 23 Dec 2026 16:55:18 GMT",
+      "ts": 1798044918000,
       "scope": "dom",
       "type": "blast",
-      "title": "监拍山西新绛县一化工厂发生爆炸 已有多人受伤送医救治 - 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JSUgwOEZlV1VmZVhVcklYQXhXZVUxR2REaEk1MnE1eHZ2UWFmOWw1VVJNdEhzLVI2eE1YMEFLQmJNQVRNc2tsWnZhcVFJNnRLSUtnalNNaThxLUEyZ1hxOWU4R3Q?oc=5",
-      "site": "新京报",
-      "siteUrl": "https://www.bjnews.com.cn"
-    },
-    {
-      "id": "FL-fa164f3c8d44",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 16:19:00 GMT",
-      "ts": 1798042740000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "视频 | 化工厂爆炸！伴随较大火势与浓烟！山西救援正在进行！ - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JbFJObjRtenVOQVBwWmluSHRJSUFuMXR3QTlUY203dUlGRFJqRnVhVHdMOUFiWi1CVm9VVS1TMnI1MGxod3NpRVotMzZxN2RsNTJQT0NNZl9vcGJWc3ZfcA?oc=5",
-      "site": "ThePaper.cn",
-      "siteUrl": "https://www.thepaper.cn"
-    },
-    {
-      "id": "FL-2de52ef7e600",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 16:11:29 GMT",
-      "ts": 1798042289000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛德鑫化工爆炸原因未公布 半年前企业曾反映员工危化品安全操作知识不足 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50RjZpNXM4UzVSbWtCWHp5OU04d1NrZzdUYmxYZ3FIN0JLRUxiRkJxMTVkTzZqd2RKQlNNSW1USjhFaTlINENoODBJRm4ycUVhOFE?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://original.ifeng.com"
-    },
-    {
-      "id": "FL-cdead697bdf7",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 15:55:55 GMT",
-      "ts": 1798041355000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西运城新绛县一厂区发生爆炸 救援力量赴现场处置 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONTdlS1FVaXdYX0FYZGNCSFBLOF9FdTNBZ0RhWC1mcHR2LVJMWkRNeEJUYXZTUjdhcjBwbkRNcjBIUGRJVWdVVWFlRmsxMjMtMWRISHRGMjdRS3lkN2NfeUR3RWJ5Q19BZTd2aWdRSlB6TjVfYUZiUjJOZVZrb1NQenJKQUE0bTVKMHZGSXZSbmFlRGpROXZEUnhn?oc=5",
+      "title": "山西新绛一化工厂爆炸目前至少造成2人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pU2dlRkJhVDdIeVc0Vlk4aDdLSm8zVEw4NG42c2ltS2hMMTh5cFNubFFNY09ld3dPUjFJVlpwMFpOUU1aTXgydmhoYnVhWkhoOEVWaktaUzJMdDR1Z1BFam42ZjZ2ZnZoVjVOZmg5UVpJeUpsWW5idFNWbENjalU?oc=5",
       "site": "新华网",
-      "siteUrl": "https://app.xinhuanet.com"
+      "siteUrl": "https://www.news.cn"
     },
     {
-      "id": "FL-e3b147ab60eb",
+      "id": "FL-07d332650a62",
       "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 15:43:32 GMT",
-      "ts": 1798040612000,
+      "dateISO": "Wed, 23 Dec 2026 14:10:00 GMT",
+      "ts": 1798035000000,
       "scope": "dom",
       "type": "blast",
-      "title": "多角度监拍山西新绛县一厂区发生爆炸 现场伴随较大火势与浓烟 - 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EeHQ3SUdLTHE3RTlUbXNOVVNtNl9RcUpQS2diTG52eUt1TVRCdUpENjdJUjNnbFI2MHM1YzFEUEt1NlVqU3VneTRSS1dJaFQxS0F5emUxUXowcUJMQ0UwejZvQTM?oc=5",
+      "title": "山西新绛化工厂爆炸已致5失联1轻伤，隔壁厂伤者讲述逃生经过 - 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xenlGVTR3bUdtNFA3MG91RTlaTnlIbHY4Sk1WYmVJTHVkcFBITXU5SGJ5SnV6OTB2UERDZGVqSU5BbW92OG8tOFRzX29SUmFuTGpWeEg1SXZZOGxsZkZNUnRXRDE?oc=5",
       "site": "新京报",
       "siteUrl": "https://www.bjnews.com.cn"
-    },
-    {
-      "id": "FL-03cffa0fd867",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 14:10:00 GMT",
-      "ts": 1798035000000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西运城一化工企业爆炸，“十公里外像地震晃得头晕”，该厂曾在安全生产暗访中被点名 - Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42YnF6V3VVMUdScUZRQmNxei1yU0dkM2ZORG5mMnZOaUhUX3MyLWxONGRrODBld0pINHJCQklmLUFyTV9WbGZaeDREZVFKcUlhMFdTd25xR2lydWRZclVNMQ?oc=5",
-      "site": "Jiemian.com",
-      "siteUrl": "https://www.jiemian.com"
-    },
-    {
-      "id": "FL-b8fbf1fa704a",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 14:10:00 GMT",
-      "ts": 1798035000000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西运城一化工企业爆炸致2死，市民称“十公里外像地震” - Jiemian.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04bW9kT3BneXZyV0xfMUZ6dExxTEtSR1lPeVl4bFFBLXZCaDF3ajEzZXRkWTZ2d0ZwWDk1dUhmLWhUQkpyOXk2aVZVMUdXZWxwUVJFMHdMaXI?oc=5",
-      "site": "Jiemian.com",
-      "siteUrl": "https://www.jiemian.com"
     },
     {
       "id": "FL-e401013e5b60",
@@ -315,6 +195,18 @@
       "siteUrl": "https://www.news.cn"
     },
     {
+      "id": "FL-26cdadf1dfb6",
+      "date": "2026-12-22",
+      "dateISO": "Tue, 22 Dec 2026 12:28:00 GMT",
+      "ts": 1797942480000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "浏阳烟花厂爆炸致38死62伤 调查指企业一路造假要钱不要命 - 财新",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93QTFRMkZtc254azZyMmlFVVBTZzE1Y2p2Z0l5eVRNUFR0VC1DV2JIUks0OTR1d2x3S001NFZsLXNBOEN4TW4ybS1zZklrbDBRem9WQmJGakw1dmVkQ2VZ?oc=5",
+      "site": "财新",
+      "siteUrl": "https://china.caixin.com"
+    },
+    {
       "id": "FL-b3fd9800d69f",
       "date": "2026-12-22",
       "dateISO": "Tue, 22 Dec 2026 10:44:17 GMT",
@@ -327,28 +219,196 @@
       "siteUrl": "https://app.xinhuanet.com"
     },
     {
-      "id": "FL-d40ba17a952b",
+      "id": "FL-8148c990dd34",
       "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 05:25:00 GMT",
-      "ts": 1798089900000,
+      "dateISO": "Thu, 24 Dec 2026 13:26:00 GMT",
+      "ts": 1798118760000,
       "scope": "dom",
       "type": "blast",
-      "title": "山西新绛德鑫化工厂爆炸致5人失联：有二次爆炸风险，当地已转移1000多人 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTnN3QlNHaElxYmsweWI5VWpqdjVUSEhPYWFfNFRZWnNuNi1KS1BISWg3NW40U0ZOZENHbElIRkx0X0NoaUU3dGpZdG5kNDFMVUxfUkpiVTlMUFZGdVJENlc1LS1mVWVraGpuZXpUcXBPSjU0M08ySFlQSGR1cURFcVJjdWxlNmNHdllGTA?oc=5",
+      "title": "2000余人紧急撤离，还原山西新绛化工厂深夜爆炸｜重建现场 - 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UWHVsZDg1RFBrT3dnNFNrQzRoQjNhdm9QOXpSd1JNd3VBQ29rc1B0S0VJblhSWTQ5NkZjWWEtZlRGOXdHQTdUaGpKRnVUbVNRNnllQ2VPN1FFcVVnNUFSZHljRlI?oc=5",
+      "site": "新京报",
+      "siteUrl": "https://www.bjnews.com.cn"
+    },
+    {
+      "id": "FL-c67313f4fa32",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 12:58:28 GMT",
+      "ts": 1798117108000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "风暴眼 | 化工厂爆炸前后：居民忍受臭气与不安 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlR3B5dnZVdHpucDlrdGhZblNyMEF5U3doVzlMOVZTWDJMM1NrMmFaTGpsQVp3T2ZLZmF2dUZPZVNlODR3enRUTVhwbjI3SGhYN2c?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://original.ifeng.com"
+    },
+    {
+      "id": "FL-932b687c5903",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 12:31:19 GMT",
+      "ts": 1798115479000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "（外代一线）巴基斯坦自杀式爆炸已致27人死亡 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnMxbGlUZzhXdjRiemdSUVpZWjV3Wi1XeEtXcTk2TU5nVHlRdHNKN21RRlBlalVveHpONFkzZFQtZ3JNVTlBNjdaX0xSZDhqVGcxTUZoUmtCNjMtWGFNTzlBd0JhdUd0eEdQaFgtWGQ3SXNlQnZ3VjN3d0xHVmJGdk1UbHNNQk5f?oc=5",
       "site": "搜狐网",
       "siteUrl": "https://m.sohu.com"
     },
     {
-      "id": "FL-c9417e4e655b",
+      "id": "FL-4a62d2fc9c81",
       "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 05:21:18 GMT",
-      "ts": 1798089678000,
+      "dateISO": "Thu, 24 Dec 2026 12:04:07 GMT",
+      "ts": 1798113847000,
       "scope": "dom",
       "type": "blast",
-      "title": "新绛化工厂爆炸：罐体受损、浓烟未灭，爆炸声大到“无法形容” - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tV0FjQmMzVTllb09WRkE4MHdvVmdiT2pBLWIyelVPQXQ4TTJVQV9BanFDazA5bEZEZ3ZWc1JvYkthRXp5SFRjOGlYWHc?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://news.ifeng.com"
+      "title": "德鑫化工发生爆炸 染料板块大幅震荡 - 同花顺财经",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WbEliblRfWmJaZ2lJR0Q1bURCQnllalZnYzIteVNNekpsZmdDczE3cTFxMDZxbjNvZ20xT3d3SnFsdWVqa0M1TS1ENERXYVhBejdZSWYwZkdicUp4d2ozUQ?oc=5",
+      "site": "同花顺财经",
+      "siteUrl": "http://news.10jqka.com.cn"
+    },
+    {
+      "id": "FL-c3d81fd801aa",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 11:19:00 GMT",
+      "ts": 1798111140000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "巴基斯坦一葬礼现场发生自杀式爆炸致12人死亡 - 新浪军事",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sMHFKWmVPc2hNeVBHaUV6WldORE5Rb1d4SGdVc1g4SkF6Z2l3c3BPdkJ2T0xUVWg4NDM0aXd0ZVNMczdmSmlQUGZUSG5KbmFJWGZpcjV4NW9UVjFlQmJXdWIwb2JjY2NJa3VYdmZFeDZ0MVk?oc=5",
+      "site": "新浪军事",
+      "siteUrl": "https://mil.news.sina.com.cn"
+    },
+    {
+      "id": "FL-42d01ea93c3d",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 10:42:39 GMT",
+      "ts": 1798108959000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西新绛一化工厂爆炸致5人失联 附近部分村民已转移到学校安置 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVVLYm5XLXZsUjhuQkhaSnNxSEx2WFhfNkxpaDI2RzI1MEd4T2R3Z0Q2aG8zaDNMNmRXNGptVDZhOWd6U21UY244MXhtV21CMDJCblJWMExQOEN0bkJjZzd6NEFULU1tTkRxaHo1T0NxUEwyWnNDbE9iUkREbmhlZ3NPcUZma3NmSFBUdA?oc=5",
+      "site": "搜狐网",
+      "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-986b653ac453",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 10:39:00 GMT",
+      "ts": 1798108740000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "油锅起火、燃气爆炸、电动车爆燃……德州这场“真火”演练将防火避险技能送到千家万户 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QbUhzZHdmb3VIUmlNTWRIYi1DZTRtNG9zeWJKdC1Tb0c1YUJJa1RFNHdURDI3Z3ZNaVcxWHJFMUxxSUZKa2NFZ2FLQkcxNWRvdV82RUFNUTljbHczaVBBalIxVkgzV0h1aVEzNWFIa1hCQQ?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://k.sina.com.cn"
+    },
+    {
+      "id": "FL-2570729dced5",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 10:21:10 GMT",
+      "ts": 1798107670000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "巴基斯坦西北部自杀式爆炸已致16人死亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3ZhSmswMVduaU5CT0dfNVBpVGRyMVdUQ195ekJUZlN1UF9zWXVZaHZ3SjNlUE1Qc00yMGVuSVVzRVROTTNLdFZjaUk3SmhmcUE1WlpGUzZ0VDNEMGM1cHVyS3ByY3BJZHRGVDJVUFlWX2VXR2hBR1QwQW90Sy1MbDE5enFZZw?oc=5",
+      "site": "新华网",
+      "siteUrl": "http://www.xinhuanet.com"
+    },
+    {
+      "id": "FL-d18e31eb3841",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 10:20:00 GMT",
+      "ts": 1798107600000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西化工厂爆炸威力巨大 附近楼房玻璃大量震碎 - www.hkcna.hk",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9TVlVkX2Y3YlVSTV9yVVdpcVF4Yy1BV0RzaUUyUEo1YWZJYm9aV0xuNFIyeVQ5Y2cwSnpPM0Y0cDdEcEdIM3lnM2loVTBhM2h5ZU43NzFfbVczUGNoZGh1X0VSMTM5dm1Bc2pmM3FPMjg5QTQ?oc=5",
+      "site": "www.hkcna.hk",
+      "siteUrl": "https://www.hkcna.hk"
+    },
+    {
+      "id": "FL-c8728286bc12",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 10:09:54 GMT",
+      "ts": 1798106994000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "菲律宾棉兰老岛爆炸致海军陆战队员1死1伤 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlR2JFamlYYjdtbDFLOFlTazVTUk4zZ0VQU2UzNXhWeXMwYkxEMmQzbWI3cUtJMXA5YkQwRlNiZWROczFHTVlJU190bVdmcGVHSExtb3QtMkRocF91OTIwcmgxbUhOWTVs?oc=5",
+      "site": "中国新闻网",
+      "siteUrl": "https://www.chinanews.com.cn"
+    },
+    {
+      "id": "FL-efa8d35b389a",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 10:05:27 GMT",
+      "ts": 1798106727000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西新绛德鑫化工发生爆炸，曾多次被查出问题隐患 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yTGtvUXd3VmllV3JoZENWT0FxeVNJSk5MRVFUTE9xeXZQalhlWWo1a1E5dUx2VmtwSHJvWjcwbzdEQnlyQWxrRU1CVDIyckEwR1Y2X09GaHBsYnJnMHRwYw?oc=5",
+      "site": "ThePaper.cn",
+      "siteUrl": "https://www.thepaper.cn"
+    },
+    {
+      "id": "FL-9f7ac890620a",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 08:08:30 GMT",
+      "ts": 1798099710000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "巴基斯坦西北部自杀式爆炸已致至少15人死亡 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tWmd6Y3FmYVZvMmFwU2E1dVQ5UXBuQWk5TmxHdFlfTjdjSy1RTjEwek9xVUliNlBuN0trUFJ2QlF4QWRVa0M0dDdaSU5mdWRyS0dTSUMxTTd1LURMSHc?oc=5",
+      "site": "京报网",
+      "siteUrl": "https://news.bjd.com.cn"
+    },
+    {
+      "id": "FL-07512a05f356",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 07:20:00 GMT",
+      "ts": 1798096800000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西新绛化工厂爆炸事故已致5人失联1人轻伤 - 山西新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54X2NmY091VW5COG1NTkVHVTBZcDVMQ2V3dE9NR085YjFseTZrLS1UMzhiaF93Nk53bWhWcWZ4d0NwNWIyaGc2U1BTQUQxTk5QUW01c2lkLXE2aEZPUTY0TGdBYllZTWdf?oc=5",
+      "site": "山西新闻网",
+      "siteUrl": "http://www.sx.chinanews.com.cn"
+    },
+    {
+      "id": "FL-6127733bcdbd",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 07:18:53 GMT",
+      "ts": 1798096733000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "媒体评：山西化工厂爆炸，安全生产，不能只靠“领导来过”丨C视频 - 四川新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pcGNldGx1S1R2azhJNGdRSXd4clh6dHV5VGhSZGYyNWJLUDJFa0NFN1otdmZOazdRT0Q0NVNQcFdpOXBpQzZzOGFObU9oeHg2aDZmWVJzTkNySnBUY19IZzZLVQ?oc=5",
+      "site": "四川新闻",
+      "siteUrl": "https://sichuan.scol.com.cn"
+    },
+    {
+      "id": "FL-cfe919274367",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 07:11:10 GMT",
+      "ts": 1798096270000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "界面快评 | 山西新绛县化工厂爆炸：安全生产岂能沦为应付领导检查 - Jiemian.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nMUJEYmJ4Z1Ffc1d4ejE5TWRDNVMzcU1oVEs0NGtjb1VFRnU0eGJWeGFSWXdjTTFfVEV1bnhFYTgzZUFNX1hWcFppQnR2Sy1IeGsyaU96aW4?oc=5",
+      "site": "Jiemian.com",
+      "siteUrl": "https://www.jiemian.com"
+    },
+    {
+      "id": "FL-7cb3c3cf4f1a",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 07:10:21 GMT",
+      "ts": 1798096221000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西新绛化工厂爆炸致5人失联，涉事公司曾大规模扩产，多次被查出安全隐患_财经报道_财经 - 证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TZkNtMGJSMk1lZHp3eUl4WDZ1c0JUU0FSZnJKTUxyRnp4dk9IU0k4YWZDTW1objZpZW1lX29sX0pkdmt6UW4yZ0MtaDdGRC00SjVfX29HX2d5WDYtTS10bw?oc=5",
+      "site": "证券之星",
+      "siteUrl": "https://wap.stockstar.com"
     },
     {
       "id": "FL-7599e376f854",
@@ -387,18 +447,6 @@
       "siteUrl": "https://www.thepaper.cn"
     },
     {
-      "id": "FL-e00be0edb781",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 03:46:07 GMT",
-      "ts": 1798083967000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛一化工厂爆炸 造成5人失联1人轻伤 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNU5wMnB5Ml9jbFdqelMySFlXcE0tRWIxWlVoeldFR0lxYTFtZ1QtU1g2ZmdnVktRdU90YnhQQVFPcmxxY3p2MFlpZnBDbzVGczNxRkdnTWZfcmliUXlUcXF5OU9Dd243b3Rtc21nNWZySDVvS0FoejR2clRNeVlVS3ZBMHpWQUwz?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
       "id": "FL-f9b6449884cd",
       "date": "2026-12-24",
       "dateISO": "Thu, 24 Dec 2026 03:37:30 GMT",
@@ -407,18 +455,6 @@
       "type": "blast",
       "title": "山西新绛化工厂爆炸致5人失联1人轻伤，最新航拍视频：罐体受损、浓烟未灭；邻近工厂工人称爆炸声大到“无法形容” - ThePaper.cn",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DXzBxcnZLOVdnR2pEbHg0d25uZEJSNlUyY240bGF4Q0JYQ0hkVzBVWFUtLXhXc3dZMWJCajl2NUpmVlF4WEVxSDRYd3FaZm1sRnMxTDgzeXU2RE5FNHNoYw?oc=5",
-      "site": "ThePaper.cn",
-      "siteUrl": "https://www.thepaper.cn"
-    },
-    {
-      "id": "FL-8cbfe6ee6026",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 03:34:22 GMT",
-      "ts": 1798083262000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛德鑫化工老板、经理、总工3人被警方控制，爆炸已致5名工人失联，至少造成2人死亡 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0ZUo4VXluY1lMRmFkR3MyMEhkMml5dEpJX3BHeEJ1QzhTZDB6RW9hRnplN2llbmlONTdkdldRbjFuLWc2VEx0MUlLMGNENWd0ZElPWFQybFFvSWMwVGFsSA?oc=5",
       "site": "ThePaper.cn",
       "siteUrl": "https://www.thepaper.cn"
     },
@@ -435,6 +471,18 @@
       "siteUrl": "https://xinwen.bjd.com.cn"
     },
     {
+      "id": "FL-74c1dc508193",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 03:23:08 GMT",
+      "ts": 1798082588000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西新绛化工厂爆炸：飞溅铁块击穿二层阁楼 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12QnVsMlhpc29USEdkSTQ2NV8zcTZmbG9sYnhvcFhoR3FtbjdnSjk3Q1BnNUJaeUpRWGtwWjRKeTFrVms2dklvRzNjV1Q?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://news.ifeng.com"
+    },
+    {
       "id": "FL-9cd2e8e20bab",
       "date": "2026-12-24",
       "dateISO": "Thu, 24 Dec 2026 03:23:00 GMT",
@@ -447,18 +495,6 @@
       "siteUrl": "https://www.zaobao.com.sg"
     },
     {
-      "id": "FL-45a0fc27be04",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 02:12:07 GMT",
-      "ts": 1798078327000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "“山西化工厂爆炸”现场报道：随时可能二次爆炸！ - 温州新闻网",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1zWF9LLVZuQ1E1Mzdpb0E3RElxekhLRjc0bzBnVWIyNjNDSlphMXBNSEQ3N1p1WWtBWlE1ZlB4N2x0TXpjenBwNVNpcVBveFdpdXBtaHZxbHp4UHdRNFhaY0RZckxoaVNiTWY1dQ?oc=5",
-      "site": "温州新闻网",
-      "siteUrl": "https://www.66wz.com"
-    },
-    {
       "id": "FL-40ac173fd66e",
       "date": "2026-12-24",
       "dateISO": "Thu, 24 Dec 2026 02:11:15 GMT",
@@ -469,42 +505,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1aFZWWGhrSFQ1azBPVnNpRmlHMVBOT0NOQllRM0tZbVZxY0dSd1RzQ3UwZnRBR001SzR4R1pseTBmWDJ0WGdyOHY1YURLRURCZU83R1FkUnRZSDQ0UHRRSw?oc=5",
       "site": "ThePaper.cn",
       "siteUrl": "https://www.thepaper.cn"
-    },
-    {
-      "id": "FL-9d137ae9aee4",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 01:51:00 GMT",
-      "ts": 1798077060000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "现场直击！山西新绛化工企业爆炸事故现场附近 店铺玻璃破碎 卷闸门受损 - 中国新闻网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZQXhjdUxpdmtDUEVVcENjM2pKYWhEZXo2SFNybHkwT285blVCLWltdkZaYTBZcFJ4QjVJWkRycFFtbGlhb2ZuX0g3N3A0YTZPSENsU1lSMU1qamFHa2MzbUl0NDE4X05CU3k0VWQzNHhIRlhrRFE?oc=5",
-      "site": "中国新闻网",
-      "siteUrl": "https://www.chinanews.com.cn"
-    },
-    {
-      "id": "FL-4112a0098fd7",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 01:49:19 GMT",
-      "ts": 1798076959000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "有二次爆炸风险，当地已转移千人！现场监控画面曝光，记者直击山西新绛化工厂爆炸事故→ - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejNTdW5NbW9fMmFkVF9HTDNqanZmcjBPdXc0VVJsMkV3MmFuWnhtTU1WYlkwNUotaW1iWDZZNlp4NWI5d2NMSnAwdTl2aXAyQ1pGVm5UTUJNMUtaNlY0RUhIOXppeHczVjBFY2F4cnhCYmhIa2hldWt1bVlVanhsUkx0V1kyR1pN?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
-    },
-    {
-      "id": "FL-d064238a79a4",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 01:43:01 GMT",
-      "ts": 1798076581000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "韩国券商：物理AI将引发内存需求爆炸 - 中新经纬",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUWng2REdFb2o2QzlmQUFiUEVUb25JN1FoM2lfcTVaWHJkMWdieUhFTExWdUcwajNWdmtVYnBXLUJKTXpHVlp4c3VoYUFNWk9TYmEwUFhMN0xmTHpxaHNiQXBvUkYzb1U?oc=5",
-      "site": "中新经纬",
-      "siteUrl": "https://www.jwview.com"
     },
     {
       "id": "FL-8f8d51473b43",
@@ -529,18 +529,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MZ2NIRU16bnk1T282WnM0aFkzZGNxRm5hUEVzNW9VYmZ6NHB0V0V2SmRHcEVqbU5KWlo4SFNRNnBRWGRBTXNaSzRJNEs5M1F3YTlPWTZDV0lMZDJBOEFXbg?oc=5",
       "site": "ThePaper.cn",
       "siteUrl": "https://www.thepaper.cn"
-    },
-    {
-      "id": "FL-974b1c9d3404",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 01:37:34 GMT",
-      "ts": 1798076254000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛一化工厂发生爆炸 造成5人失联 - www.jingjiribao.cn",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKdFdTTGhRSGNINlVrWVhrbDNsNFpMWkMyQ3p0QXA5eWVxc3VSOWZidGI4OFY2akFlQm1OQ0VTZ1AyOF83TDZ2NHNfSG9MOWR4YlFERW5yVGZVcVFVZzhuNmlkUQ?oc=5",
-      "site": "www.jingjiribao.cn",
-      "siteUrl": "http://www.jingjiribao.cn"
     },
     {
       "id": "FL-e427564b9407",
@@ -603,13 +591,13 @@
       "siteUrl": "https://sichuan.scol.com.cn"
     },
     {
-      "id": "FL-475de5fcc1cd",
+      "id": "FL-3d6b6541d4e5",
       "date": "2026-12-24",
       "dateISO": "Thu, 24 Dec 2026 01:17:49 GMT",
       "ts": 1798075069000,
       "scope": "dom",
       "type": "blast",
-      "title": "山西新绛县一化工厂爆炸5人失联，附近村民：村里多户玻璃碎了，半夜闻到刺鼻味道 - ThePaper.cn",
+      "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产 - ThePaper.cn",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wcm5nUlllLXJ5V3J4MW5WSHM1dnhqSWpfY2Z6MEFwaHJDcHFid0RmajRoc1RMTE91dWRUc2tiR3UtMVd5MXVKQ2NKdGZoaVFWUnYzREJLSmtsSHdsSDFaSA?oc=5",
       "site": "ThePaper.cn",
       "siteUrl": "https://www.thepaper.cn"
@@ -721,6 +709,18 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObzFKVlZVUUxneGJVcmg2eU1xSzAyRjcwaFktcV8wUHNONzZ5TFZwNFZKRzhwMmpMbnowR1hGNkZELS1aNDZxbFdqZ0pfQ0xzTXViUG1nWXlhcEZvelZXX05DdkJ3ajR3SmZwYW9wVDFmNDhvNUtGRXRhSDliLVFIcEFfWmlheV9DTlEtcmxCeElWeHlpUkphZm84R1dneWtXbFFYWFZubVFSNzE4LXc?oc=5",
       "site": "北京日报",
       "siteUrl": "https://mobile.bjd.com.cn"
+    },
+    {
+      "id": "FL-921816ce73bf",
+      "date": "2026-12-21",
+      "dateISO": "Mon, 21 Dec 2026 14:03:29 GMT",
+      "ts": 1797861809000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚军工厂爆炸事故遇难人数升至17人 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDdod0pOeThIY2VEV291MUpEazRPZ2tvVDJMRk1NSl91ZVNOUEs3NS1DNXg1T3RXOVFWMmt5ZTBiWG9HYjlWQkp2U1FDaU9XVmtLR1RlblNBcjR5ZTRnZ3pzV1Noa1JVeDlIblB0NHJtRXNOcHU3MTdtNXZBUHRWeGt2aFo0cGRjdlpLbUFxX1F4aDBVRWtjd293?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://app.xinhuanet.com"
     }
   ]
 }
