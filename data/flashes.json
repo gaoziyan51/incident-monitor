@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:03:17.665Z",
+  "updated": "2026-12-26T02:12:36.458Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -25,18 +25,6 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wc1dwRkV6cllzQzVLOFdVYi1hbkZraGV4UjQ0U2U4amhHekd3OVRlaTZGUTdWNzJ4SXhPMzhEYjRxdjBjYUdmbG1HVm03Z3JVMDVqTUFkY1VSYzFDcFd5aVZWSTc3aklxclBfREJDSmJNRldTSkM0Uk42bms?oc=5",
       "site": "中国日报网",
       "siteUrl": "https://cn.chinadaily.com.cn"
-    },
-    {
-      "id": "FL-40ac173fd66e",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 23:30:00 GMT",
-      "ts": 1798068600000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛一化工厂爆炸，造成5人失联 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FMzZiUjFwWndIZGNQakNsSFIwdklDMVFDMEVMZUpKSTBGOUxRdk5TWFpHNHpmSWtVelh2Nkw5NUt1cU9qeTBfYzcwVVRidkVVWGJWNzcyVWxOYnlJbDlxRw?oc=5",
-      "site": "ThePaper.cn",
-      "siteUrl": "https://www.thepaper.cn"
     },
     {
       "id": "FL-fac0b2442785",
@@ -183,6 +171,18 @@
       "siteUrl": "https://www.thepaper.cn"
     },
     {
+      "id": "FL-3d6b6541d4e5",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 14:10:00 GMT",
+      "ts": 1798035000000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wcm5nUlllLXJ5V3J4MW5WSHM1dnhqSWpfY2Z6MEFwaHJDcHFid0RmajRoc1RMTE91dWRUc2tiR3UtMVd5MXVKQ2NKdGZoaVFWUnYzREJLSmtsSHdsSDFaSA?oc=5",
+      "site": "ThePaper.cn",
+      "siteUrl": "https://www.thepaper.cn"
+    },
+    {
       "id": "FL-07d332650a62",
       "date": "2026-12-23",
       "dateISO": "Wed, 23 Dec 2026 14:10:00 GMT",
@@ -205,18 +205,6 @@
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84c1BtUGVRYmtDS0ZEajVZbnBBRkZhS3FzdGNtUnplUGNYcU9aX3VHT3V6TThiaVVkQ3NHM1BZYldkSWpsSkZJdnh5S2tobVU?oc=5",
       "site": "新蓝网",
       "siteUrl": "https://www.cztv.com"
-    },
-    {
-      "id": "FL-6b40b242d333",
-      "date": "2026-12-22",
-      "dateISO": "Tue, 22 Dec 2026 22:03:58 GMT",
-      "ts": 1797977038000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "视频丨山西新绛一化工厂发生爆炸，救援正在进行中 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mWnF5ZDc3cEYtUURic2RubVZFQWdNRDNDcERBcmhKd2ZFMG55cHhLdkNZMldPWTRWLXpxR2RLY2NfN3lTVW04RV80QUI5NEU1c1FOZTJaSy11bDFQWkdkWHhYWlBWcXRTaW5mWWV1aDVkdw?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://xinwen.bjd.com.cn"
     },
     {
       "id": "FL-e3e61ede6fa7",
@@ -243,18 +231,6 @@
       "siteUrl": "https://www.rfi.fr"
     },
     {
-      "id": "FL-e401013e5b60",
-      "date": "2026-12-22",
-      "dateISO": "Tue, 22 Dec 2026 13:31:52 GMT",
-      "ts": 1797946312000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "黎巴嫩总理：贝鲁特港口爆炸案追责不应有例外 - 新华网",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJZXY2U1ctSUhYX3g3TlpmUzVKeDVVT2JyWk9zQ2xIdDJYUFkwem9udERVOGl6aTdha01mMThoeUtWUXIzQ3pQWUFjMVJEbEYzaXROOXJ1RmZsWFRnSHBqeW9jOWpPd3JleXZiekp6anhpNmdDUG9WT2tzNTNQUDg?oc=5",
-      "site": "新华网",
-      "siteUrl": "https://www.news.cn"
-    },
-    {
       "id": "FL-26cdadf1dfb6",
       "date": "2026-12-22",
       "dateISO": "Tue, 22 Dec 2026 12:28:00 GMT",
@@ -267,16 +243,28 @@
       "siteUrl": "https://china.caixin.com"
     },
     {
-      "id": "FL-b3fd9800d69f",
+      "id": "FL-93f5bd7bb4af",
       "date": "2026-12-22",
       "dateISO": "Tue, 22 Dec 2026 10:44:17 GMT",
       "ts": 1797936257000,
       "scope": "intl",
       "type": "blast",
-      "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人 - 新华网",
+      "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人 - 新华网客户端",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS1pWNGVyUXltbFo3U01iWlJFNW1aOHVCLUtvcGliVURldmtWY05BbWs5aVpSUUo3SC1Mb2JHNk9Udk03SWJlb19GZzFxTFpHSE4wTmdZZS16ZzdaQ0hKXzJ5b1lUSmp3YjNaZ0N0MTRXWWUxcVFWMHdvdUJoSG1CQ0xvUmExOFMzMW5Sa0RZYXNhcm80cVJIN293?oc=5",
-      "site": "新华网",
+      "site": "新华网客户端",
       "siteUrl": "https://app.xinhuanet.com"
+    },
+    {
+      "id": "FL-b3fd9800d69f",
+      "date": "2026-12-22",
+      "dateISO": "Tue, 22 Dec 2026 10:41:47 GMT",
+      "ts": 1797936107000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚军工厂爆炸事故遇难人数升至20人 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xSVlzZDE0aFkxZEt6R0pxT1ItOUxmQkhwVHJpY1RwWkUydVpuZmtBNG8zbkx4VndybExXOGM0SlZDNWtvR3JRMzRwT2Y2WUYwdmxUNWV2bzIxYndPYWF0ZVpZRTE3UURVd2JzeUhpNW1XelBnZHhRR1pNRGF1bkE?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
     },
     {
       "id": "FL-f9f068f5167f",
@@ -315,6 +303,18 @@
       "siteUrl": "https://original.ifeng.com"
     },
     {
+      "id": "FL-e015d3176bba",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 10:41:53 GMT",
+      "ts": 1798108913000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "深夜爆炸、千人转移：山西涉事化工厂曾多次被查出安全隐患 - 第一财经",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xaEdtcXRoRVVQcTRxZU5PanlBUk9GNFZ1VWFpUkFlbGlsSGc3eVo1YkgyWWM3a0FhTXkwX1NfZllKdkVUSGtmSVZmeWdmeFNsNERpMQ?oc=5",
+      "site": "第一财经",
+      "siteUrl": "https://www.yicai.com"
+    },
+    {
       "id": "FL-c8728286bc12",
       "date": "2026-12-24",
       "dateISO": "Thu, 24 Dec 2026 10:09:54 GMT",
@@ -351,18 +351,6 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
-      "id": "FL-7cb3c3cf4f1a",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 07:10:21 GMT",
-      "ts": 1798096221000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛化工厂爆炸致5人失联，涉事公司曾大规模扩产，多次被查出安全隐患_财经报道_财经 - 证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TZkNtMGJSMk1lZHp3eUl4WDZ1c0JUU0FSZnJKTUxyRnp4dk9IU0k4YWZDTW1objZpZW1lX29sX0pkdmt6UW4yZ0MtaDdGRC00SjVfX29HX2d5WDYtTS10bw?oc=5",
-      "site": "证券之星",
-      "siteUrl": "https://wap.stockstar.com"
-    },
-    {
       "id": "FL-7599e376f854",
       "date": "2026-12-24",
       "dateISO": "Thu, 24 Dec 2026 04:59:00 GMT",
@@ -387,18 +375,6 @@
       "siteUrl": "https://www.chinanews.com.cn"
     },
     {
-      "id": "FL-f9b6449884cd",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 03:37:30 GMT",
-      "ts": 1798083450000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛化工厂爆炸致5人失联1人轻伤，最新航拍视频：罐体受损、浓烟未灭；邻近工厂工人称爆炸声大到“无法形容” - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9DXzBxcnZLOVdnR2pEbHg0d25uZEJSNlUyY240bGF4Q0JYQ0hkVzBVWFUtLXhXc3dZMWJCajl2NUpmVlF4WEVxSDRYd3FaZm1sRnMxTDgzeXU2RE5FNHNoYw?oc=5",
-      "site": "ThePaper.cn",
-      "siteUrl": "https://www.thepaper.cn"
-    },
-    {
       "id": "FL-e540cfdd6761",
       "date": "2026-12-24",
       "dateISO": "Thu, 24 Dec 2026 03:34:00 GMT",
@@ -421,6 +397,18 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IdVF1TnVSTTIzY0VDekpRbnlSakY0b0F1RDBwTkcwZWNTU21KYlpnUmlBUE1TN2hDOFVWalhpUjVtOGtZd1AxSlY0UTFuOFdiMTZUWER6Z3o4UGxJNXJqSXVKNV83TG05a3FR?oc=5",
       "site": "联合早报",
       "siteUrl": "https://www.zaobao.com.sg"
+    },
+    {
+      "id": "FL-40ac173fd66e",
+      "date": "2026-12-24",
+      "dateISO": "Thu, 24 Dec 2026 02:11:15 GMT",
+      "ts": 1798078275000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西新绛一化工厂爆炸，造成5人失联 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1aFZWWGhrSFQ1azBPVnNpRmlHMVBOT0NOQllRM0tZbVZxY0dSd1RzQ3UwZnRBR001SzR4R1pseTBmWDJ0WGdyOHY1YURLRURCZU83R1FkUnRZSDQ0UHRRSw?oc=5",
+      "site": "ThePaper.cn",
+      "siteUrl": "https://www.thepaper.cn"
     },
     {
       "id": "FL-dfa123dcc080",
@@ -459,16 +447,16 @@
       "siteUrl": "https://www.jfdaily.com"
     },
     {
-      "id": "FL-051be14efb98",
+      "id": "FL-bb2502627048",
       "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 01:27:00 GMT",
-      "ts": 1798075620000,
+      "dateISO": "Thu, 24 Dec 2026 01:27:30 GMT",
+      "ts": 1798075650000,
       "scope": "dom",
       "type": "blast",
-      "title": "山西化工厂爆炸威力非常大，震碎一公里外楼房玻璃 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrSXllNDFPYVN6SDl4a2JKZDNCTmdRY25ZQ01pRXVUc0NEcTJ3T25ibjRTRjhTLWdPMm9Bb0JjNkR2VXpOUHpxT0Q4am82dkgwLWIyZXpMNTl1eXNSV2FhU013VUliN0RrZ3VVeHJ0YUZmUQ?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://xinwen.bjd.com.cn"
+      "title": "山西化工厂爆炸威力非常大，震碎一公里外楼房玻璃 - 北京日报",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0lUeW1MaGl6ZDBGNTN4QmVBTTBWSFY4WlZicWdSQ2NkOFNDdmJWdDQtYmZ3VnNxWDEyZ1NDSjhYS0hLTlpxQm9qLWdnWUMwXzVnVkQyWnJsUXgzTDFqZkpCeE1VcW9sS1djOU1CM0dldl91dFM1clAxS0twZl9JLU1tOFE3X1FKNzFNWjZ1YXJHWEMtb3NnSmp5bmh3b0RmTW1RcDBTbXdQazFuSWc?oc=5",
+      "site": "北京日报",
+      "siteUrl": "https://mobile.bjd.com.cn"
     },
     {
       "id": "FL-b50d632a503d",
@@ -483,18 +471,6 @@
       "siteUrl": "https://sichuan.scol.com.cn"
     },
     {
-      "id": "FL-3d6b6541d4e5",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 01:17:49 GMT",
-      "ts": 1798075069000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛县一化工厂爆炸5人失联，今年市县两级领导都曾到厂调研安全生产 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wcm5nUlllLXJ5V3J4MW5WSHM1dnhqSWpfY2Z6MEFwaHJDcHFid0RmajRoc1RMTE91dWRUc2tiR3UtMVd5MXVKQ2NKdGZoaVFWUnYzREJLSmtsSHdsSDFaSA?oc=5",
-      "site": "ThePaper.cn",
-      "siteUrl": "https://www.thepaper.cn"
-    },
-    {
       "id": "FL-19d202a5ff92",
       "date": "2026-12-24",
       "dateISO": "Thu, 24 Dec 2026 00:38:00 GMT",
@@ -505,18 +481,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13VEVscFNnY003aThGZzdDaV80dVVtbE9WQUg1UEhJaTN0emwxMy1tRWJ0S25wRGlxM3pBQjZjd1R6ZTZKS3hnUGVNSXV5cTJYcXpYMU9NLVFUMC1XSXJYa1REN0JmaW1YR1JQR250TTZOUQ?oc=5",
       "site": "京报网",
       "siteUrl": "https://xinwen.bjd.com.cn"
-    },
-    {
-      "id": "FL-cafc48bc976a",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 00:25:16 GMT",
-      "ts": 1798071916000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛一化工厂发生爆炸，造成5人失联、1人轻伤 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0a200c2l0eDJBS3pFb1dta1FDWGtkNTZKd29SQ05TSkhDc01weHNOVXZiLXJnT2RMX24wRG5ISGtnSjVyOUdfM3M1XzNocHRnY0VvcFBhYjRiODlSbW5BSQ?oc=5",
-      "site": "ThePaper.cn",
-      "siteUrl": "https://www.thepaper.cn"
     },
     {
       "id": "FL-b6c2ddbde494",
@@ -531,30 +495,6 @@
       "siteUrl": "https://www.thepaper.cn"
     },
     {
-      "id": "FL-f9aa82baba08",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 00:11:40 GMT",
-      "ts": 1798071100000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛化工厂爆炸：当地已转移上千人，或发生二次爆炸 - ThePaper.cn",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6NjhHT3ZmSWhkaXBUU0dvd0ZScnkyUDJaaTY0UUVvbFJDYjd2cFpoVjByQTZia3JpanlwbFJhMzJjRzFFZjc0eVA0Z3NFQTNYY0VIeU81M1hkZkJ5Y2NlWg?oc=5",
-      "site": "ThePaper.cn",
-      "siteUrl": "https://www.thepaper.cn"
-    },
-    {
-      "id": "FL-a790aca98479",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 00:05:00 GMT",
-      "ts": 1798070700000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛化工厂有二次爆炸风险 当地已转移千人 - 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBmRVl1dGhXNWVsLXVKQlM3TFlsMnl3YVdvdkczdnYxWWpnRW9pdndONUNVbzJfbWNRdHp0Z3hDaFgtMmJ1LXVNWGZMbWd6SUQ3dmoyQ0lLOEZMcktUenlhTGw3Vnc?oc=5",
-      "site": "新京报",
-      "siteUrl": "https://www.bjnews.com.cn"
-    },
-    {
       "id": "FL-dacfadb346d0",
       "date": "2026-12-24",
       "dateISO": "Thu, 24 Dec 2026 00:02:54 GMT",
@@ -562,32 +502,56 @@
       "scope": "dom",
       "type": "blast",
       "title": "新绛化工爆炸救援难点：现场情况复杂，随时可能二次爆炸 - 北京日报",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObzFKVlZVUUxneGJVcmg2eU1xSzAyRjcwaFktcV8wUHNONzZ5TFZwNFZKRzhwMmpMbnowR1hGNkZELS1aNDZxbFdqZ0pfQ0xzTXViUG1nWXlhcEZvelZXX05DdkJ3ajR3SmZwYW9wVDFmNDhvNUtGRXRhSDliLVFIcEFfWmlheV9DTlEtcmxCeElWeHlpUkphZm84R1dneWtXbFFYWFZubVFSNzE4LXc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcnBzTmVLOGN6a1F2Ykg3ZE9KQ0FqeFBBQnR4ajlZS1pLRXBkZXBkVk0xeFBSM3kzMUNpVXZYcHJ3WTMxRE5XZkRzMTZwX3padUtIRGxBTlZvM2c4dmQzUmZ5Y0d0bC1PN2dkVTNwZUJHU3YtX1YyWmQ2cDhLb0lfSA?oc=5",
       "site": "北京日报",
       "siteUrl": "https://mobile.bjd.com.cn"
     },
     {
-      "id": "FL-be97f53429f5",
-      "date": "2026-12-20",
-      "dateISO": "Sun, 20 Dec 2026 16:17:00 GMT",
-      "ts": 1797783420000,
+      "id": "FL-2b952e50ecd4",
+      "date": "2026-12-26",
+      "dateISO": "Sat, 26 Dec 2026 01:12:57 GMT",
+      "ts": 1798247577000,
       "scope": "intl",
       "type": "blast",
-      "title": "伊朗汽车爆炸致2人死亡，疑为暗杀事件 - 北京日报",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMEhPT3owRFR4YnVCT21ucVJpd2pQZEUzbTdoQnVWUGxtVzhaS0Rid0NwWGRMeTM4dzlIXzlGWVd6b0xWZzliZVVQNDRibGZibGJOal9UVFhTSDZUa1ZQZ2VCcHhrWVhRaXkydXpMY1dCdVBWanlXV05kRm42ZklGaQ?oc=5",
-      "site": "北京日报",
-      "siteUrl": "https://mobile.bjd.com.cn"
+      "title": "叙利亚大马士革迈宰区出租车爆炸致2死多伤 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PWEhVZ0k3dkh2UmdydVZTVG11MmxVMjJMSUlwc3RHTHZYUkV3MDN0YW1FdHJ3dGYwXzdZTzZPbllleWxGOFJqMXY2YkpPd3ZxaUc5dU9zMThEZnlUTWdBMFdsR1pIZXBHamlYbzAtQmlzLUk?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://k.sina.com.cn"
     },
     {
-      "id": "FL-921816ce73bf",
+      "id": "FL-a666708fef06",
+      "date": "2026-12-26",
+      "dateISO": "Sat, 26 Dec 2026 00:39:12 GMT",
+      "ts": 1798245552000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "乌克兰基辅响起爆炸声 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMlktRFc3S0dva2xYazRXWjJ5MnVkY2d5SlR4X0g4eWthLVppX0xqaEZNMlBaR3NtRjJxWGQydkFKbC1uSlpiSW1KTmRFM3BVeTlnV2diZy1yRmhQTE9uTURKd0sxcERxbWpoWVlQY3l3bkhLS0E2QlVZWXIyM1VLbDg2bGlsTkdY?oc=5",
+      "site": "搜狐网",
+      "siteUrl": "https://m.sohu.com"
+    },
+    {
+      "id": "FL-d10954e70b77",
+      "date": "2026-12-26",
+      "dateISO": "Sat, 26 Dec 2026 00:05:00 GMT",
+      "ts": 1798243500000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "乌克兰基辅响起爆炸声 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxZWZhdVo3ZnhHdHBRTUFCb0dXblZHVzM5OTBXcWcxSDFZdk1hVVY3dTJFUHRfOXdKWWJVWThzdk85UFo3eUJqdnVWZGt4VWRGMjlmR1dfSnRaQQ?oc=5",
+      "site": "上观",
+      "siteUrl": "https://www.jfdaily.com"
+    },
+    {
+      "id": "FL-b16f50dbb3af",
       "date": "2026-12-21",
       "dateISO": "Mon, 21 Dec 2026 14:03:29 GMT",
       "ts": 1797861809000,
       "scope": "intl",
       "type": "blast",
-      "title": "塞尔维亚军工厂爆炸事故遇难人数升至17人 - 新华网",
+      "title": "塞尔维亚军工厂爆炸事故遇难人数升至17人 - 新华网客户端",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDdod0pOeThIY2VEV291MUpEazRPZ2tvVDJMRk1NSl91ZVNOUEs3NS1DNXg1T3RXOVFWMmt5ZTBiWG9HYjlWQkp2U1FDaU9XVmtLR1RlblNBcjR5ZTRnZ3pzV1Noa1JVeDlIblB0NHJtRXNOcHU3MTdtNXZBUHRWeGt2aFo0cGRjdlpLbUFxX1F4aDBVRWtjd293?oc=5",
-      "site": "新华网",
+      "site": "新华网客户端",
       "siteUrl": "https://app.xinhuanet.com"
     },
     {
@@ -603,6 +567,54 @@
       "siteUrl": "https://mobile.bjd.com.cn"
     },
     {
+      "id": "FL-7553786c65b5",
+      "date": "2026-12-25",
+      "dateISO": "Fri, 25 Dec 2026 23:57:03 GMT",
+      "ts": 1798243023000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西运城新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展 - 新浪新闻_手机新浪网",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR0ZYSldLTDBRX29fUkhkSzVhQ2NYLTF1UHdGcW54OXplNFRwSVRIY1BLbWY1Y0pBdDJKNXFNVHJoVDBBMC1lWWhYNEw1SHhwS2ZWZmRXMk9GSVhIeDMybU9wWEZ0Rm0zRFFjU3JfdVFiUExIbFlKbzRvQzU4R3FjU1JxdGE2UW95clRibFQwZlp0WWRl?oc=5",
+      "site": "新浪新闻_手机新浪网",
+      "siteUrl": "https://news.sina.cn"
+    },
+    {
+      "id": "FL-d2544b6a25a7",
+      "date": "2026-12-25",
+      "dateISO": "Fri, 25 Dec 2026 23:22:00 GMT",
+      "ts": 1798240920000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西运城新绛化工厂爆炸后续处置推进 人员安置、房屋排查同步开展 - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mbjBkcjJRN2VWdUs3YkJ5T2xON0EtOE9vUDI2eUMxUzZhRHVSeE5MYTQzdThwU3BEeFNlZlJDUUJNY1JfOUFtcDNBSVRoWHkzWnA0SnBMQ0NaWmozM3h1NkVVSEp1bGk3amp2RFIwRlFxcm9xdHBfbm1oSXRySFk?oc=5",
+      "site": "新浪财经",
+      "siteUrl": "https://finance.sina.com.cn"
+    },
+    {
+      "id": "FL-319246292ed1",
+      "date": "2026-12-25",
+      "dateISO": "Fri, 25 Dec 2026 23:07:14 GMT",
+      "ts": 1798240034000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "塞尔维亚总统选举热门候选人赛契奇：军工厂爆炸原因未明，归咎俄罗斯为时过早 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BWkZPMldtMERCWUdmQlJjeFJVVDJUX1FoeTM5TGpkNEVZSUJJZlF6ODRySGp4MmQzYjkxZnUwQVUtQjF0XzNOUC0tRmpBNGJ0V1E?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://original.ifeng.com"
+    },
+    {
+      "id": "FL-b2b787687f69",
+      "date": "2026-12-25",
+      "dateISO": "Fri, 25 Dec 2026 22:46:58 GMT",
+      "ts": 1798238818000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "摩萨德前局长巴尔内亚专访：披露寻呼机爆炸与暗杀哈尼亚内幕 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oVF9sVzE3RGhsekR3SkE1X2ctb1RMRnZBOUNzZzdzNXQxem9KQnc1NDl2bHJtaHlOc1RmYVNaVS1VM25VZzRSdkNlSGJ3a29DTHc?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://original.ifeng.com"
+    },
+    {
       "id": "FL-331b583a197e",
       "date": "2026-12-25",
       "dateISO": "Fri, 25 Dec 2026 19:26:19 GMT",
@@ -613,18 +625,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBscldQdFdoMHZQMHUzLWsxeU02UG1DQk9ma2FBY1d0cVE1dUY4VFhPMFExRWFrSU9hSDRIcC1ZSzRVYlhHRDl4b1FSUGNNWXBRcDVlY2lMMnpIN2xVRlVqMmRXVGx4Uk1ITG5CbEEwc29CSEE?oc=5",
       "site": "新浪网",
       "siteUrl": "https://k.sina.com.cn"
-    },
-    {
-      "id": "FL-ac1e267a5cfe",
-      "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 15:20:00 GMT",
-      "ts": 1798212000000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "紐約變電站爆炸起火 濃煙衝天消防員緊急撲救 - 大紀元",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1HbU1lRlVDU3RzZFE5SmJqUkR0cE5tUkc5empNdl9SUE10SVU2QWo5N2pmX1FKakkwMm55RXpDdVh1Q25BVDZGaXk5TUh2MUN0ZGFEdmE2TG5QUkhTQWhjbW1B0gFnQVVfeXFMUFNuS3QtN2lLQzJCTkliejducUJxaGNza0w4UTVBRWVMNEtIYUlkVlpFNnlub1BsX21sNzV5V29VX3otbXdDMHo0X3k4cDFWVC02WHJNSUYtV0ZrUjZ4ZUxTU3U4RlJ2dw?oc=5",
-      "site": "大紀元",
-      "siteUrl": "https://www.epochtimes.com"
     },
     {
       "id": "FL-bc942f753f15",
@@ -639,16 +639,28 @@
       "siteUrl": "https://xnews.jin10.com"
     },
     {
-      "id": "FL-beeca9c5a0ea",
+      "id": "FL-e9d00fe85da4",
       "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 13:18:44 GMT",
-      "ts": 1798204724000,
+      "dateISO": "Fri, 25 Dec 2026 12:17:00 GMT",
+      "ts": 1798201020000,
       "scope": "intl",
       "type": "blast",
-      "title": "美媒：纽约市皇后区一变电站突发爆炸并引发大火，现场画面曝光 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOWdHa3dTSkJ5aDRmLUZhVXVKZFQ2TVkzRDlVaEhGTG9HNVA2Rm5zSXJXcGs4djFaYy1ybnhfUDRUMjZ1V3pNSGFhUUVrRWZRMlRQSldqV1ZrWkxZRy02eGE2MHVYcGdrV0tzcGVUbkZjejJrMF9tWXF6eW5MRjIxTTl5U3FsTkZR?oc=5",
+      "title": "被问塞尔维亚爆炸案是否涉俄？特朗普反问三连 - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vNW1XNlNpWVNiQjVYcXhhM0l2NEY4R0hxWTRGV0lqcm8xdGc5aEVvMlBibmVZYnR4ajhvTDU4R2VDelBMdDVreUl6a0poaF9HbHBDZGcwTl83MmRnZFgyRXJSVVBVb1FsMXFxZ3N3dXRDZ2s?oc=5",
+      "site": "观察者网",
+      "siteUrl": "https://www.guancha.cn"
+    },
+    {
+      "id": "FL-b7e51597eeb3",
+      "date": "2026-12-25",
+      "dateISO": "Fri, 25 Dec 2026 08:38:57 GMT",
+      "ts": 1798187937000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "被问塞尔维亚军工厂爆炸事故是否涉及俄罗斯，特朗普发出“反问三连” - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iLWtSZGRjY1BBZ2trNzI0T0tVaFpvYy0yNHRHNy04ZHhjMlpybmNBZ296cG5iTUZObmdJenBOdGR5Y3F3cHpHSTFFY3pGelZoaDM4Rm1B?oc=5",
       "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
+      "siteUrl": "https://www.sohu.com"
     },
     {
       "id": "FL-3cee3115dd07",
@@ -661,18 +673,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHYXhQX0xnbmZaYW9DWl9PYUtMSEtJR05qTHZnYkVtWDRQc05ldk9aUE9fWDFINkgwcjQ3NmRRUVF0LWZENkZLNS1sdXdKbjB6UkZUQ19HQ2dleHdyVm9kUWV6elk4NzZKdXZlbnRYZUtGRTRLTFE?oc=5",
       "site": "中国新闻网",
       "siteUrl": "https://www.chinanews.com.cn"
-    },
-    {
-      "id": "FL-3623dc26f56b",
-      "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 07:19:58 GMT",
-      "ts": 1798183198000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "从寻呼机爆炸到暗杀哈尼亚，摩萨德前局长大曝行动内幕 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oVF9sVzE3RGhsekR3SkE1X2ctb1RMRnZBOUNzZzdzNXQxem9KQnc1NDl2bHJtaHlOc1RmYVNaVS1VM25VZzRSdkNlSGJ3a29DTHc?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://original.ifeng.com"
     },
     {
       "id": "FL-0f869f7aa293",
