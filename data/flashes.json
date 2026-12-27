@@ -1,7 +1,31 @@
 {
-  "updated": "2026-12-27T19:58:59.677Z",
+  "updated": "2026-12-27T23:27:17.231Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
+    {
+      "id": "FL-4d318a7a6a45",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 23:40:08 GMT",
+      "ts": 1798069208000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西新绛一化工厂发生爆炸 造成5人失联、1人轻伤 - 中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wc1dwRkV6cllzQzVLOFdVYi1hbkZraGV4UjQ0U2U4amhHekd3OVRlaTZGUTdWNzJ4SXhPMzhEYjRxdjBjYUdmbG1HVm03Z3JVMDVqTUFkY1VSYzFDcFd5aVZWSTc3aklxclBfREJDSmJNRldTSkM0Uk42bms?oc=5",
+      "site": "中国日报网",
+      "siteUrl": "https://cn.chinadaily.com.cn"
+    },
+    {
+      "id": "FL-40ac173fd66e",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 23:30:00 GMT",
+      "ts": 1798068600000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西新绛一化工厂爆炸，造成5人失联 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9FMzZiUjFwWndIZGNQakNsSFIwdklDMVFDMEVMZUpKSTBGOUxRdk5TWFpHNHpmSWtVelh2Nkw5NUt1cU9qeTBfYzcwVVRidkVVWGJWNzcyVWxOYnlJbDlxRw?oc=5",
+      "site": "ThePaper.cn",
+      "siteUrl": "https://www.thepaper.cn"
+    },
     {
       "id": "FL-fac0b2442785",
       "date": "2026-12-23",
@@ -13,6 +37,18 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nVWk5Y2xtZnFYdGU1VU5zVGcyV0RhQmoyODdDemVINzdWazJ5bEhHNnJtOUtqeFZZY2UxWWxRWWE5WnlUaE14ajlqenlVWHZxLWdlemtnanFhaXFQTS15QTJBSUlBUHFTeXFxcDNXV2VUZkROX0J1MA?oc=5",
       "site": "央视网",
       "siteUrl": "https://news.cctv.com"
+    },
+    {
+      "id": "FL-ae7a6363a66e",
+      "date": "2026-12-23",
+      "dateISO": "Wed, 23 Dec 2026 23:14:00 GMT",
+      "ts": 1798067640000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "山西新绛一化工厂爆炸，造成5人失联、1人轻伤 - 上观",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16UzVzQklxeHdSY3U2ejBJWlBNMzMzNTFJOERBUFVqWHBSRjdiLXJleXVPWk9Pd1ZWN19nQURHbmFQb2wyNlNTcjhsdGhNWWlhRE5aUGVpWER1QQ?oc=5",
+      "site": "上观",
+      "siteUrl": "https://www.jfdaily.com"
     },
     {
       "id": "FL-2aef8ee98944",
@@ -63,6 +99,18 @@
       "siteUrl": "https://paper.people.com.cn"
     },
     {
+      "id": "FL-c13803f0a222",
+      "date": "2026-12-16",
+      "dateISO": "Wed, 16 Dec 2026 10:43:42 GMT",
+      "ts": 1797417822000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 中华人民共和国国务院新闻办公室",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VRHR4eFpYdjF0X09BZTRYNTRlY1ctc0ZEOVBVVDFweWFXSVM5aHhVY21UbU11cTN5NmV6X3JxQVlhVUJkT3BKMTd3OVhYdkdxZGpCa3hNVjJjRFlYakdoODlQMHlJMWtwc0xSakF3?oc=5",
+      "site": "中华人民共和国国务院新闻办公室",
+      "siteUrl": "http://www.scio.gov.cn"
+    },
+    {
       "id": "FL-ff05760b2238",
       "date": "2026-12-16",
       "dateISO": "Wed, 16 Dec 2026 10:38:53 GMT",
@@ -73,6 +121,18 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5dzU3TFNoSGgwandnUGZmX3JNbXVnVEZpei1FVGY0UGMyUktIcENiX19YZlRENi1WWnhmNVVjaTBRT1VoT3JNQlFfU2hlNFo2VGFwS29EdnhRXzVYblJiR0N1ZVhaRUw3cHBtWlhnVWRtN01iVmoxV1Jn?oc=5",
       "site": "国务院港澳事务办公室",
       "siteUrl": "https://www.hmo.gov.cn"
+    },
+    {
+      "id": "FL-ac4ac6e221c2",
+      "date": "2026-12-16",
+      "dateISO": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "ts": 1797408000000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 中国文明网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xejhNNWZQeTdIREV0cUFrZ1hnSGVDLUppUWV1Y0xlS003dGg3YzI1YnNKZDN0eWJMdXlCZEpINlFqNm9RaENKM1llS0VZSVhnc3d0QVhwVmkwVDBxbnVXVmdVOEUtVHlydElMSGhXaFNObUpYcmtfV3FR?oc=5",
+      "site": "中国文明网",
+      "siteUrl": "http://www.wenming.cn"
     },
     {
       "id": "FL-46a54dd00f42",
@@ -97,18 +157,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWEZzNkJ4QjRXSlVDYnltcVU3UWNybEVIa05HNTEtZEQ0dFRZNTJmRUFxdWZjdkw1WjE4SkxoOHVWUDdXbnozaUdjYWpRMDJsN09yUjFHbTRtbk5HNVdqUFRhbDNZc3lzUGhKcHY2ckM2cnI1QmR3b01JTVdfaEFzaTZxRHRMRFNjNW5MM0ZRcDUyeVpmbWNONUtyODAzNFE1SWdicUpVWHNYSERjbWc?oc=5",
       "site": "北京日报",
       "siteUrl": "https://mobile.bjd.com.cn"
-    },
-    {
-      "id": "FL-14721a98d64c",
-      "date": "2026-12-22",
-      "dateISO": "Tue, 22 Dec 2026 12:26:13 GMT",
-      "ts": 1797942373000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "湖南长沙浏阳市华盛烟花制造燃放有限公司“5·4”特别重大爆炸事故调查报告公布 - 央视网",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5qMEU3SWo5c0hTLUVHMDZCN0d0YlpWdUJhWXk1dkNMYy13c0Q1Uk1YQzlZclBEWUNYamV3SXVCMVR3NHUyTm4tc0JYRWtBaXlmRDhpalJEeW1xbFBJWUJnYnhiWUtYT29yaURaR1FmSkkwUkloamhUZg?oc=5",
-      "site": "央视网",
-      "siteUrl": "https://news.cctv.com"
     },
     {
       "id": "FL-93f5bd7bb4af",
@@ -207,16 +255,16 @@
       "siteUrl": "https://world.people.com.cn"
     },
     {
-      "id": "FL-3d351988ee44",
+      "id": "FL-b540e8b686dd",
       "date": "2026-12-27",
-      "dateISO": "Sun, 27 Dec 2026 16:05:00 GMT",
-      "ts": 1798387500000,
+      "dateISO": "Sun, 27 Dec 2026 14:23:59 GMT",
+      "ts": 1798381439000,
       "scope": "intl",
       "type": "blast",
-      "title": "全市紧急停电！基辅再次传出爆炸声 - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1RCR29CelNGSzZlbHlmMHBwNjJFeHRqdjNwb3EwdHdZNVBfMUo0Y2dXNFAzQW9Dcy1hNUFEblk1UjQ3c2ZrZTdDNEJ5cXBDeDFMN1hZMzFkbHpQNEdBVXV2M29RY2JER2R4SWdmTDM3UFJyUzlwVDV1VjFGdDNKcmhhVmZreVNu?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
+      "title": "乌克兰首都基辅再次传出爆炸声 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDQlhXOGVyN2ZBLS1feXZETktLTDR5cXVtYTE1ekVudklqV1JqVXFwOVhLZzBtek5FWWNUbVRHNU9RbjRuTUNoQ2J0WQ?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://wap.cj.sina.cn"
     },
     {
       "id": "FL-5682433af70c",
@@ -265,18 +313,6 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNC1kXzk4TUNkeTJRXzVMdW01djkxWXNLQmlNQ2xWYzc3ZGg0TjBGS0FQcXNRWm00NWh3UklCWTI2LWFRNF9aYVFfMXIwSEs2R2FJMnB6UGpITk12RTZybmJyVktGd2FpQjlsWUhwcHkxUGpfTzJCbVplLWs1WEtoaHJjM0M?oc=5",
       "site": "新浪财经",
       "siteUrl": "https://finance.sina.com.cn"
-    },
-    {
-      "id": "FL-93abacb3b98d",
-      "date": "2026-12-27",
-      "dateISO": "Sun, 27 Dec 2026 11:28:12 GMT",
-      "ts": 1798370892000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "乌克兰首都基辅再次传出爆炸声 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUaFRxS3BZRTVCcnhCWEU2MzhpcExzdXhmOFZIRGp0dmh3MWE5UjRRaUlfWThEcUV6TEZiUmp0NjR2OEU2Yk5ROUw5eVhJdWhnb2dDRDdaXzdtdmlaMTc1YjlNUWRnTmhTZ2JmTGJCcGpPdw?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://xinwen.bjd.com.cn"
     },
     {
       "id": "FL-57a14b62386f",
@@ -411,6 +447,18 @@
       "siteUrl": "https://china.cnr.cn"
     },
     {
+      "id": "FL-e66ae09725f7",
+      "date": "2026-12-12",
+      "dateISO": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "ts": 1797062400000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "现场直击丨塞尔维亚军工厂爆炸事故救援进行中 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9la0NITWUtR0l0cVpQM1d6UGRyWWRPeDkyUTBLa1R4WWdRZTI3cExocjdGRGlEUmE4VHU3ZlhLVzhhOWxWRkZiV2RwTzBKQWthVGpXMXVVMnRnLW1zUzUyRG1VUEs2WEpKRHFXeV9nZ3kyM2xwdGswRy1Vb0JrajA?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
+    },
+    {
       "id": "FL-c93e68fd54f7",
       "date": "2026-12-12",
       "dateISO": "Sat, 12 Dec 2026 08:00:00 GMT",
@@ -459,18 +507,6 @@
       "siteUrl": "https://app.xinhuanet.com"
     },
     {
-      "id": "FL-13a50cbc1b76",
-      "date": "2026-12-21",
-      "dateISO": "Mon, 21 Dec 2026 13:46:34 GMT",
-      "ts": 1797860794000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "塞尔维亚军工厂爆炸事故遇难人数升至17人 - 北京日报",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTVY5U1drMm82cGlOX2NTVUhsQkR5Y3BvUGNxeUhZeEh1VUpRTngyaWh0MzJmc3FpQlNFcXZJSkkza3JGUUJUQkhqdmY4V1RGSUVBYlhyVVJYRjlXSF9mbUFIcnZwa1I5blMteGhkeVBESDdlUmNGeFpkV3ItYzk2Sw?oc=5",
-      "site": "北京日报",
-      "siteUrl": "https://mobile.bjd.com.cn"
-    },
-    {
       "id": "FL-6219c5a90f8f",
       "date": "2026-10-19",
       "dateISO": "Mon, 19 Oct 2026 07:00:00 GMT",
@@ -505,18 +541,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vNW1XNlNpWVNiQjVYcXhhM0l2NEY4R0hxWTRGV0lqcm8xdGc5aEVvMlBibmVZYnR4ajhvTDU4R2VDelBMdDVreUl6a0poaF9HbHBDZGcwTl83MmRnZFgyRXJSVVBVb1FsMXFxZ3N3dXRDZ2s?oc=5",
       "site": "观察者网",
       "siteUrl": "https://www.guancha.cn"
-    },
-    {
-      "id": "FL-6582e7d67a13",
-      "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 08:40:38 GMT",
-      "ts": 1798188038000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛化工厂爆炸细节 5人失联居民受影响 - 中华网",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IaHpmMjNmemtVUHh0SGxGdlB5N2k0ajJlRE50T21JT09fRl9SZXF0RFh0N1g2M2tLRGhrdGNnYXZHVkJka3hlaVh4N2lLV0Y0cmhVbm9XUXhWamNYOUJDY3FJNVpaWFdzaDljNm5NZ24?oc=5",
-      "site": "中华网",
-      "siteUrl": "https://news.china.com"
     },
     {
       "id": "FL-0f90a9e0df01",
@@ -555,16 +579,16 @@
       "siteUrl": "https://world.people.com.cn"
     },
     {
-      "id": "FL-b7e55d48d00a",
+      "id": "FL-3ef9dba9c017",
       "date": "2026-12-18",
-      "dateISO": "Fri, 18 Dec 2026 15:55:45 GMT",
-      "ts": 1797609345000,
+      "dateISO": "Fri, 18 Dec 2026 15:52:46 GMT",
+      "ts": 1797609166000,
       "scope": "intl",
       "type": "blast",
-      "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人 - 央广网",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzWXJxNWJSMS1qdDNzQzF0RzBWM0lhVlVLenM3SVNRaS04X2NlOE10eUttb1VaZk1LNkhUdkRmREVTdzNobUgtSnU5QUdRdXc5QTItamZnV3FaRzhadm9mbDlSQmVDQWNq?oc=5",
-      "site": "央广网",
-      "siteUrl": "https://news.cnr.cn"
+      "title": "塞尔维亚军工厂爆炸事故遇难人数上升至16人 - 北京日报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNWp4Q2JJU2ZnQnR5OXhHZGJkVjE0LWktYWdFUEJOTF9kZk5JdnBXckpEVTJqN3RrenhsdUxXcW84c2hhRktEVEdqZFNsTTdrNHhHUEJOTWlwbU5IWTgzUnhTR3JqY2otamt2c3BNN1dVSi0wbFk2bXJkcmR4T1dNOQ?oc=5",
+      "site": "北京日报",
+      "siteUrl": "https://mobile.bjd.com.cn"
     },
     {
       "id": "FL-511db330d3fe",
