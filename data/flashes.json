@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:47:01.339Z",
+  "updated": "2026-12-29T19:12:22.337Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -39,40 +39,64 @@
       "siteUrl": "https://paper.people.com.cn"
     },
     {
-      "id": "FL-ff05760b2238",
+      "id": "FL-ac4ac6e221c2",
       "date": "2026-12-16",
-      "dateISO": "Wed, 16 Dec 2026 10:38:53 GMT",
-      "ts": 1797417533000,
+      "dateISO": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "ts": 1797408000000,
       "scope": "intl",
       "type": "blast",
-      "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 国务院港澳事务办公室",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5dzU3TFNoSGgwandnUGZmX3JNbXVnVEZpei1FVGY0UGMyUktIcENiX19YZlRENi1WWnhmNVVjaTBRT1VoT3JNQlFfU2hlNFo2VGFwS29EdnhRXzVYblJiR0N1ZVhaRUw3cHBtWlhnVWRtN01iVmoxV1Jn?oc=5",
-      "site": "国务院港澳事务办公室",
-      "siteUrl": "https://www.hmo.gov.cn"
+      "title": "习近平就塞尔维亚军工厂爆炸事故向塞尔维亚代总统丘皮奇致慰问电 - 中国文明网",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xejhNNWZQeTdIREV0cUFrZ1hnSGVDLUppUWV1Y0xlS003dGg3YzI1YnNKZDN0eWJMdXlCZEpINlFqNm9RaENKM1llS0VZSVhnc3d0QVhwVmkwVDBxbnVXVmdVOEUtVHlydElMSGhXaFNObUpYcmtfV3FR?oc=5",
+      "site": "中国文明网",
+      "siteUrl": "http://www.wenming.cn"
     },
     {
-      "id": "FL-20a50e4c284a",
+      "id": "FL-3cbcbe3a3fca",
       "date": "2026-12-29",
-      "dateISO": "Tue, 29 Dec 2026 11:05:51 GMT",
-      "ts": 1798542351000,
+      "dateISO": "Tue, 29 Dec 2026 18:25:53 GMT",
+      "ts": 1798568753000,
       "scope": "dom",
       "type": "blast",
-      "title": "莱纳德为了“科学”，牺牲太大了 生活大爆炸｜美剧｜喜剧 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QREo3eTF6cHJZbHhGWVJOeHNlNF8xeUN0VXZaVU9aSTNaSUxqQ2o4MEdDX1VjcjU3a1JjRjY3RlhFTzZNbzhSLXdrdDBmSjMyUU5vaWFaSy1jRjQ1UnNRMUYyVTBkY0FSSjI5cGkxa2ZBNFk?oc=5",
+      "title": "爆炸 - 虎扑",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBVFZDS0xGVHFHY1RoZDBVb25RSkltU09NdlVJUmJFRGhvOE5lN1hxckgyTVdBMm41MWoyYXg0eGlCaDFFemxkd1luMA?oc=5",
+      "site": "虎扑",
+      "siteUrl": "https://bbs.hupu.com"
+    },
+    {
+      "id": "FL-39d70c815266",
+      "date": "2026-12-29",
+      "dateISO": "Tue, 29 Dec 2026 15:16:00 GMT",
+      "ts": 1798557360000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "第九军区工兵部队开展战后遗留爆炸物清理销毁工作 - cn.qdnd.vn",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYm9EbkNOdmJYcmEyYUx4bUxaU25UV1J5dW52VDJlVXZjNE82REItLTBuNlN0TE42YWZIdkU3ZDFkRDFIcm5WQnA0c2VhOTROelc5Yk8yLU0wc053Z3doT2tESnRqUUJ3emRHZU9ETG9SeV9xbDZ5b3BxSG85X1RxZzNoSUJHYWNKUmhRMmZqMzRtLVMyaHVEWlZmVU45NE5wUXBtVW0zdUp0eWNBclh2aUZwMlhwWFlfMGo0WkwzanQ0eWZwc3c?oc=5",
+      "site": "cn.qdnd.vn",
+      "siteUrl": "https://cn.qdnd.vn"
+    },
+    {
+      "id": "FL-7b7fd0ccb196",
+      "date": "2026-12-29",
+      "dateISO": "Tue, 29 Dec 2026 14:02:00 GMT",
+      "ts": 1798552920000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "女子穿珊瑚绒睡衣做饭遇煤气爆炸，全身70%被烧伤，靠纯棉衣物保住剩下30%皮肤，医生提醒：化纤面料熔点低，遇火会粘上皮肤 - 新浪军事",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9EdnU3VXROVjNRQVNKTDdXc3h0NmRGSzVJa2lqN1lDWkpPaTRIUWZjNkhuX2l4dnJNUlFjMXdreUdtSGZzNm55cGVCSXpqWVVFRmtFQVBZeWJzTlBvVV81bi1NbEpqd0VrZVdVcUoxb3prbzA?oc=5",
+      "site": "新浪军事",
+      "siteUrl": "https://mil.news.sina.com.cn"
+    },
+    {
+      "id": "FL-cec6e2921313",
+      "date": "2026-12-29",
+      "dateISO": "Tue, 29 Dec 2026 13:32:10 GMT",
+      "ts": 1798551130000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "博主忆煤气爆炸全身70%烧伤，穿珊瑚绒睡衣做饭险丧命 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jellyVDV3YXU3a2ZrNVBLNW9ST1ZvUnZxQndHY3ZsSXBYQ1UzWFltRWtLbkdiZ1NfSTEwMHJpckJCYV9hYTdCd1M5elJ0QlN0UDljUERBRE56RXNGZVlQM3NmZGk0ZUFUQ0tOUHNpS1M?oc=5",
       "site": "新浪网",
-      "siteUrl": "https://k.sina.com.cn"
-    },
-    {
-      "id": "FL-922ae72bf4d2",
-      "date": "2026-12-29",
-      "dateISO": "Tue, 29 Dec 2026 10:54:00 GMT",
-      "ts": 1798541640000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "“浙江宁波地铁发生爆炸”系谣言（2026·12·29） - 搜狐网",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTFvcXNUWkRyZE9QUDdvUWs2Z2IwNUIxWjVmZ0NPR0JQRVBneXVJcThVWWhqN1hiLWVnUXQ5WkNVSDNxeEZCa0NmUzlRMXNuSFBES2RPZUpManlRMkRuR0o1NGQzWnBpU3FLOXE3Z0cyOVBEY1JLcE9YeVNGa1laRWRYTmtHOEFN?oc=5",
-      "site": "搜狐网",
-      "siteUrl": "https://m.sohu.com"
+      "siteUrl": "http://k.sina.com.cn"
     },
     {
       "id": "FL-3519873905a4",
@@ -123,16 +147,16 @@
       "siteUrl": "https://focus.scol.com.cn"
     },
     {
-      "id": "FL-f8c5b330be6d",
+      "id": "FL-2c22d2d7f944",
       "date": "2026-12-29",
-      "dateISO": "Tue, 29 Dec 2026 07:45:00 GMT",
-      "ts": 1798530300000,
+      "dateISO": "Tue, 29 Dec 2026 07:20:31 GMT",
+      "ts": 1798528831000,
       "scope": "dom",
       "type": "blast",
-      "title": "女子穿这种睡衣下厨遇煤气爆炸，全身70%烧伤！医生：这种流淌火更会粘皮肤 - 上观",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhX3djOWpIUmZteXdLUTJ2UEdWcEN1WXlSMFhENFB5aVlpdTc5emZJN2R6aGdOcjhVU2NFeGI3MXMxX0tsT0NOSlpDOUc5aTFUSjIxRkgxQV9fZw?oc=5",
-      "site": "上观",
-      "siteUrl": "https://www.jfdaily.com"
+      "title": "女子穿珊瑚绒睡衣做饭遇煤气爆炸，全身70%被烧伤，靠纯棉衣物保住剩下30%皮肤，医生提醒：化纤面料熔点低，遇火会粘上皮肤 - 凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fcFpybW5JMkZ3Ml9sT1RTTERlbXVBcmdIU3I2NWlHV3RKZXlVbWRzRVNHUlVoaFNkUUIzR2RieWJHZlFqcXJKOHB6LS0?oc=5",
+      "site": "凤凰网",
+      "siteUrl": "https://feng.ifeng.com"
     },
     {
       "id": "FL-e4bf4bf8f65c",
@@ -145,6 +169,18 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2bTRwWV9OcUthZ2xsSnctNmZIVklpUGZvSTNTUEhIX0JwWHpkbWQxSjhmY1ZQYXl6cVBVWGF0a01LZmlSbjZuVDR4MEpyV3FJblIxVG5iMUlZRm5CQ1JqSDhMVklMMXhLUEVB?oc=5",
       "site": "中国网新闻中心",
       "siteUrl": "http://news.china.com.cn"
+    },
+    {
+      "id": "FL-20a50e4c284a",
+      "date": "2026-12-29",
+      "dateISO": "Tue, 29 Dec 2026 06:07:00 GMT",
+      "ts": 1798524420000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "莱纳德为了“科学”，牺牲太大了 生活大爆炸｜美剧｜喜剧 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSMjFYVnN5YmF0VHRuYmkycy1JUnlsZmdLVnloNTdRZzc2dzRVR1ZfTVlYTk1zMTFvMnFCb2x0YUg5YTRDTDl1aFFUSzhwaFRKQjJiZ0k2ZlBCeHBKMWh3YVJ4RUJmbFpEREhmT3pWbWFfdjg?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://k.sina.com.cn"
     },
     {
       "id": "FL-db80655ccf5c",
@@ -169,30 +205,6 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRnR4U05iRFpRMGFSWFp4Q2FqMGR3ZFdVbHdOR0RDNm9zVGxaNjdjdDhBQWMzMkp0U2VhdjVJT3ZKWVBKMElySlRtWTBadlNhOGxYSVhmUTlQTDVIT3o5bmUzVXZ4UmF6TXdJY0gwREVRR0RGOUN0V0NBN3ZxUEk4Yg?oc=5",
       "site": "北京日报",
       "siteUrl": "https://mobile.bjd.com.cn"
-    },
-    {
-      "id": "FL-f4805eb4c76d",
-      "date": "2026-12-29",
-      "dateISO": "Tue, 29 Dec 2026 04:42:48 GMT",
-      "ts": 1798519368000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "#银河护卫队# 经过大爆炸，宇宙随即产生，变成六颗宝石 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40NUFOZEhzMThtUEhRTWx4clRKRl9HVkJJeTg2SVo3d2owZXBfdEF4VUdyWmtocldWcWhDYTluNDE4T19STnV1ZHVaMDQ3THFlcDJfckxZYlZYaFNZcjl1VWZfRm5PYndFT2V2MTh3U0hZODQ?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://k.sina.com.cn"
-    },
-    {
-      "id": "FL-b16cdc4a0434",
-      "date": "2026-12-29",
-      "dateISO": "Tue, 29 Dec 2026 03:23:55 GMT",
-      "ts": 1798514635000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "女子做饭时遭遇煤气爆炸，睡衣一下子就烧没了，全身70%烧伤！这种毛绒绒的睡衣，很多人都爱穿… - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yQlkxYW8ycWIyNGhRdU4tNHA2WDAtX1I5bXFLU3p4c2daMGJ6cUgzY2ZYZFZiM3JHYVpaeHZyM01kbTIzTkxkZHpEYms?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://feng.ifeng.com"
     },
     {
       "id": "FL-ce1d572a969a",
@@ -233,8 +245,8 @@
     {
       "id": "FL-9cd2e8e20bab",
       "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 03:23:38 GMT",
-      "ts": 1798082618000,
+      "dateISO": "Thu, 24 Dec 2026 03:23:00 GMT",
+      "ts": 1798082580000,
       "scope": "dom",
       "type": "blast",
       "title": "【视频】山西化工厂爆炸事故 老板等三人被警方控制 - 联合早报",
@@ -303,6 +315,18 @@
       "siteUrl": "https://news.un.org"
     },
     {
+      "id": "FL-645a2dce4c3d",
+      "date": "2026-11-28",
+      "dateISO": "Sat, 28 Nov 2026 08:00:00 GMT",
+      "ts": 1795852800000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "阿富汗库纳尔省一中学发生爆炸致人员伤亡 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNWU94UlZ4N1dTS0lxb3RHdFhmLWtESF9kLUZFcFM5NGtldExtcUs1NVFURVQtVWNiRXlleXBqWm5oci1lNUh3VjRRUjVLdy16akFpcThYdTlDU0wyamN0TjY2QTVoOFBTTEZhQjBFWGVldXBCWm1oLU5UWW5MNWM?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
+    },
+    {
       "id": "FL-5e735aebc1c3",
       "date": "2026-09-26",
       "dateISO": "Sat, 26 Sep 2026 07:00:00 GMT",
@@ -325,6 +349,18 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WUUo5enN1aTlXM2phcmpOVHpvQWZvd3ptUUdidUlUWDRXUUlRTklPQVM3ZVFrSXA1bElKU3MxV3l1Y3NRRThFYm1PNVRtS2k2N1BuakJYS0ZmeFp1Y0NLdA?oc=5",
       "site": "财新",
       "siteUrl": "https://photos.caixin.com"
+    },
+    {
+      "id": "FL-e79fa3b1a28f",
+      "date": "2026-12-26",
+      "dateISO": "Sat, 26 Dec 2026 04:15:40 GMT",
+      "ts": 1798258540000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "化工厂爆炸致5人失联，山西省、运城市领导连夜赶赴现场 - 京报网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fMFNIcktsR0IyVzl1QzBKM0JQekJkUlE2dUU0SzdBNjdRRWQtVkVTQkxoV0ZoRFZvMFB2Ukt1UWZ1UzhRS3pqWlBtS0dXWDRDNVd3a3hpZ29OcEktM2c?oc=5",
+      "site": "京报网",
+      "siteUrl": "https://news.bjd.com.cn"
     },
     {
       "id": "FL-2b05d79992da",
@@ -459,30 +495,6 @@
       "siteUrl": "https://www.guancha.cn"
     },
     {
-      "id": "FL-6bc081922704",
-      "date": "2026-12-28",
-      "dateISO": "Mon, 28 Dec 2026 09:32:00 GMT",
-      "ts": 1798450320000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "宁波地铁发生爆炸？官方辟谣 - 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1weXdVYUZzOFJEVEc1ZVV0OGI2WkR3TE5pMDdNNFkwY201MEZtUklHXzlSQ1JVT2dkMDZTYVpiRmNVZ0dLVWYxakVpbWNYWjFNMkU3ekx2aWlBcE1Oa1A5bEZpV04?oc=5",
-      "site": "新京报",
-      "siteUrl": "https://www.bjnews.com.cn"
-    },
-    {
-      "id": "FL-e8d506b23ebd",
-      "date": "2026-12-28",
-      "dateISO": "Mon, 28 Dec 2026 07:42:46 GMT",
-      "ts": 1798443766000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "新华社快讯：新华社记者在哈瓦那听到爆炸声 - 新华网客户端",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN0pDS3Z6YUN0a012VXRxVDN4Z2o3b1doakVWNlNVcXJIdVVCTzQtWnZTeVNhN19idGpjU3V4cXQ1RFl5UFNiX1NjX0hZbGpFcVY0cjczNWdrV0FYVzVxMzF5R2E0M2lqcUJaYlZQV3NTT0MtNzUwMDhJZi1pLWQtSmZDdEx2QXhWeTF2NDN1Szk1YWhNSFVPT2xB?oc=5",
-      "site": "新华网客户端",
-      "siteUrl": "https://app.xinhuanet.com"
-    },
-    {
       "id": "FL-b92821369dd3",
       "date": "2026-12-28",
       "dateISO": "Mon, 28 Dec 2026 07:36:54 GMT",
@@ -507,18 +519,6 @@
       "siteUrl": "https://www.inewsweek.cn"
     },
     {
-      "id": "FL-a131702f7b5f",
-      "date": "2026-12-28",
-      "dateISO": "Mon, 28 Dec 2026 05:56:00 GMT",
-      "ts": 1798437360000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "山西新绛一化工厂爆炸造成5名工人失联、1名工人轻伤，随时可能发生二次爆炸，风险较大 - 中青在线",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82aC1zTmJKMWZFOUZWQnBXUXlaTHdVNTZPSUVwaTlnbUJzRklnZ3liS1M1cDAzM0dzaVo2QXRWZ3pwOTh2Wl9pUHZUXzJTUDNuSEpBWkdiX1M3ZHlqMzdKRnk5Q1NhU0tYcXN1YU02clhvZWxoT0MtakhkMA?oc=5",
-      "site": "中青在线",
-      "siteUrl": "http://m.cyol.com"
-    },
-    {
       "id": "FL-3937d55fe861",
       "date": "2026-12-28",
       "dateISO": "Mon, 28 Dec 2026 05:30:42 GMT",
@@ -541,6 +541,18 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDdod0pOeThIY2VEV291MUpEazRPZ2tvVDJMRk1NSl91ZVNOUEs3NS1DNXg1T3RXOVFWMmt5ZTBiWG9HYjlWQkp2U1FDaU9XVmtLR1RlblNBcjR5ZTRnZ3pzV1Noa1JVeDlIblB0NHJtRXNOcHU3MTdtNXZBUHRWeGt2aFo0cGRjdlpLbUFxX1F4aDBVRWtjd293?oc=5",
       "site": "新华网客户端",
       "siteUrl": "https://app.xinhuanet.com"
+    },
+    {
+      "id": "FL-e9d00fe85da4",
+      "date": "2026-12-25",
+      "dateISO": "Fri, 25 Dec 2026 12:17:00 GMT",
+      "ts": 1798201020000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "被问塞尔维亚爆炸案是否涉俄？特朗普反问三连 - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vNW1XNlNpWVNiQjVYcXhhM0l2NEY4R0hxWTRGV0lqcm8xdGc5aEVvMlBibmVZYnR4ajhvTDU4R2VDelBMdDVreUl6a0poaF9HbHBDZGcwTl83MmRnZFgyRXJSVVBVb1FsMXFxZ3N3dXRDZ2s?oc=5",
+      "site": "观察者网",
+      "siteUrl": "https://www.guancha.cn"
     },
     {
       "id": "FL-27ad0e32d70f",
