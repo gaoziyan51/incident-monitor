@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T19:12:22.337Z",
+  "updated": "2026-12-30T00:38:33.273Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
     {
@@ -51,16 +51,28 @@
       "siteUrl": "http://www.wenming.cn"
     },
     {
-      "id": "FL-3cbcbe3a3fca",
+      "id": "FL-80d797dd3571",
       "date": "2026-12-29",
-      "dateISO": "Tue, 29 Dec 2026 18:25:53 GMT",
-      "ts": 1798568753000,
+      "dateISO": "Tue, 29 Dec 2026 23:14:00 GMT",
+      "ts": 1798586040000,
       "scope": "dom",
       "type": "blast",
-      "title": "爆炸 - 虎扑",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBVFZDS0xGVHFHY1RoZDBVb25RSkltU09NdlVJUmJFRGhvOE5lN1hxckgyTVdBMm41MWoyYXg0eGlCaDFFemxkd1luMA?oc=5",
-      "site": "虎扑",
-      "siteUrl": "https://bbs.hupu.com"
+      "title": "炼油厂附近爆炸，居民被建议远离窗户，现场情况如何|爆炸|俄乌局势|炼油厂_新浪新闻 - 新浪网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00SWJMYzRxQ2dOdUFKOFlmNnc5Q0c3VFhQZUFsekNZa3Juc01jb0FtQ2FPZmQzdHF4T09sbmdZcDVvZ1Q5dHZ0T3UwM3RmdnhERTZsa0NpUU52TFpUdW1zdWZIaw?oc=5",
+      "site": "新浪网",
+      "siteUrl": "https://www.sina.cn"
+    },
+    {
+      "id": "FL-73ce0c41569e",
+      "date": "2026-12-29",
+      "dateISO": "Tue, 29 Dec 2026 23:08:57 GMT",
+      "ts": 1798585737000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "韩国济州空难两周年，韩国政府公布调查报告：飞机复飞时遭鸟击失去电力供应，机腹着陆后冲出跑道，与设施相撞引发爆炸并起火致179人遇难 - QQ News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vVUJNaWZidHJZeWR0UHhSQXVmWG54RExhZk1WeVdUdUltZFU2Yi1BUUhmdWlKR1VUTUdxMThVbHh0c3VjaHUtc2dlak1CdktEZkNaRk1B?oc=5",
+      "site": "QQ News",
+      "siteUrl": "https://news.qq.com"
     },
     {
       "id": "FL-39d70c815266",
@@ -99,16 +111,16 @@
       "siteUrl": "http://k.sina.com.cn"
     },
     {
-      "id": "FL-3519873905a4",
+      "id": "FL-4b656bafa151",
       "date": "2026-12-29",
-      "dateISO": "Tue, 29 Dec 2026 10:11:01 GMT",
-      "ts": 1798539061000,
+      "dateISO": "Tue, 29 Dec 2026 09:30:00 GMT",
+      "ts": 1798536600000,
       "scope": "dom",
       "type": "blast",
-      "title": "德國公寓大樓睡夢中爆炸倒塌 至少1死4傷 - 新唐人電視台",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5NEE0YTV1WUNaaXcwOE5aS3dZYUFSNGdHeG82LW5nY09ITmdsU19sczVqU2dnRXBZMmJhb2tZTEVKb0JKeTkzTTdQY1d2Y1oxX2VRb2hQd1NDdHM4UXRSb9IBZkFVX3lxTFBTdmhaNmFNa3dRZWx3SmRRSlYxWlQ2MDBycWhqVXZsMEtJUFZDT0FoM2RXYWdIT0tDSDZfWXBpSnBnX3VET1BpRnF1SnFCSXR2TWdmWmFLWDlrNmEwVFV6UjhLQnhHQQ?oc=5",
-      "site": "新唐人電視台",
-      "siteUrl": "https://www.ntdtv.com"
+      "title": "电动汽车碰撞后安全要求拟提升，“60分钟不起火、不爆炸” - 新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sSDlkaW5jaldlNXMyMzhIdzctcGR6RjY2MVFuTjN3UFo0d2R1YzNUMmw1ZVptNGN0NG81Q2Y3V1RORE9rc2FUbnZnQ3otamR3eEVQN2d0R2FlZmVYcWFnYUtXd3FfM1NiMUFPQVdLQW11dHJmX2c?oc=5",
+      "site": "新浪财经",
+      "siteUrl": "https://finance.sina.com.cn"
     },
     {
       "id": "FL-0ef6375879ae",
@@ -145,30 +157,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16OEd5UTZ2ZUs4SzNqc0V4YS1ZLUdlZ1lla2Y3ZHR1d2E1cjRENVBMWmctY0hfejNDbkpOOTlaU2RfSWdITVV2X3lsYXNGbkRhRTdzZTRSdmlvMWZLcXZwbw?oc=5",
       "site": "四川在线",
       "siteUrl": "https://focus.scol.com.cn"
-    },
-    {
-      "id": "FL-2c22d2d7f944",
-      "date": "2026-12-29",
-      "dateISO": "Tue, 29 Dec 2026 07:20:31 GMT",
-      "ts": 1798528831000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "女子穿珊瑚绒睡衣做饭遇煤气爆炸，全身70%被烧伤，靠纯棉衣物保住剩下30%皮肤，医生提醒：化纤面料熔点低，遇火会粘上皮肤 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fcFpybW5JMkZ3Ml9sT1RTTERlbXVBcmdIU3I2NWlHV3RKZXlVbWRzRVNHUlVoaFNkUUIzR2RieWJHZlFqcXJKOHB6LS0?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://feng.ifeng.com"
-    },
-    {
-      "id": "FL-e4bf4bf8f65c",
-      "date": "2026-12-29",
-      "dateISO": "Tue, 29 Dec 2026 06:09:00 GMT",
-      "ts": 1798524540000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "伊朗称霍尔木兹海峡附近海域发生三艘油轮爆炸事件 - 中国网新闻中心",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2bTRwWV9OcUthZ2xsSnctNmZIVklpUGZvSTNTUEhIX0JwWHpkbWQxSjhmY1ZQYXl6cVBVWGF0a01LZmlSbjZuVDR4MEpyV3FJblIxVG5iMUlZRm5CQ1JqSDhMVklMMXhLUEVB?oc=5",
-      "site": "中国网新闻中心",
-      "siteUrl": "http://news.china.com.cn"
     },
     {
       "id": "FL-20a50e4c284a",
@@ -351,18 +339,6 @@
       "siteUrl": "https://photos.caixin.com"
     },
     {
-      "id": "FL-e79fa3b1a28f",
-      "date": "2026-12-26",
-      "dateISO": "Sat, 26 Dec 2026 04:15:40 GMT",
-      "ts": 1798258540000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "化工厂爆炸致5人失联，山西省、运城市领导连夜赶赴现场 - 京报网",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fMFNIcktsR0IyVzl1QzBKM0JQekJkUlE2dUU0SzdBNjdRRWQtVkVTQkxoV0ZoRFZvMFB2Ukt1UWZ1UzhRS3pqWlBtS0dXWDRDNVd3a3hpZ29OcEktM2c?oc=5",
-      "site": "京报网",
-      "siteUrl": "https://news.bjd.com.cn"
-    },
-    {
       "id": "FL-2b05d79992da",
       "date": "2026-12-12",
       "dateISO": "Sat, 12 Dec 2026 08:00:00 GMT",
@@ -433,18 +409,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aRmg2NDdtRWdWOFc4RzRJd2FqZDM5Z000T0tGcEhpSVRpNDFHakoyaHJXWTJrSGo0a1VIT2QwRnZUVkZ0UzhDUkMybkpjSjRYZEUxdXFlUU1mbFYtb3VDT2tHbFpKa2Yta0tIV0xla1ZiZw?oc=5",
       "site": "京报网",
       "siteUrl": "https://xinwen.bjd.com.cn"
-    },
-    {
-      "id": "FL-2fb23deece3e",
-      "date": "2026-12-28",
-      "dateISO": "Mon, 28 Dec 2026 22:00:00 GMT",
-      "ts": 1798495200000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "情报机构声称塞炸药厂爆炸是俄罗斯干的，特朗普：我咋不知道 - 凤凰网",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rOUFRUkxwTk5SeWhqSWhjdXZFMEhYamszWUNMY1ZaV3dDQWlLT09TNjBpTXl6WHRUQ211ZTIwTWJtdWlPeldCWmh6Wno?oc=5",
-      "site": "凤凰网",
-      "siteUrl": "https://news.ifeng.com"
     },
     {
       "id": "FL-a8c2e4a6f869",
@@ -541,18 +505,6 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDdod0pOeThIY2VEV291MUpEazRPZ2tvVDJMRk1NSl91ZVNOUEs3NS1DNXg1T3RXOVFWMmt5ZTBiWG9HYjlWQkp2U1FDaU9XVmtLR1RlblNBcjR5ZTRnZ3pzV1Noa1JVeDlIblB0NHJtRXNOcHU3MTdtNXZBUHRWeGt2aFo0cGRjdlpLbUFxX1F4aDBVRWtjd293?oc=5",
       "site": "新华网客户端",
       "siteUrl": "https://app.xinhuanet.com"
-    },
-    {
-      "id": "FL-e9d00fe85da4",
-      "date": "2026-12-25",
-      "dateISO": "Fri, 25 Dec 2026 12:17:00 GMT",
-      "ts": 1798201020000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "被问塞尔维亚爆炸案是否涉俄？特朗普反问三连 - 观察者网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vNW1XNlNpWVNiQjVYcXhhM0l2NEY4R0hxWTRGV0lqcm8xdGc5aEVvMlBibmVZYnR4ajhvTDU4R2VDelBMdDVreUl6a0poaF9HbHBDZGcwTl83MmRnZFgyRXJSVVBVb1FsMXFxZ3N3dXRDZ2s?oc=5",
-      "site": "观察者网",
-      "siteUrl": "https://www.guancha.cn"
     },
     {
       "id": "FL-27ad0e32d70f",
