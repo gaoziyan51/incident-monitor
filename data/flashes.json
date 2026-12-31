@@ -1,19 +1,7 @@
 {
-  "updated": "2026-12-31T16:42:38.926Z",
+  "updated": "2026-12-31T22:15:51.357Z",
   "note": "由 GitHub Actions 自动生成，请勿手工修改；修改请编辑仓库内 index.html 的 INCIDENTS 核心事件库。",
   "items": [
-    {
-      "id": "FL-076620cfa744",
-      "date": "2026-12-30",
-      "dateISO": "Wed, 30 Dec 2026 19:07:22 GMT",
-      "ts": 1798657642000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "突发：公寓大楼爆炸倒塌 已增至8死 现场曝光 - 焦点新闻",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IUUJTemdtUkVLaTd1Wnp2d19LTEQxRG43bHNmSVVsOTdBWWpleVRRY1cwVnA5WWpsdmFPNnhKUlVLZkQtNmpHbEJ5LWgxUHB3bC1oQU9ENTR1VldYbXpBMG1jeXFaUQ?oc=5",
-      "site": "焦点新闻",
-      "siteUrl": "https://news.creaders.net"
-    },
     {
       "id": "FL-be59c4effb8b",
       "date": "2026-12-30",
@@ -135,18 +123,6 @@
       "siteUrl": "https://cbgc.scol.com.cn"
     },
     {
-      "id": "FL-d2ea915f1fac",
-      "date": "2026-12-23",
-      "dateISO": "Wed, 23 Dec 2026 04:31:00 GMT",
-      "ts": 1798000260000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "[正午国防军事]塞尔维亚军工厂爆炸事故遇难人数升至20人俄称有关俄参与制造塞军工厂爆炸的指控毫无依据 - CCTV节目官网",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aLUhMYU0wN0pDRnpGOGpDNGlyQ1ZJVzI4YVFWTmx2Y0FKcXg5a3dmRVNOMVFjMzhGZzVqalZvaTFGMWFCN0FGTTNJc1Ria3dxUVFMRnp0LVFaRmlTTG5rR0lsb085enk5TU9xbFU4MWxOZEVMVnc?oc=5",
-      "site": "CCTV节目官网",
-      "siteUrl": "https://tv.cctv.com"
-    },
-    {
       "id": "FL-fe11062f6eda",
       "date": "2026-12-16",
       "dateISO": "Wed, 16 Dec 2026 22:12:27 GMT",
@@ -207,16 +183,52 @@
       "siteUrl": "https://www.news.cn"
     },
     {
+      "id": "FL-08eba4880f72",
+      "date": "2026-12-31",
+      "dateISO": "Thu, 31 Dec 2026 20:29:00 GMT",
+      "ts": 1798748940000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "Lawsuit filed over Cybertruck explosion at Trump hotel in Las Vegas - FOX5 Vegas",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOUhlUTJobGREYWplWFBYeUxteXJoTWtGeWVJcklsZllPaHpQRC1QYktOdFhORElHczdEcENVQnp2dlpPY2FFQmxhdkNQT2NLd2xQOGVqTUtmajJ1TzZqRlF0VkZwXzhKU1BjS0RlbkR0ZU5HNGJoWlZLRE1ueW9IbG8wOGdLbTdqRTlHazM3MFdOaFUxS3FScDRiWDFLVjVw?oc=5",
+      "site": "FOX5 Vegas",
+      "siteUrl": "https://www.fox5vegas.com"
+    },
+    {
+      "id": "FL-206a64f4a735",
+      "date": "2026-12-31",
+      "dateISO": "Thu, 31 Dec 2026 19:33:00 GMT",
+      "ts": 1798745580000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "Families of girls killed in Fremont explosion settle lawsuits against Horizon Biofuels - WOWT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNldWOGozcmE4LS1YWEpzamJ2Zy1xRjAyUmNUc3VIcGJqcGNUR2gtN1NaNngxZ0hESC1TbnppdkEyMnRCcndfOFhHT21HTXhhTFlvZkd4b1VmcGljMW9DRG1NalEyU3labzBFVEJjUUdWSmxEUzJwTzY5TTZMSkhDYkI3aFNMRklJMEhWQXJjMk5vclROUnEzQ0VJQ2hDeEozR1pwRnVZR2dGaUdIeDhHQ3oyYw?oc=5",
+      "site": "WOWT",
+      "siteUrl": "https://www.wowt.com"
+    },
+    {
       "id": "FL-2412d48d112b",
       "date": "2026-12-31",
-      "dateISO": "Thu, 31 Dec 2026 15:56:16 GMT",
-      "ts": 1798732576000,
+      "dateISO": "Thu, 31 Dec 2026 16:52:36 GMT",
+      "ts": 1798735956000,
       "scope": "dom",
       "type": "blast",
       "title": "沈阳深夜发生爆炸案 - 焦点新闻",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EaWREdHdxaTVwT2F3cXJfNmxjMlpITXktU2NUbE93OFVlRGV2ZHhkd1lvSDZ1WVY4aE12aS1RLVVjYkhwWTB1akZOT3pZZGdPZzFvS2tiSmN5bV9CVTJxR3FUWjZfZw?oc=5",
       "site": "焦点新闻",
       "siteUrl": "https://news.creaders.net"
+    },
+    {
+      "id": "FL-e0f44e1c0c36",
+      "date": "2026-12-31",
+      "dateISO": "Thu, 31 Dec 2026 16:25:00 GMT",
+      "ts": 1798734300000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "吉林辽源公布一起瞒报事故调查报告：厂长带病上岗突然倒下碰撞压力表引发管道爆炸，致2人死亡 - ThePaper.cn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Oa0p4TC1KaTNoajMwa3FLSDMyQjZaR3kxaUJNbEFXSC1XWjBSMkRHbG03dHFmSDh3V2cwSWdzaEc0ZHpic0E2Z29tXzNjTm56R3BKaGNCZnZNMjJFWE4xVQ?oc=5",
+      "site": "ThePaper.cn",
+      "siteUrl": "https://www.thepaper.cn"
     },
     {
       "id": "FL-410fc6513db0",
@@ -241,6 +253,18 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41Mk5iTHd4TV9HSGZrVk1jUlF2NkpIazM2LTBERUhqdkNHOTFKMG9YQkJBV2d4VmVzSmtFOVgtVFRpQ0QwdXNESmxyWmtuRXV2c1Y0TzN5eW9EVmlRWE9MM0dCTVRmMzAyWlpBWXZta1hRYVk?oc=5",
       "site": "新浪网",
       "siteUrl": "https://k.sina.com.cn"
+    },
+    {
+      "id": "FL-26ce5e6d7dfa",
+      "date": "2026-12-31",
+      "dateISO": "Thu, 31 Dec 2026 15:20:28 GMT",
+      "ts": 1798730428000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "印度东北部煤矿爆炸事故已造成13人死亡 - 北京日报",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQd1lMd1l0TkNsRXo5Z0tPcU1OSW51NWtvd0ZqdVBuZXBpemNacFNINEEzV3I0S1JlWTEwalI3eEJlNnBGUzFaRUFQUDM2MVQyRklkeVVwMTBBNm8zRF8yYk5OWFMyTHoxQVNQMWpSbWJvYS01X191Wkt0cC00Q1YyRQ?oc=5",
+      "site": "北京日报",
+      "siteUrl": "https://mobile.bjd.com.cn"
     },
     {
       "id": "FL-f11540c2e12c",
@@ -363,18 +387,6 @@
       "siteUrl": "https://k.sina.com.cn"
     },
     {
-      "id": "FL-85dc1c4d576d",
-      "date": "2026-12-31",
-      "dateISO": "Thu, 31 Dec 2026 02:55:47 GMT",
-      "ts": 1798685747000,
-      "scope": "intl",
-      "type": "blast",
-      "title": "基辅一办公楼发生爆炸 警方正在调查具体情况 - 中华军事",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9VOHBMSlhZeVNpdjdIMmZhdEdJcFNFUU1IUmFPSzZCM3lyQThmNFlPeGxZM2ZSUkh0cGVpQVRTMXliOWFSbWEydlo3cmZPdTYzbXlIRVJmQW5tbDNSa2o4akdpanF3eW4xck5tRVA3dTg?oc=5",
-      "site": "中华军事",
-      "siteUrl": "https://military.china.com"
-    },
-    {
       "id": "FL-bfc4cb45fb27",
       "date": "2026-12-31",
       "dateISO": "Thu, 31 Dec 2026 02:10:40 GMT",
@@ -387,28 +399,16 @@
       "siteUrl": "https://k.sina.com.cn"
     },
     {
-      "id": "FL-1375fce41385",
-      "date": "2026-12-31",
-      "dateISO": "Thu, 31 Dec 2026 01:12:28 GMT",
-      "ts": 1798679548000,
-      "scope": "dom",
+      "id": "FL-c6461128ad2c",
+      "date": "2026-11-26",
+      "dateISO": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "ts": 1795680000000,
+      "scope": "intl",
       "type": "blast",
-      "title": "生活大爆炸 物理学家在漂亮女孩面前比公式深奥 - 新浪网",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYbjgxNzZ3UUFQaDVhS3owVVlySGVuVGNtSUlPd3ZQZmViUEwtUFJZYjhKS2ZQRVRNVDB6S0JNd1Z0MXMxcUNxNXJ6OXM2OXQ5NDBnRFdfVVZwTnRyMGhJYXVWSzBnQlY3eUx6czNZaFpPQTg?oc=5",
-      "site": "新浪网",
-      "siteUrl": "https://k.sina.com.cn"
-    },
-    {
-      "id": "FL-9cd2e8e20bab",
-      "date": "2026-12-24",
-      "dateISO": "Thu, 24 Dec 2026 03:23:00 GMT",
-      "ts": 1798082580000,
-      "scope": "dom",
-      "type": "blast",
-      "title": "【视频】山西化工厂爆炸事故 老板等三人被警方控制 - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IdVF1TnVSTTIzY0VDekpRbnlSakY0b0F1RDBwTkcwZWNTU21KYlpnUmlBUE1TN2hDOFVWalhpUjVtOGtZd1AxSlY0UTFuOFdiMTZUWER6Z3o4UGxJNXJqSXVKNV83TG05a3FR?oc=5",
-      "site": "联合早报",
-      "siteUrl": "https://www.zaobao.com.sg"
+      "title": "美国艾奥瓦州引爆近5吨含铅爆炸物 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtaVNFSnc5eFVPWTdhNVNFSEktUUFIVnpqNGJmSm1ua3F2eEoxcHhvQnEwOTB3X2QwRFZWR2s4RkRXeVVzN3pzenRMX2RQVDFjNnQ5dGwtRVNOZkJka2dDbnBKWTg1RTRsX3RxQ1lyM0lNWE4tSk9aeWk2WEJ6dXc?oc=5",
+      "site": "新华网",
+      "siteUrl": "https://www.news.cn"
     },
     {
       "id": "FL-25d779e03c35",
@@ -555,6 +555,18 @@
       "siteUrl": "https://app.xinhuanet.com"
     },
     {
+      "id": "FL-6219c5a90f8f",
+      "date": "2026-10-19",
+      "dateISO": "Mon, 19 Oct 2026 07:00:00 GMT",
+      "ts": 1792393200000,
+      "scope": "dom",
+      "type": "blast",
+      "title": "易燃易爆炸！四川曝光一批工贸领域重大事故隐患案例丨安全四川 共同行动 - 四川新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FZ3Fob0VMeUdKTnRXRjd0eG5YNGJXNVVjd1ktWkNHZk10ZGpFaWVYMGNZTFp4OGl6ZlY4b2RnSU5nVmltWjRLaGVnRFhxWkI1eTJyQ3ZCSW5LSjdxV2hDekVSaw?oc=5",
+      "site": "四川新闻",
+      "siteUrl": "https://sichuan.scol.com.cn"
+    },
+    {
       "id": "FL-0000e61a1faf",
       "date": "2026-12-14",
       "dateISO": "Mon, 14 Dec 2026 08:00:00 GMT",
@@ -565,6 +577,18 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdXNCUkpCMkVaRkVGU2JlMGRBSDd2ZnVoZHNoWDlsNU1WYnJsV1FneHVyUkFJQ3hfdGZtdVJoZUMzV0NwSlVOLXBsVzBEYkxNeERfRDZ5SUpPZXEtaE1lWnJpM3RVLXc2YzZvX3VxX1hMbUVoblZqSEl5djhoeE43cQ?oc=5",
       "site": "China Daily",
       "siteUrl": "https://china.chinadaily.com.cn"
+    },
+    {
+      "id": "FL-efc826df929c",
+      "date": "2026-12-14",
+      "dateISO": "Mon, 14 Dec 2026 08:00:00 GMT",
+      "ts": 1797235200000,
+      "scope": "intl",
+      "type": "blast",
+      "title": "印度西孟加拉邦一煤矿发生爆炸 2人死亡50余人被困 - 央视网",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LTmNwLThwbWh0SVpnWnBoS3dWZlR6UmZSRWczZXJFb0tScy1LOVpOT184UmNwSlpBQ3JZbG1QaVFQUWg0TGZ4eHNiWnVpeFIwUDU4S0t6SHM4c3gyRk5mS2Z2MlZFMk5tUjBWcDN4QzNOWDVBWTY0Mw?oc=5",
+      "site": "央视网",
+      "siteUrl": "https://news.cctv.com"
     },
     {
       "id": "FL-27ad0e32d70f",
